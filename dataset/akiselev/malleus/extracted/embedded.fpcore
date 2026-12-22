@@ -1,0 +1,8 @@
+; From tests/export.rs (embedded)
+(FPCore (c0_0 t_0 c1_0 c2_0)
+  :name "polynomial-1 out[0]"
+  :precision binary64
+  :pre (and (<= 0x1p-1 c0_0) (<= -1 t_0 1))
+  
+  :malleus-level "StrictHost"
+  (+ c0_0 (* t_0 (+ c1_0 (* c2_0 t_0)))))

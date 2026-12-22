@@ -1,0 +1,167 @@
+; From benchmarks/macro2/dqmom9.txt (zz_native)
+(FPCore (a0 a1 a2 m0 m1 m2 w0 w1 w2) :name "output0" :precision binary64 (let* ((r (! :precision binary64 (+ 0.0 (+ (* (* (* w2 (- 0.0 m2)) (* (- 3.0) (* (* 1.0 (/ a2 w2)) (/ a2 w2)))) 1.0) (+ (* (* (* w1 (- 0.0 m1)) (* (- 3.0) (* (* 1.0 (/ a1 w1)) (/ a1 w1)))) 1.0) (+ (* (* (* w0 (- 0.0 m0)) (* (- 3.0) (* (* 1.0 (/ a0 w0)) (/ a0 w0)))) 1.0) 0.0)))))) (output0 r)) output0))
+
+; From benchmarks/micro2/f1_all.txt (zz_native)
+(FPCore (x) :name "f1" :precision binary64 (let* ((r (! :precision binary64 (/ x (+ x 1)))) (f1 r)) f1))
+
+; From benchmarks/micro2/f1_all.txt (zz_native)
+(FPCore (x) :name "f1_mixed" :precision binary64 (let* ((t (! :precision binary32 (+ x 1))) (r (! :precision binary64 (/ x t))) (f1_mixed r)) f1_mixed))
+
+; From benchmarks/tests/test01_sum3.txt (zz_native)
+(FPCore (x0 x1 x2) :name "output0" :precision binary64 (let* ((p0 (! :precision binary32 (- (+ x0 x1) x2))) (p1 (! :precision binary32 (- (+ x1 x2) x0))) (p2 (! :precision binary32 (- (+ x2 x0) x1))) (sum (! :precision binary32 (+ (+ p0 p1) p2))) (output0 sum)) output0))
+
+; From benchmarks/tests/test02_sum8.txt (zz_native)
+(FPCore (x0 x1 x2 x3 x4 x5 x6 x7) :name "output0" :precision binary64 (let* ((sum (! :precision binary64 (+ (+ (+ (+ (+ (+ (+ x0 x1) x2) x3) x4) x5) x6) x7))) (output0 sum)) output0))
+
+; From benchmarks/tests/test03_nonlin2.txt (zz_native)
+(FPCore (x y) :name "output0" :precision binary64 (let* ((z (! :precision binary64 (/ (+ x y) (- x y)))) (output0 z)) output0))
+
+; From benchmarks/tests/test05_nonlin1.txt (zz_native)
+(FPCore (x) :name "output0" :precision binary64 (let* ((r1 (! :precision binary64 (- x 1))) (r2 (! :precision binary64 (* x x))) (r3 (! :precision binary64 (- r2 1))) (r4 (! :precision binary64 (/ r1 r3))) (output0 r4)) output0))
+
+; From benchmarks/tests/test05_nonlin1.txt (zz_native)
+(FPCore (x) :name "test2" :precision binary64 (let* ((test2 (! :precision binary64 (/ 1 (+ x 1))))) test2))
+
+; From benchmarks/tests/test06_sums4.txt (zz_native)
+(FPCore (x0 x1 x2 x3) :name "output0" :precision binary64 (let* ((sum1 (! :precision binary32 (+ (+ (+ x0 x1) x2) x3))) (output0 sum1)) output0))
+
+; From benchmarks/tests/test06_sums4.txt (zz_native)
+(FPCore (x0 x1 x2 x3) :name "output1" :precision binary64 (let* ((sum2 (! :precision binary32 (+ (+ x0 x1) (+ x2 x3)))) (output1 sum2)) output1))
+
+; From experiments/abs_min_max/max.txt (zz_native)
+(FPCore (x y) :name "max_x_y" :precision binary64 (let* ((max_x_y (! :precision binary32 (fmax x y)))) max_x_y))
+
+; From experiments/abs_min_max/min.txt (zz_native)
+(FPCore (x y) :name "min_e" :precision binary64 (let* ((min_e (! :precision binary32 (fmin (+ x y) (* 3 y))))) min_e))
+
+; From experiments/abs_min_max/precisa_max.txt (zz_native)
+(FPCore (sx sy vx vy) :name "t_cpa" :precision binary64 (let* ((T0 0) (T1 0.083) (t_cpa (! :precision binary64 (fmin (fmax (* T0 (+ (* vx vx) (* vy vy))) (- (+ (* sx vx) (* sy vy)))) (* T1 (+ (* vx vx) (* vy vy))))))) t_cpa))
+
+; From experiments/conditionals/triangle1.txt (zz_native)
+(FPCore (a b c) :name "output0" :precision binary64 (let* ((s (! :precision binary64 (/ (+ (+ a b) c) 2.0))) (p (! :precision binary64 (* (* (* s (- s a)) (- s b)) (- s c)))) (output0 p)) output0))
+
+; From experiments/conditionals/triangle12.txt (zz_native)
+(FPCore (a b c) :name "output0" :precision binary64 (let* ((s (! :precision binary64 (/ (+ (+ a b) c) 2.0))) (output0 s)) output0))
+
+; From experiments/conditionals/triangle12.txt (zz_native)
+(FPCore (a b c) :name "output1" :precision binary64 (let* ((s (! :precision binary64 (/ (+ (+ a b) c) 2.0))) (p (! :precision binary64 (* (* (* s (- s a)) (- s b)) (- s c)))) (output1 p)) output1))
+
+; From experiments/derivatives/ex1.txt (zz_native)
+(FPCore (A_0 A_1 A_10 A_11 A_12 A_13 A_14 A_15 A_2 A_3 A_4 A_5 A_6 A_7 A_8 A_9 b_0 b_1 b_2 b_3 x_0 x_1 x_2 x_3) :name "output0" :precision binary64 (let* ((tft_rel (! :precision binary64 (+ x_0 (* (/ (+ (+ (+ (* (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3))) (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3)))) (* (- b_1 (+ (+ (+ (* A_4 x_0) (* A_5 x_1)) (* A_6 x_2)) (* A_7 x_3))) (- b_1 (+ (+ (+ (* A_4 x_0) (* A_5 x_1)) (* A_6 x_2)) (* A_7 x_3))))) (* (- b_2 (+ (+ (+ (* A_8 x_0) (* A_9 x_1)) (* A_10 x_2)) (* A_11 x_3))) (- b_2 (+ (+ (+ (* A_8 x_0) (* A_9 x_1)) (* A_10 x_2)) (* A_11 x_3))))) (* (- b_3 (+ (+ (+ (* A_12 x_0) (* A_13 x_1)) (* A_14 x_2)) (* A_15 x_3))) (- b_3 (+ (+ (+ (* A_12 x_0) (* A_13 x_1)) (* A_14 x_2)) (* A_15 x_3))))) (+ (+ (+ (* (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3))) (+ (+ (+ (* A_0 (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3)))) (* A_1 (- b_1 (+ (+ (+ (* A_4 x_0) (* A_5 x_1)) (* A_6 x_2)) (* A_7 x_3))))) (* A_2 (- b_2 (+ (+ (+ (* A_8 x_0) (* A_9 x_1)) (* A_10 x_2)) (* A_11 x_3))))) (* A_3 (- b_3 (+ (+ (+ (* A_12 x_0) (* A_13 x_1)) (* A_14 x_2)) (* A_15 x_3)))))) (* (- b_1 (+ (+ (+ (* A_4 x_0) (* A_5 x_1)) (* A_6 x_2)) (* A_7 x_3))) (+ (+ (+ (* A_4 (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3)))) (* A_5 (- b_1 (+ (+ (+ (* A_4 x_0) (* A_5 x_1)) (* A_6 x_2)) (* A_7 x_3))))) (* A_6 (- b_2 (+ (+ (+ (* A_8 x_0) (* A_9 x_1)) (* A_10 x_2)) (* A_11 x_3))))) (* A_7 (- b_3 (+ (+ (+ (* A_12 x_0) (* A_13 x_1)) (* A_14 x_2)) (* A_15 x_3))))))) (* (- b_2 (+ (+ (+ (* A_8 x_0) (* A_9 x_1)) (* A_10 x_2)) (* A_11 x_3))) (+ (+ (+ (* A_8 (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3)))) (* A_9 (- b_1 (+ (+ (+ (* A_4 x_0) (* A_5 x_1)) (* A_6 x_2)) (* A_7 x_3))))) (* A_10 (- b_2 (+ (+ (+ (* A_8 x_0) (* A_9 x_1)) (* A_10 x_2)) (* A_11 x_3))))) (* A_11 (- b_3 (+ (+ (+ (* A_12 x_0) (* A_13 x_1)) (* A_14 x_2)) (* A_15 x_3))))))) (* (- b_3 (+ (+ (+ (* A_12 x_0) (* A_13 x_1)) (* A_14 x_2)) (* A_15 x_3))) (+ (+ (+ (* A_12 (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3)))) (* A_13 (- b_1 (+ (+ (+ (* A_4 x_0) (* A_5 x_1)) (* A_6 x_2)) (* A_7 x_3))))) (* A_14 (- b_2 (+ (+ (+ (* A_8 x_0) (* A_9 x_1)) (* A_10 x_2)) (* A_11 x_3))))) (* A_15 (- b_3 (+ (+ (+ (* A_12 x_0) (* A_13 x_1)) (* A_14 x_2)) (* A_15 x_3)))))))) (- b_0 (+ (+ (+ (* A_0 x_0) (* A_1 x_1)) (* A_2 x_2)) (* A_3 x_3))))))) (output0 tft_rel)) output0))
+
+; From experiments/herbie/sqroot.txt (zz_native)
+(FPCore (y) :name "sqroot" :precision binary64 (let* ((sqroot (! :precision binary32 (- (+ (- (+ 1.0 (* 0.5 y)) (* (* 0.125 y) y)) (* (* (* 0.0625 y) y) y)) (* (* (* (* 0.0390625 y) y) y) y))))) sqroot))
+
+; From experiments/micro/k_log1pf.txt (zz_native)
+(FPCore (f) :name "k_log1pf" :precision binary64 (let* ((Lg1 0.6666666269302368) (Lg2 0.40000972151756287) (Lg3 0.2849878668785095) (Lg4 0.24279078841209412) (s (! :precision binary32 (/ f (+ 2.0 f)))) (z (! :precision binary32 (* s s))) (w (! :precision binary32 (* z z))) (t1 (! :precision binary32 (* w (+ Lg2 (* w Lg4))))) (t2 (! :precision binary32 (* z (+ Lg1 (* w Lg3))))) (R (! :precision binary32 (+ t2 t1))) (hfsq (! :precision binary32 (* (* 0.5 f) f))) (k_log1pf (! :precision binary32 (* s (+ hfsq R))))) k_log1pf))
+
+; From experiments/micro/k_sin1.txt (zz_native)
+(FPCore (x) :name "k_sin1" :precision binary64 (let* ((S1 (- 1.66666666666666324348e-01)) (S2 8.33333333332248946124e-03) (S3 (- 1.98412698298579493134e-04)) (S4 2.75573137070700676789e-06) (S5 (- 2.50507602534068634195e-08)) (S6 1.58969099521155010221e-10) (z (! :precision binary64 (* x x))) (w (! :precision binary64 (* z z))) (r (! :precision binary64 (+ (+ S2 (* z (+ S3 (* z S4)))) (* (* z w) (+ S5 (* z S6)))))) (v (! :precision binary64 (* z x))) (k_sin1 (! :precision binary64 (+ x (* v (+ S1 (* z r))))))) k_sin1))
+
+; From experiments/px4/constants.txt (zz_native)
+(FPCore (xraw_f) :name "output" :precision binary64 (let* ((_accel_range_scale (/ 9.80665 4096)) (_accel_scale_x_offset 0) (_accel_scale_x_scale 1) (b0_computed 0.007820195518434048) (b1_computed 0.015640391036868095) (b2_computed 0.007820195518434048) (a1_computed (- 1.734725832939148)) (a2_computed 0.766006588935852) (_b0 b0_computed) (_b1 b1_computed) (_b2 b2_computed) (_a1 a1_computed) (_a2 a2_computed) (x_in_new (! :precision binary32 (* (- (* xraw_f _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (_delay_element_1 (! :precision binary32 0)) (_delay_element_2 (! :precision binary32 0)) (delay_element_0 (! :precision binary32 (- (- x_in_new (* _delay_element_1 _a1)) (* _delay_element_2 _a2)))) (output_1 (! :precision binary32 (+ (+ (* delay_element_0 _b0) (* _delay_element_1 _b1)) (* _delay_element_2 _b2)))) (output (! :precision binary32 output_1))) output))
+
+; From experiments/px4/constants3.txt (zz_native)
+(FPCore (xraw_f_1 xraw_f_2 xraw_f_3) :name "output3" :precision binary64 (let* ((_accel_range_scale (/ 9.80665 4096)) (_accel_scale_x_offset 0) (_accel_scale_x_scale 1) (b0_computed 0.007820195518434048) (b1_computed 0.015640391036868095) (b2_computed 0.007820195518434048) (a1_computed (- 1.734725832939148)) (a2_computed 0.766006588935852) (_b0 b0_computed) (_b1 b1_computed) (_b2 b2_computed) (_a1 a1_computed) (_a2 a2_computed) (_delay_element_1 (! :precision binary32 0)) (_delay_element_2 (! :precision binary32 0)) (x_in_new (! :precision binary32 (* (- (* xraw_f_1 _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (delay_element_0 (! :precision binary32 (- (- x_in_new (* _delay_element_1 _a1)) (* _delay_element_2 _a2)))) (_delay_element_2_1 (! :precision binary32 _delay_element_1)) (_delay_element_1_1 (! :precision binary32 delay_element_0)) (x_in_new_2 (! :precision binary32 (* (- (* xraw_f_2 _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (delay_element_0_2 (! :precision binary32 (- (- x_in_new_2 (* _delay_element_1_1 _a1)) (* _delay_element_2_1 _a2)))) (_delay_element_2_2 (! :precision binary32 _delay_element_1_1)) (_delay_element_1_2 (! :precision binary32 delay_element_0_2)) (x_in_new_3 (! :precision binary32 (* (- (* xraw_f_3 _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (delay_element_0_3 (! :precision binary32 (- (- x_in_new_3 (* _delay_element_1_2 _a1)) (* _delay_element_2_2 _a2)))) (output_3 (! :precision binary32 (+ (+ (* delay_element_0_3 _b0) (* _delay_element_1_2 _b1)) (* _delay_element_2_2 _b2)))) (output3 (! :precision binary32 output_3))) output3))
+
+; From experiments/px4/original.txt (zz_native)
+(FPCore (xraw_f) :name "output" :precision binary64 (let* ((_accel_range_scale (/ 9.80665 4096)) (_accel_scale_x_offset 0) (_accel_scale_x_scale 1) (sample_freq 1000) (_cutoff_freq 30) (M_PI_F 3.14159) (fr (! :precision binary32 (/ sample_freq _cutoff_freq))) (ohm (! :precision binary32 (tan (/ M_PI_F fr)))) (cs (! :precision binary32 (cos (/ M_PI_F 4.0)))) (c (! :precision binary32 (+ (+ 1.0 (* (* 2.0 cs) ohm)) (* ohm ohm)))) (_b0 (! :precision binary32 (/ (* ohm ohm) c))) (_b1 (! :precision binary32 (* 2.0 _b0))) (_b2 (! :precision binary32 _b0)) (_a1 (! :precision binary32 (/ (* 2.0 (- (* ohm ohm) 1.0)) c))) (_a2 (! :precision binary32 (/ (+ (- 1.0 (* (* 2.0 cs) ohm)) (* ohm ohm)) c))) (x_in_new (! :precision binary32 (* (- (* xraw_f _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (_delay_element_1 (! :precision binary32 0)) (_delay_element_2 (! :precision binary32 0)) (delay_element_0 (! :precision binary32 (- (- x_in_new (* _delay_element_1 _a1)) (* _delay_element_2 _a2)))) (output_1 (! :precision binary32 (+ (+ (* delay_element_0 _b0) (* _delay_element_1 _b1)) (* _delay_element_2 _b2)))) (output (! :precision binary32 output_1))) output))
+
+; From experiments/px4/original3.txt (zz_native)
+(FPCore (xraw_f_1 xraw_f_2 xraw_f_3) :name "output3" :precision binary64 (let* ((_accel_range_scale (/ 9.80665 4096)) (_accel_scale_x_offset 0) (_accel_scale_x_scale 1) (sample_freq 1000) (_cutoff_freq 30) (M_PI_F 3.14159) (fr (! :precision binary32 (/ sample_freq _cutoff_freq))) (ohm (! :precision binary32 (tan (/ M_PI_F fr)))) (cs (! :precision binary32 (cos (/ M_PI_F 4.0)))) (c (! :precision binary32 (+ (+ 1.0 (* (* 2.0 cs) ohm)) (* ohm ohm)))) (_b0 (! :precision binary32 (/ (* ohm ohm) c))) (_b1 (! :precision binary32 (* 2.0 _b0))) (_b2 (! :precision binary32 _b0)) (_a1 (! :precision binary32 (/ (* 2.0 (- (* ohm ohm) 1.0)) c))) (_a2 (! :precision binary32 (/ (+ (- 1.0 (* (* 2.0 cs) ohm)) (* ohm ohm)) c))) (_delay_element_1 (! :precision binary32 0)) (_delay_element_2 (! :precision binary32 0)) (x_in_new (! :precision binary32 (* (- (* xraw_f_1 _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (delay_element_0 (! :precision binary32 (- (- x_in_new (* _delay_element_1 _a1)) (* _delay_element_2 _a2)))) (_delay_element_2_1 (! :precision binary32 _delay_element_1)) (_delay_element_1_1 (! :precision binary32 delay_element_0)) (x_in_new_2 (! :precision binary32 (* (- (* xraw_f_2 _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (delay_element_0_2 (! :precision binary32 (- (- x_in_new_2 (* _delay_element_1_1 _a1)) (* _delay_element_2_1 _a2)))) (_delay_element_2_2 (! :precision binary32 _delay_element_1_1)) (_delay_element_1_2 (! :precision binary32 delay_element_0_2)) (x_in_new_3 (! :precision binary32 (* (- (* xraw_f_3 _accel_range_scale) _accel_scale_x_offset) _accel_scale_x_scale))) (delay_element_0_3 (! :precision binary32 (- (- x_in_new_3 (* _delay_element_1_2 _a1)) (* _delay_element_2_2 _a2)))) (output_3 (! :precision binary32 (+ (+ (* delay_element_0_3 _b0) (* _delay_element_1_2 _b1)) (* _delay_element_2_2 _b2)))) (output3 (! :precision binary32 output_3))) output3))
+
+; From experiments/tests/sum.txt (zz_native)
+(FPCore (x y) :name "sum" :precision binary64 (let* ((sum (+ x y))) sum))
+
+; From experiments/tests/var.txt (zz_native)
+(FPCore (x) :name "var" :precision binary64 (let* ((var x)) var))
+
+; From scripts/plot/examples/div6.txt (zz_native)
+(FPCore (x) :name "div_x_6" :precision binary64 (let* ((div_x_6 (/ x 6))) div_x_6))
+
+; From scripts/plot/examples/div6.txt (zz_native)
+(FPCore (x) :name "div_x_3" :precision binary64 (let* ((div_x_3 (/ x 3))) div_x_3))
+
+; From scripts/plot/examples/mul6.txt (zz_native)
+(FPCore (x) :name "mul_x_6" :precision binary64 (let* ((mul_x_6 (* x 6))) mul_x_6))
+
+; From scripts/plot/examples/mul6.txt (zz_native)
+(FPCore (x) :name "mul_x_5" :precision binary64 (let* ((mul_x_5 (* x 5))) mul_x_5))
+
+; From scripts/plot/examples/mul6.txt (zz_native)
+(FPCore (x) :name "mul_x_3" :precision binary64 (let* ((mul_x_3 (* x 3))) mul_x_3))
+
+; From scripts/plot/examples/mul6.txt (zz_native)
+(FPCore (x) :name "mul_x_7" :precision binary64 (let* ((mul_x_7 (* x 7))) mul_x_7))
+
+; From scripts/plot/examples/predatorPrey.txt (zz_native)
+(FPCore (x) :name "predatorPrey" :precision binary64 (let* ((r 4.0) (K 1.11) (res (/ (* (* r x) x) (+ 1 (* (/ x K) (/ x K))))) (predatorPrey res)) predatorPrey))
+
+; From scripts/plot/examples/sine.txt (zz_native)
+(FPCore (x) :name "sine" :precision binary64 (let* ((sine (- (+ (- x (/ (* (* x x) x) 6.0)) (/ (* (* (* (* x x) x) x) x) 120.0)) (/ (* (* (* (* (* (* x x) x) x) x) x) x) 5040.0)))) sine))
+
+; From scripts/plot/examples/sineOrder3.txt (zz_native)
+(FPCore (z) :name "sineOrder3" :precision binary64 (let* ((sineOrder3 (- (* 0.954929658551372 z) (* 0.12900613773279798 (* (* z z) z))))) sineOrder3))
+
+; From scripts/plot/examples/sqroot.txt (zz_native)
+(FPCore (y) :name "sqroot" :precision binary64 (let* ((sqroot (- (+ (- (+ 1.0 (* 0.5 y)) (* (* 0.125 y) y)) (* (* (* 0.0625 y) y) y)) (* (* (* (* 0.0390625 y) y) y) y)))) sqroot))
+
+; From scripts/plot/examples/t_div_t1.txt (zz_native)
+(FPCore (t) :name "t_div_t1" :precision binary64 (let* ((t_div_t1 (/ t (+ t 1)))) t_div_t1))
+
+; From scripts/plot/examples/test_sine.txt (zz_native)
+(FPCore (x) :name "sine1" :precision binary64 (let* ((r1 (+ (- x (/ (* (* x x) x) 6.0)) (/ (* (* (* (* x x) x) x) x) 120.0))) (r2 (/ (* (* (* (* (* (* x x) x) x) x) x) x) 5040.0)) (sine1 (- r1 r2))) sine1))
+
+; From scripts/plot/examples/test_sine.txt (zz_native)
+(FPCore (x) :name "test_sine" :precision binary64 (let* ((r1 (+ (- x (/ (* (* x x) x) 6.0)) (/ (* (* (* (* x x) x) x) x) 120.0))) (r2 (/ (* (* (* (* (* (* x x) x) x) x) x) x) 5040.0)) (test_sine (- r1 r2))) test_sine))
+
+; From scripts/plot/examples/verhulst.txt (zz_native)
+(FPCore (x) :name "verhulst" :precision binary64 (let* ((r 4.0) (K 1.11) (res (/ (* r x) (+ 1 (/ x K)))) (verhulst res)) verhulst))
+
+; From scripts/plot/examples/x3.txt (zz_native)
+(FPCore (x) :name "x3" :precision binary64 (let* ((x3 (* (* x x) x))) x3))
+
+; From scripts/plot/examples/x4.txt (zz_native)
+(FPCore (x) :name "x4_iterated" :precision binary64 (let* ((x4_iterated (* (* (* x x) x) x))) x4_iterated))
+
+; From scripts/plot/examples/x4.txt (zz_native)
+(FPCore (x) :name "x4_double" :precision binary64 (let* ((x4_double (* (* x x) (* x x)))) x4_double))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (x) :name "abs_x" :precision binary64 (let* ((abs_x (! :precision binary64 (fabs x)))) abs_x))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (y) :name "abs_y" :precision binary64 (let* ((abs_y (! :precision binary32 (fabs y)))) abs_y))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (z) :name "abs_z" :precision binary64 (let* ((abs_z (! :precision binary64 (fabs z)))) abs_z))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (u) :name "abs_u" :precision binary64 (let* ((abs_u (! :precision binary64 (fabs u)))) abs_u))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (x z) :name "max_xz" :precision binary64 (let* ((max_xz (! :precision binary64 (fmax x z)))) max_xz))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (x z) :name "min_xz" :precision binary64 (let* ((min_xz (! :precision binary64 (fmin x z)))) min_xz))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (y z) :name "max_yz" :precision binary64 (let* ((max_yz (! :precision binary32 (fmax y z)))) max_yz))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (y z) :name "min_yz" :precision binary64 (let* ((min_yz (! :precision binary32 (fmin y z)))) min_yz))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (u z) :name "max_zu" :precision binary64 (let* ((max_zu (! :precision binary64 (fmax z u)))) max_zu))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (u z) :name "min_zu" :precision binary64 (let* ((min_zu (! :precision binary64 (fmin z u)))) min_zu))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (x) :name "max_xx" :precision binary64 (let* ((max_xx (! :precision binary64 (fmax x x)))) max_xx))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (x) :name "max_xx32" :precision binary64 (let* ((max_xx32 (! :precision binary32 (fmax x x)))) max_xx32))
+
+; From tests/basic/ops_nonsmooth.txt (zz_native)
+(FPCore (u) :name "max_uu" :precision binary64 (let* ((max_uu (! :precision binary32 (fmax u u)))) max_uu))

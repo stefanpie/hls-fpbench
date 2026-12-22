@@ -1,0 +1,14 @@
+; From bench/diff-roots.c.out.expected (embedded)
+(FPCore (x)
+      :pre (and (<= 2.325516e-303 x) (<= x 4.576299e307))
+          (- (sqrt (+ 1.000000 x)) (sqrt x)))
+
+; From bench/diff_roots.ml.out.expected (embedded)
+(FPCore (x)
+      :pre (and (<= 3.416386e-1 x) (<= x 9.260389e-1))
+          (- (sqrt (+ (- (+ 1.000000e16 x) x) 1.000000)) (sqrt 1.000000e16)))
+
+; From bench/multi-args.c.out.expected (embedded)
+(FPCore (x y)
+      :pre (and (and (<= 5.000000e-1 x) (<= x 1.000000e12)) (and (<= 10.000000e-13 y) (<= y 1.200000)))
+          (- (+ y x) x))

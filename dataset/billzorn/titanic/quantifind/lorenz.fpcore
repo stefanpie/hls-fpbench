@@ -1,0 +1,14 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore lorenz-3d ((xyz 3))
+ :precision binary64
+ (let ([sigma 10]
+       [beta 8/3]
+       [rho 28]
+       [x (ref xyz (# 0))]
+       [y (ref xyz (# 1))]
+       [z (ref xyz (# 2))])
+  (array
+      (* sigma (- y x))
+      (- (* x (- rho z)) y)
+      (- (* x y) (* beta z))
+  )))

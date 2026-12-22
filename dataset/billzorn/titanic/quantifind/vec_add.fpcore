@@ -1,0 +1,5 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore vec-add ((A n) (B m))
+ :pre (== n m)
+ (tensor ([i n])
+  (+ (ref A i) (ref B i))))

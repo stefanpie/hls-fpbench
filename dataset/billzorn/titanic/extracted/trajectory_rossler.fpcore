@@ -1,0 +1,46 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore vec-scale ((A n) x)
+ (tensor ([i n])
+  (* (ref A i) x)))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore vec-add ((A n) (B m))
+ :pre (== n m)
+ (tensor ([i n])
+  (+ (ref A i) (ref B i))))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore rossler-3d ((xyz 3))
+ :precision binary64
+ (let ([a 0.432]
+       [b 2]
+       [c 4]
+       [x (ref xyz (# 0))]
+       [y (ref xyz (# 1))]
+       [z (ref xyz (# 2))])
+  (array
+      (- (- y) z)
+      (+ x (* a y))
+      (- (+ b (* z x)) (* z c))
+  )))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore rk4-3d ((xyz 3) h)
+ :precision binary64
+ (let* ([k1 (! :precision binary64 (vec-scale (rossler-3d xyz) h))]
+        [k2 (! :precision binary64 (vec-scale (rossler-3d (vec-add xyz (vec-scale k1 1/2))) h))]
+        [k3 (! :precision binary64 (vec-scale (rossler-3d (vec-add xyz (vec-scale k2 1/2))) h))]
+        [k4 (! :precision binary64 (vec-scale (rossler-3d (vec-add xyz k3)) h))])
+  (tensor ([i (# 3)])
+   (+ (ref xyz i)
+      (* 1/6
+         (+ (+ (+ (ref k1 i) (* (ref k2 i) 2))
+                  (* (ref k3 i) 2))
+            (ref k4 i)))))))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore main ((initial-conditions 3) h steps)
+ (tensor* ([step steps])
+  ([xyz initial-conditions (rk4-3d xyz h)])
+  xyz))
+

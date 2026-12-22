@@ -1,0 +1,240 @@
+; -*- mode: scheme -*-
+
+(FPCore (E_var tsfn_phi B)
+ :name "forward-W"
+ (/ E_var (pow tsfn_phi B)))
+
+(FPCore (W)
+ :name "forward-half-diff"
+ (* 0.5 (- W (/ 1.0 W))))
+
+(FPCore (W)
+ :name "forward-half-sum"
+ (* 0.5 (+ W (/ 1.0 W))))
+
+(FPCore (S T singam cosgam B lam)
+ :name "forward-U"
+ (let ([V (sin (* B lam))])
+   (/ (- (* S singam) (* V cosgam)) T)))
+
+(FPCore (U ArB)
+ :name "forward-v"
+ (* 0.5 (* ArB (log (/ (- 1.0 U) (+ 1.0 U))))))
+
+(FPCore (S B lam cosgam singam ArB)
+ :name "forward-u-atan"
+ (let* ([V (sin (* B lam))]
+        [temp (cos (* B lam))]
+        [numer (+ (* S cosgam) (* V singam))])
+   (* ArB (atan2 numer temp))))
+
+(FPCore (u v cosrot sinrot u0)
+ :name "forward-rot-x"
+ (let ([udiff (- u u0)])
+   (+ (* v cosrot) (* udiff sinrot))))
+
+(FPCore (u v cosrot sinrot u0)
+ :name "forward-rot-y"
+ (let ([udiff (- u u0)])
+   (- (* udiff cosrot) (* v sinrot))))
+
+(FPCore (BrA v)
+ :name "inverse-Qp"
+ (exp (- (* BrA v))))
+
+(FPCore (Sp Tp Vp singam cosgam)
+ :name "inverse-Up"
+ :alt
+ (! :herbie-platform c
+  (let* ((P (* Vp cosgam)) (Q (* Sp singam)) (aP (fabs P)) (aQ (fabs Q))
+         (a 7.458340731200207e-155) (b 1.3407807929942597e154)
+         (t5 (/ cosgam Tp)) (t4 (/ singam Tp)))
+   (if (< aQ aP)
+    (if (> aP 1e301)
+     (* (/ (fma (* Vp a) (* cosgam a) (* (* Sp a) (* singam a))) (* Tp a)) b)
+     (if (< aP 1e-270)
+      (* (/ (fma (* Vp b) (* cosgam b) (* (* Sp b) (* singam b))) (* Tp b)) a)
+      (if (and (< (fabs (logb t5)) 1021) (< aQ (* aP 1e-21)))
+       (if (< (logb (* t5 0.7071067811865476)) (logb t5)) (/ Vp (/ Tp cosgam)) (* Vp t5))
+       (/ (fma Vp cosgam Q) Tp))))
+    (if (> aQ 1e301)
+     (* (/ (fma (* Sp a) (* singam a) (* (* Vp a) (* cosgam a))) (* Tp a)) b)
+     (if (< aQ 1e-270)
+      (* (/ (fma (* Sp b) (* singam b) (* (* Vp b) (* cosgam b))) (* Tp b)) a)
+      (if (and (< (fabs (logb t4)) 1021) (< aP (* aQ 1e-21)))
+       (if (< (logb (* t4 0.7071067811865476)) (logb t4)) (/ Sp (/ Tp singam)) (* Sp t4))
+       (/ (fma Sp singam P) Tp)))))))
+ (/ (+ (* Vp cosgam) (* Sp singam)) Tp))
+
+(FPCore (Up Esc)
+ :name "inverse-prephi"
+ (/ Esc (sqrt (/ (+ 1.0 Up) (- 1.0 Up)))))
+
+(FPCore (Sp Vp cosgam singam BrA u rB)
+ :name "inverse-lambda"
+ (let ([temp (cos (* BrA u))]
+        [numer (- (* Sp cosgam) (* Vp singam))])
+   (- (* rB (atan2 numer temp)))))
+
+(FPCore (phi0 es)
+ :name "init-con"
+ :pre (and (>= es 0.0)
+           (< es 1.0))
+ (let ([sinphi0 (sin phi0)])
+   (- 1.0 (* es (* sinphi0 sinphi0)))))
+
+(FPCore (phi0 es one_es)
+ :name "init-B"
+ :pre (and (>= es 0.0)
+           (< es 1.0)
+           (> one_es 0.0))
+ (let* ([cosphi0 (cos phi0)]
+        [cos2 (* cosphi0 cosphi0)]
+        [cos4 (* cos2 cos2)])
+   (sqrt (+ 1.0 (/ (* es cos4) one_es)))))
+
+(FPCore (phi0 es one_es com)
+ :name "init-D"
+ :pre (and (>= es 0.0)
+           (< es 1.0)
+           (> one_es 0.0)
+           (> com 0.0))
+ (let* ([sinphi0 (sin phi0)]
+        [cosphi0 (cos phi0)]
+        [cos2 (* cosphi0 cosphi0)]
+        [cos4 (* cos2 cos2)]
+        [con (- 1.0 (* es (* sinphi0 sinphi0)))]
+        [B (sqrt (+ 1.0 (/ (* es cos4) one_es)))]
+        [root (sqrt con)])
+   (/ (* B com) (* cosphi0 root))))
+
+(FPCore (D phi0)
+ :name "init-F"
+ (let ([Fraw (- (* D D) 1.0)])
+   (if (<= Fraw 0.0)
+       0.0
+       (let ([Froot (sqrt Fraw)])
+         (if (< phi0 0.0)
+             (- Froot)
+             Froot)))))
+
+(FPCore (alpha_c D)
+ :name "init-gamma0-from-alpha"
+ (asin (/ (sin alpha_c) D)))
+
+(FPCore (gamma0 D)
+ :name "init-alpha-from-gamma0"
+ (asin (* D (sin gamma0))))
+
+(FPCore (lamc F gamma0 B)
+ :name "init-lam0-alpha"
+ (let* ([half_diff (* 0.5 (- F (/ 1.0 F)))]
+        [angle (asin (* half_diff (tan gamma0)))])
+   (- lamc (/ angle B))))
+
+(FPCore (L H)
+ :name "init-p"
+ (/ (- L H) (+ L H)))
+
+(FPCore (E_var L H)
+ :name "init-J"
+ :alt
+ (! :herbie-platform c
+  (let* ((e (- (+ (logb L) (logb H)) (* 2 (logb E_var)))))
+   (if (< e -60)
+    1
+    (if (> e 60)
+     -1
+     (let* ((p (* L H))
+            (q (if (< (fabs (logb p)) 1020)
+                   (/ (/ p E_var) E_var)
+                   (* (/ L E_var) (/ H E_var)))))
+       (/ (- 1 q) (+ 1 q)))))))
+ (let ([E2 (* E_var E_var)]
+        [LH (* L H)])
+   (/ (- E2 LH) (+ E2 LH))))
+
+(FPCore (lam1 lam2 B J p)
+ :name "init-lam0-twopoint"
+ :alt
+ (! :herbie-platform c
+  (let* ((d0 (- lam1 lam2))
+         (s (if (< d0 (- PI)) 1 (if (> d0 PI) -1 0)))
+         (h1 (* 0.5 lam1))
+         (h2 (* 0.5 lam2))
+         (T4 (if (== s 0) (* 0.5 (+ lam1 lam2)) (+ (+ h1 h2) (* s PI))))
+         (Dh (if (== s 0) (* 0.5 d0) (- (- h1 h2) (* s PI))))
+         (e3 (logb B))
+         (eD (logb Dh))
+         (e4 (logb J))
+         (e5 (logb p))
+         (et5 (+ e3 eD))
+         (ez (- (+ et5 e4) e5)))
+    (if (< et5 -30)
+        (if (< ez -30)
+            (if (< (fabs (- e4 e5)) 1000)
+                (fma (- (/ J p)) Dh T4)
+                (if (< (fabs (- eD e5)) 1000)
+                    (fma (- J) (/ Dh p) T4)
+                    (- T4 (/ (* J Dh) p))))
+            (let* ((m3 (/ B (exp2 e3)))
+                   (mD (/ Dh (exp2 eD)))
+                   (m4 (/ J (exp2 e4)))
+                   (m5 (/ p (exp2 e5)))
+                   (z (* (/ (* (* m4 m3) mD) m5) (exp2 (fmin ez 200)))))
+              (- T4 (/ (atan z) B))))
+        (if (< et5 200)
+            (let* ((t5 (* B Dh))
+                   (z (* (/ J p) (tan t5))))
+              (- T4 (/ (atan z) B)))
+            T4))))
+ (let* ([delta (- lam1 lam2)]
+        [lam2_adj (if (< delta (- PI))
+                      (+ lam2 (* 2.0 PI))
+                      (if (> delta PI)
+                          (- lam2 (* 2.0 PI))
+                          lam2))]
+        [delta_adj (- lam1 lam2_adj)]
+        [center (* 0.5 (+ lam1 lam2_adj))]
+        [halfBdelta (* 0.5 (* B delta_adj))]
+        [angle (atan (/ (* J (tan halfBdelta)) p))])
+   (- center (/ angle B))))
+
+(FPCore (ArB D alpha_c phi0)
+ :name "init-u0"
+ (let* ([ratio (/ (sqrt (- (* D D) 1.0)) (cos alpha_c))]
+        [angle (atan ratio)]
+        [scaled (* ArB angle)]
+        [mag (fabs scaled)])
+   (if (< phi0 0.0)
+       (- mag)
+       mag)))
+
+(FPCore (ArB gamma0)
+ :name "init-v-pole-n"
+ (* ArB (log (tan (- (/ PI 4.0) (* 0.5 gamma0))))))
+
+(FPCore (phi ecc)
+ :name "pj_tsfn"
+ :alt
+ (! :herbie-platform c
+  (let* ((s (sin phi))
+         (c (cos phi))
+         (t (* ecc s))
+         (T (if (< s 0) (/ (- 1 s) c) (/ c (+ 1 s))))
+         (L (* 2 (atanh (tan (* 0.5 phi))))))
+   (if (< (fabs t) 1)
+     (let ((Ex (* ecc (atanh t))))
+       (if (< (fabs phi) 0.25) (exp (- Ex L)) (* T (exp Ex))))
+     (let* ((q (/ 1 s))
+            (w (/ 1 t))
+            (w2 (* w w))
+            (Ex (fma q (* w2 (+ 0.3333333333333333 (* w2 0.2))) q))
+            (sg (- 1 (fmod (fabs ecc) 4))))
+       (* sg (if (< (fabs phi) 0.25) (exp (- Ex L)) (* T (exp Ex))))))))
+ (let* ([sinphi (sin phi)]
+        [e_sin (* ecc sinphi)])
+   (* (tan (* 0.5 (- (/ PI 2) phi)))
+      (pow (/ (+ 1.0 e_sin) 
+              (- 1.0 e_sin)) 
+           (* 0.5 ecc)))))

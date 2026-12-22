@@ -1,0 +1,35 @@
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#tcoa_real (zz_pvs)
+(FPCore (r_sz r_vz) :name "tcoa_real" (if (< (* r_sz r_vz) 0) (- (/ r_sz r_vz)) (- 1)))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#tcpa_real (zz_pvs)
+(FPCore (r_sx r_vx r_sy r_vy) :name "tcpa_real" (if (!= (+ (* r_vx r_vx) (* r_vy r_vy)) 0) (/ (- (+ (* r_sx r_vx) (* r_sy r_vy))) (+ (* r_vx r_vx) (* r_vy r_vy))) 0))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#taumod_real (zz_pvs)
+(FPCore (r_sx r_vx r_sy r_vy r_DTHR) :name "taumod_real" (if (< (+ (* r_sx r_vx) (* r_sy r_vy)) 0) (/ (- (* r_DTHR r_DTHR) (+ (* r_sx r_sx) (* r_sy r_sy))) (+ (* r_sx r_vx) (* r_sy r_vy))) (- 1)))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#sign_real (zz_pvs)
+(FPCore (r_x) :name "sign_real" (if (>= r_x 0) 1 (- 1)))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#max__real (zz_pvs)
+(FPCore (r_a r_b) :name "max__real" (if (< (- r_a r_b) 0) r_b r_a))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#min__real (zz_pvs)
+(FPCore (r_a r_b) :name "min__real" (if (> (- r_a r_b) 0) r_b r_a))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#discr_real (zz_pvs)
+(FPCore (r_a r_b r_c) :name "discr_real" (- (* r_b r_b) (* (* 4 r_a) r_c)))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#root_pos_real (zz_pvs)
+(FPCore (r_a r_b r_c) :name "root_pos_real" (if (and (>= (- (* r_b r_b) (* (* 4 r_a) r_c)) 0) (!= r_a 0)) (/ (+ (- r_b) (sqrt (fabs (- (* r_b r_b) (* (* 4 r_a) r_c))))) (* 2 r_a)) 0))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#root_neg_real (zz_pvs)
+(FPCore (r_a r_b r_c) :name "root_neg_real" (if (and (>= (- (* r_b r_b) (* (* 4 r_a) r_c)) 0) (!= r_a 0)) (/ (- (- r_b) (sqrt (fabs (- (* r_b r_b) (* (* 4 r_a) r_c))))) (* 2 r_a)) 0))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#inner_product_real (zz_pvs)
+(FPCore (r_sx r_sy r_vx r_vy) :name "inner_product_real" (+ (* r_sx r_vx) (* r_sy r_vy)))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#cross_product_real (zz_pvs)
+(FPCore (r_sx r_sy r_vx r_vy) :name "cross_product_real" (- (* r_sx r_vy) (* r_sy r_vx)))
+
+; From benchmarks/daidalus/wcv_detect/wcv_detection_taumod2_real.pvs#proj_real (zz_pvs)
+(FPCore (r_sx r_vx r_t) :name "proj_real" (+ r_sx (* r_vx r_t)))

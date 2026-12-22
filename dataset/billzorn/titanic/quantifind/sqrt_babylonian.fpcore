@@ -1,0 +1,15 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore bab_bfloat_limit (a residual_bound)
+ :precision binary64
+
+ (while* (and (! :titanic-analysis skip (< steps (# 10))) (>= (fabs residual) residual_bound))
+  ([x a (! :precision binary64 (* 1/2 (+ x
+                                 (! :precision binary64 (/ a x)))))]
+   [residual (! :precision binary64 (- (* x x) a))
+             (! :precision binary64 (- (* x x) a))]
+   [steps (! :titanic-analysis skip (# 0))
+          (! :titanic-analysis skip (# (+ 1 steps)))])
+  (cast x)
+ )
+
+)

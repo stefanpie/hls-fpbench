@@ -1,0 +1,16 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore addpairs ((A n))
+ :pre (> n 1)
+  (tensor ([i (# (/ (+ n 1) 2))])
+    (let* ([k1 (# (* i 2))]
+           [k2 (# (+ k1 1))])
+      (if (< k2 n)
+          (! :precision binary64 (+ (ref A k1) (ref A k2)))
+          (ref A k1)))
+  ))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore binsum ((A n))
+  (while (> (size B 0) 1)
+    ([B A (addpairs B)])
+    (if (== (size B 0) 0) 0 (ref B 0))))

@@ -1,0 +1,8 @@
+; From benchmarks/micro/fpacfcl/nonlin1_bounds.smt2 (zz_smt)
+(FPCore (t) :name "r" :precision binary64 (let* ((one 1.0) (r (/ t (+ t one)))) r))
+
+; From benchmarks/micro/fpacfcl/nonlin2_bounds.smt2 (zz_smt)
+(FPCore (x y) :name "r" :precision binary64 (let* ((one 1.0) (t (* x y)) (r (/ (- t one) (- (* t t) one)))) r))
+
+; From benchmarks/micro/fpacfcl/sum3_bounds.smt2 (zz_smt)
+(FPCore (x0 x1 x2) :name "sum" :precision binary64 (let* ((p0 (- (+ x0 x1) x2)) (p1 (- (+ x1 x2) x0)) (p2 (- (+ x2 x0) x1)) (sum (+ (+ p0 p1) p2))) sum))

@@ -1,0 +1,2 @@
+; From src/web/demo.rkt (embedded)
+(FPCore (x) (- (sqrt (+ x 1)) (sqrt x)))

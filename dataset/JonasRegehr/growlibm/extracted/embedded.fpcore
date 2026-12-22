@@ -1,0 +1,32 @@
+; From src/api/demo.rkt (embedded)
+(FPCore (x) (- (sqrt (+ x 1)) (sqrt x)))
+
+; From src/syntax/read.rkt (embedded)
+(FPCore helper (x) (+ x 1))
+
+; From src/syntax/read.rkt (embedded)
+(FPCore (x) (helper x))
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore (x) x)
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore (x) :precision binary64 x)
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore foo (x) x)
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore foo (x) :precision binary64 x)
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore (x) (array 1 2))
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore (x) (ref (array 1 2) 0))
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore (x) (array 1 2 3))
+
+; From src/syntax/syntax-check.rkt (embedded)
+(FPCore (x) (ref (array 1 2) 2))

@@ -1,0 +1,22 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore fastblur-mask-3x3 ((img rows cols channels) (mask 3 3))
+ :precision binary64
+ (let ([ymax (! :titanic-analysis skip (# (- rows 1)))]
+       [xmax (! :titanic-analysis skip (# (- cols 1)))])
+  (tensor ([y rows]
+           [x cols])
+   (for* ([my (# 3)]
+          [mx (# 3)])
+    ([y* 0 (! :titanic-analysis skip (# (+ y (- my 1))))]
+     [x* 0 (! :titanic-analysis skip (# (+ x (- mx 1))))]
+     [in-bounds? FALSE (! :titanic-analysis skip (and (<= 0 y* ymax) (<= 0 x* xmax)))]
+     [mw 0 (if in-bounds? (! :precision binary64 (+ mw (ref mask my mx))) mw)]
+     [w (tensor ([c channels]) 0)
+        (if in-bounds?
+            (tensor ([c channels])
+              (! :precision binary64 (+ (ref w c)
+                (! :precision binary64 (* (ref mask my mx) (ref img y* x* c)))))
+            )
+            w)])
+    (tensor ([c channels]) (/ (ref w c) mw))))
+ ))

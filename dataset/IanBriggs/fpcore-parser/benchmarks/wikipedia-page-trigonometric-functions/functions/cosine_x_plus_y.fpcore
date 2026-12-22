@@ -1,0 +1,6 @@
+(FPCore (x y) :note "undeclared y added as last input"
+  :name "cosine x plus y"
+  :pre (< (- INFINITY) x INFINITY)
+  :spec (cos (+ x y))
+
+  (- (* (cos x) (cos y)) (* (sin x) (sin y))))

@@ -1,0 +1,2732 @@
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L4 (bssn_arithmetic)
+(FPCore (alpha) :name "DENDRO_0" (* 2 alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L5 (bssn_arithmetic)
+(FPCore (alpha lambda_f_1 lambda_f_0) :name "DENDRO_1" (+ (* (* (/ 3.0 4.0) alpha) lambda_f_1) (* (/ 3.0 4.0) lambda_f_0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L6 (bssn_arithmetic)
+(FPCore (grad_0_beta0) :name "DENDRO_2" (* (/ 4.0 3.0) grad_0_beta0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L7 (bssn_arithmetic)
+(FPCore (gt1) :name "DENDRO_3" (* 2 gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L8 (bssn_arithmetic)
+(FPCore (gt2) :name "DENDRO_4" (* 2 gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L9 (bssn_arithmetic)
+(FPCore (gt0) :name "DENDRO_5" (* (/ 2.0 3.0) gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L10 (bssn_arithmetic)
+(FPCore (gt1) :name "DENDRO_6" (* (/ 1.0 3.0) gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L11 (bssn_arithmetic)
+(FPCore (grad_2_beta2) :name "DENDRO_7" (* (/ 2.0 3.0) grad_2_beta2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L12 (bssn_arithmetic)
+(FPCore (gt2) :name "DENDRO_8" (* (/ 1.0 3.0) gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L13 (bssn_arithmetic)
+(FPCore (grad_1_beta1) :name "DENDRO_9" (* (/ 2.0 3.0) grad_1_beta1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L14 (bssn_arithmetic)
+(FPCore (grad_0_beta0) :name "DENDRO_10" (* (/ 2.0 3.0) grad_0_beta0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L15 (bssn_arithmetic)
+(FPCore (grad_1_beta1) :name "DENDRO_11" (* (/ 4.0 3.0) grad_1_beta1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L16 (bssn_arithmetic)
+(FPCore (gt4) :name "DENDRO_12" (* 2 gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L17 (bssn_arithmetic)
+(FPCore (gt4) :name "DENDRO_13" (* (/ 1.0 3.0) gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L18 (bssn_arithmetic)
+(FPCore (grad_2_beta2) :name "DENDRO_14" (* (/ 4.0 3.0) grad_2_beta2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L19 (bssn_arithmetic)
+(FPCore (chi) :name "DENDRO_15" (* (/ 2.0 3.0) chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L20 (bssn_arithmetic)
+(FPCore (grad_0_beta0 grad_1_beta1 grad_2_beta2) :name "DENDRO_16" (+ (+ grad_0_beta0 grad_1_beta1) grad_2_beta2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L21 (bssn_arithmetic)
+(FPCore (At1) :name "DENDRO_17" (* 2 At1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L22 (bssn_arithmetic)
+(FPCore (At2) :name "DENDRO_18" (* 2 At2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L23 (bssn_arithmetic)
+(FPCore (gt2 gt4) :name "DENDRO_19" (* gt2 gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L24 (bssn_arithmetic)
+(FPCore (DENDRO_19 gt1 gt5) :name "DENDRO_20" (+ (- DENDRO_19) (* gt1 gt5)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L25 (bssn_arithmetic)
+(FPCore (At0 DENDRO_20) :name "DENDRO_21" (* At0 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L26 (bssn_arithmetic)
+(FPCore (gt0 gt4 gt1 gt2) :name "DENDRO_22" (- (* gt0 gt4) (* gt1 gt2)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L27 (bssn_arithmetic)
+(FPCore (At2 DENDRO_22) :name "DENDRO_23" (* At2 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L28 (bssn_arithmetic)
+(FPCore (gt0 gt5) :name "DENDRO_24" (* gt0 gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L29 (bssn_arithmetic)
+(FPCore (gt2) :name "DENDRO_25" (pow gt2 2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L30 (bssn_arithmetic)
+(FPCore (DENDRO_24 DENDRO_25) :name "DENDRO_26" (- DENDRO_24 DENDRO_25))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L31 (bssn_arithmetic)
+(FPCore (At1 DENDRO_26) :name "DENDRO_27" (* At1 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L32 (bssn_arithmetic)
+(FPCore (gt4) :name "DENDRO_28" (pow gt4 2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L33 (bssn_arithmetic)
+(FPCore (gt1) :name "DENDRO_29" (pow gt1 2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L34 (bssn_arithmetic)
+(FPCore (gt3 gt5) :name "DENDRO_30" (* gt3 gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L35 (bssn_arithmetic)
+(FPCore (DENDRO_19 DENDRO_3 DENDRO_25 gt3 DENDRO_28 gt0 DENDRO_29 gt5 DENDRO_30) :name "DENDRO_31" (- (+ (+ (+ (* (- DENDRO_19) DENDRO_3) (* DENDRO_25 gt3)) (* DENDRO_28 gt0)) (* DENDRO_29 gt5)) (* DENDRO_30 gt0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L36 (bssn_arithmetic)
+(FPCore (DENDRO_31) :name "DENDRO_32" (/ 1.0 DENDRO_31))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L37 (bssn_arithmetic)
+(FPCore (DENDRO_17 DENDRO_32) :name "DENDRO_33" (* DENDRO_17 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L38 (bssn_arithmetic)
+(FPCore (At1 DENDRO_20) :name "DENDRO_34" (* At1 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L39 (bssn_arithmetic)
+(FPCore (gt1 gt4) :name "DENDRO_35" (* gt1 gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L40 (bssn_arithmetic)
+(FPCore (gt2 gt3) :name "DENDRO_36" (* gt2 gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L41 (bssn_arithmetic)
+(FPCore (DENDRO_35 DENDRO_36) :name "DENDRO_37" (- DENDRO_35 DENDRO_36))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L42 (bssn_arithmetic)
+(FPCore (At2 DENDRO_37) :name "DENDRO_38" (* At2 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L43 (bssn_arithmetic)
+(FPCore (DENDRO_38) :name "DENDRO_39" (- DENDRO_38))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L44 (bssn_arithmetic)
+(FPCore (DENDRO_28 DENDRO_30) :name "DENDRO_40" (+ (- DENDRO_28) DENDRO_30))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L45 (bssn_arithmetic)
+(FPCore (At0 DENDRO_40) :name "DENDRO_41" (* At0 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L46 (bssn_arithmetic)
+(FPCore (DENDRO_32) :name "DENDRO_42" (* 2 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L47 (bssn_arithmetic)
+(FPCore (At0 DENDRO_42) :name "DENDRO_43" (* At0 DENDRO_42))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L48 (bssn_arithmetic)
+(FPCore (At1 DENDRO_22) :name "DENDRO_44" (* At1 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L49 (bssn_arithmetic)
+(FPCore (gt0 gt3) :name "DENDRO_45" (* gt0 gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L50 (bssn_arithmetic)
+(FPCore (DENDRO_29 DENDRO_45) :name "DENDRO_46" (+ (- DENDRO_29) DENDRO_45))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L51 (bssn_arithmetic)
+(FPCore (At2 DENDRO_46) :name "DENDRO_47" (* At2 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L52 (bssn_arithmetic)
+(FPCore (DENDRO_18 DENDRO_32) :name "DENDRO_48" (* DENDRO_18 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L53 (bssn_arithmetic)
+(FPCore (DENDRO_20 grad_0_chi DENDRO_22 grad_2_chi) :name "DENDRO_49" (+ (* DENDRO_20 grad_0_chi) (* DENDRO_22 grad_2_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L54 (bssn_arithmetic)
+(FPCore (DENDRO_26 grad_1_chi DENDRO_49) :name "DENDRO_50" (+ (* (- DENDRO_26) grad_1_chi) DENDRO_49))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L55 (bssn_arithmetic)
+(FPCore (DENDRO_50) :name "DENDRO_51" (* 0.5 DENDRO_50))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L56 (bssn_arithmetic)
+(FPCore (chi) :name "DENDRO_52" (/ 1.0 chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L57 (bssn_arithmetic)
+(FPCore (DENDRO_52 gt0) :name "DENDRO_53" (* DENDRO_52 gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L58 (bssn_arithmetic)
+(FPCore (grad_0_gt1) :name "DENDRO_54" (* 1.0 grad_0_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L59 (bssn_arithmetic)
+(FPCore (grad_1_gt0) :name "DENDRO_55" (* 0.5 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L60 (bssn_arithmetic)
+(FPCore (DENDRO_54 DENDRO_55) :name "DENDRO_56" (- DENDRO_54 DENDRO_55))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L61 (bssn_arithmetic)
+(FPCore (grad_0_gt2) :name "DENDRO_57" (* 1.0 grad_0_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L62 (bssn_arithmetic)
+(FPCore (grad_2_gt0) :name "DENDRO_58" (* 0.5 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L63 (bssn_arithmetic)
+(FPCore (DENDRO_57 DENDRO_58) :name "DENDRO_59" (- DENDRO_57 DENDRO_58))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L64 (bssn_arithmetic)
+(FPCore (grad_0_gt0) :name "DENDRO_60" (* 0.5 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L65 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_60 DENDRO_22 DENDRO_59) :name "DENDRO_61" (+ (* DENDRO_20 DENDRO_60) (* DENDRO_22 DENDRO_59)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L66 (bssn_arithmetic)
+(FPCore (DENDRO_26 DENDRO_56 DENDRO_61) :name "DENDRO_62" (+ (* (- DENDRO_26) DENDRO_56) DENDRO_61))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L67 (bssn_arithmetic)
+(FPCore (DENDRO_51 DENDRO_53 DENDRO_62) :name "DENDRO_63" (+ (* DENDRO_51 DENDRO_53) DENDRO_62))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L68 (bssn_arithmetic)
+(FPCore (grad_1_alpha) :name "DENDRO_64" (* 12 grad_1_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L69 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_64) :name "DENDRO_65" (* DENDRO_32 DENDRO_64))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L70 (bssn_arithmetic)
+(FPCore (DENDRO_22 grad_1_chi) :name "DENDRO_66" (* DENDRO_22 grad_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L71 (bssn_arithmetic)
+(FPCore (DENDRO_37 grad_0_chi) :name "DENDRO_67" (* DENDRO_37 grad_0_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L72 (bssn_arithmetic)
+(FPCore (DENDRO_46 grad_2_chi) :name "DENDRO_68" (* DENDRO_46 grad_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L73 (bssn_arithmetic)
+(FPCore (DENDRO_66 DENDRO_67 DENDRO_68) :name "DENDRO_69" (- (- DENDRO_66 DENDRO_67) DENDRO_68))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L74 (bssn_arithmetic)
+(FPCore (DENDRO_69) :name "DENDRO_70" (* 0.5 DENDRO_69))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L75 (bssn_arithmetic)
+(FPCore (DENDRO_53 DENDRO_70) :name "DENDRO_71" (* DENDRO_53 DENDRO_70))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L76 (bssn_arithmetic)
+(FPCore (DENDRO_37 DENDRO_60) :name "DENDRO_72" (* DENDRO_37 DENDRO_60))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L77 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_56) :name "DENDRO_73" (* DENDRO_22 DENDRO_56))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L78 (bssn_arithmetic)
+(FPCore (DENDRO_46 DENDRO_59) :name "DENDRO_74" (* DENDRO_46 DENDRO_59))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L79 (bssn_arithmetic)
+(FPCore (DENDRO_72 DENDRO_73 DENDRO_74) :name "DENDRO_75" (+ (- DENDRO_72 DENDRO_73) DENDRO_74))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L80 (bssn_arithmetic)
+(FPCore (grad_2_alpha) :name "DENDRO_76" (* 12 grad_2_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L81 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_76) :name "DENDRO_77" (* DENDRO_32 DENDRO_76))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L82 (bssn_arithmetic)
+(FPCore (DENDRO_40 DENDRO_60) :name "DENDRO_78" (* DENDRO_40 DENDRO_60))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L83 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_78) :name "DENDRO_79" (* DENDRO_32 DENDRO_78))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L84 (bssn_arithmetic)
+(FPCore (DENDRO_37 DENDRO_59) :name "DENDRO_80" (* DENDRO_37 DENDRO_59))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L85 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_80) :name "DENDRO_81" (* DENDRO_32 DENDRO_80))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L86 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_56) :name "DENDRO_82" (* DENDRO_20 DENDRO_56))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L87 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_82) :name "DENDRO_83" (* DENDRO_32 DENDRO_82))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L88 (bssn_arithmetic)
+(FPCore (grad_0_chi) :name "DENDRO_84" (* 1.0 grad_0_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L89 (bssn_arithmetic)
+(FPCore (DENDRO_32 gt0) :name "DENDRO_85" (* DENDRO_32 gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L90 (bssn_arithmetic)
+(FPCore (DENDRO_20 grad_1_chi) :name "DENDRO_86" (* DENDRO_20 grad_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L91 (bssn_arithmetic)
+(FPCore (DENDRO_37 grad_2_chi) :name "DENDRO_87" (* DENDRO_37 grad_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L92 (bssn_arithmetic)
+(FPCore (DENDRO_40 grad_0_chi) :name "DENDRO_88" (* DENDRO_40 grad_0_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L93 (bssn_arithmetic)
+(FPCore (DENDRO_86 DENDRO_87 DENDRO_88) :name "DENDRO_89" (- (- DENDRO_86 DENDRO_87) DENDRO_88))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L94 (bssn_arithmetic)
+(FPCore (DENDRO_89) :name "DENDRO_90" (* 0.5 DENDRO_89))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L95 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_84 DENDRO_85 DENDRO_90) :name "DENDRO_91" (* DENDRO_52 (- DENDRO_84 (* DENDRO_85 DENDRO_90))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L96 (bssn_arithmetic)
+(FPCore (grad_0_alpha) :name "DENDRO_92" (* 12 grad_0_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L97 (bssn_arithmetic)
+(FPCore (grad2_0_0_chi) :name "DENDRO_93" (- grad2_0_0_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L98 (bssn_arithmetic)
+(FPCore (DENDRO_78 DENDRO_80 DENDRO_82) :name "DENDRO_94" (+ (- (- DENDRO_78) DENDRO_80) DENDRO_82))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L99 (bssn_arithmetic)
+(FPCore (DENDRO_32 grad_0_chi) :name "DENDRO_95" (* DENDRO_32 grad_0_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L100 (bssn_arithmetic)
+(FPCore (DENDRO_32 grad_1_chi) :name "DENDRO_96" (* DENDRO_32 grad_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L101 (bssn_arithmetic)
+(FPCore (DENDRO_72 DENDRO_73 DENDRO_74) :name "DENDRO_97" (- (+ (- DENDRO_72) DENDRO_73) DENDRO_74))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L102 (bssn_arithmetic)
+(FPCore (DENDRO_32 grad_2_chi) :name "DENDRO_98" (* DENDRO_32 grad_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L103 (bssn_arithmetic)
+(FPCore (DENDRO_52) :name "DENDRO_99" (* 2 DENDRO_52))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L104 (bssn_arithmetic)
+(FPCore (grad_0_gt3) :name "DENDRO_100" (* 0.5 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L105 (bssn_arithmetic)
+(FPCore (grad_1_gt1) :name "DENDRO_101" (* 1.0 grad_1_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L106 (bssn_arithmetic)
+(FPCore (DENDRO_100 DENDRO_101) :name "DENDRO_102" (- DENDRO_100 DENDRO_101))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L107 (bssn_arithmetic)
+(FPCore (grad_0_gt4 grad_1_gt2 grad_2_gt1) :name "DENDRO_103" (+ (- grad_0_gt4 grad_1_gt2) grad_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L108 (bssn_arithmetic)
+(FPCore (DENDRO_20 grad_2_gt0 DENDRO_22 grad_0_gt5) :name "DENDRO_104" (+ (* DENDRO_20 grad_2_gt0) (* DENDRO_22 grad_0_gt5)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L109 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_26 DENDRO_104) :name "DENDRO_105" (+ (* (- DENDRO_103) DENDRO_26) DENDRO_104))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L110 (bssn_arithmetic)
+(FPCore (DENDRO_102 DENDRO_105) :name "DENDRO_106" (* DENDRO_102 DENDRO_105))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L111 (bssn_arithmetic)
+(FPCore (DENDRO_26 grad_0_gt3) :name "DENDRO_107" (* DENDRO_26 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L112 (bssn_arithmetic)
+(FPCore (DENDRO_20 grad_1_gt0) :name "DENDRO_108" (* DENDRO_20 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L113 (bssn_arithmetic)
+(FPCore (grad_0_gt4 grad_1_gt2 grad_2_gt1) :name "DENDRO_109" (- (+ grad_0_gt4 grad_1_gt2) grad_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L114 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_22) :name "DENDRO_110" (* DENDRO_109 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L115 (bssn_arithmetic)
+(FPCore (DENDRO_108 DENDRO_110) :name "DENDRO_111" (+ DENDRO_108 DENDRO_110))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L116 (bssn_arithmetic)
+(FPCore (DENDRO_107 DENDRO_111) :name "DENDRO_112" (+ (- DENDRO_107) DENDRO_111))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L117 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_112) :name "DENDRO_113" (* DENDRO_103 DENDRO_112))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L118 (bssn_arithmetic)
+(FPCore (DENDRO_113) :name "DENDRO_114" (* 0.25 DENDRO_113))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L119 (bssn_arithmetic)
+(FPCore (DENDRO_31) :name "DENDRO_115" (pow DENDRO_31 (- 2)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L120 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_22) :name "DENDRO_116" (* DENDRO_115 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L121 (bssn_arithmetic)
+(FPCore (DENDRO_116) :name "DENDRO_117" (* 4 DENDRO_116))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L122 (bssn_arithmetic)
+(FPCore (grad_0_gt5) :name "DENDRO_118" (* 0.5 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L123 (bssn_arithmetic)
+(FPCore (grad_2_gt2) :name "DENDRO_119" (* 1.0 grad_2_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L124 (bssn_arithmetic)
+(FPCore (DENDRO_119) :name "DENDRO_120" (- DENDRO_119))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L125 (bssn_arithmetic)
+(FPCore (DENDRO_118 DENDRO_120) :name "DENDRO_121" (+ DENDRO_118 DENDRO_120))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L126 (bssn_arithmetic)
+(FPCore (DENDRO_22 grad_0_gt3) :name "DENDRO_122" (* DENDRO_22 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L127 (bssn_arithmetic)
+(FPCore (DENDRO_37 grad_1_gt0) :name "DENDRO_123" (* DENDRO_37 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L128 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_46) :name "DENDRO_124" (* DENDRO_109 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L129 (bssn_arithmetic)
+(FPCore (DENDRO_122 DENDRO_123 DENDRO_124) :name "DENDRO_125" (- (- DENDRO_122 DENDRO_123) DENDRO_124))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L130 (bssn_arithmetic)
+(FPCore (DENDRO_121 DENDRO_125) :name "DENDRO_126" (* DENDRO_121 DENDRO_125))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L131 (bssn_arithmetic)
+(FPCore (DENDRO_37 grad_2_gt0) :name "DENDRO_127" (* DENDRO_37 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L132 (bssn_arithmetic)
+(FPCore (DENDRO_46 grad_0_gt5) :name "DENDRO_128" (* DENDRO_46 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L133 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_22) :name "DENDRO_129" (* DENDRO_103 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L134 (bssn_arithmetic)
+(FPCore (DENDRO_127 DENDRO_128 DENDRO_129) :name "DENDRO_130" (+ (- (- DENDRO_127) DENDRO_128) DENDRO_129))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L135 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_130) :name "DENDRO_131" (* DENDRO_109 DENDRO_130))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L136 (bssn_arithmetic)
+(FPCore (DENDRO_131) :name "DENDRO_132" (* 0.25 DENDRO_131))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L137 (bssn_arithmetic)
+(FPCore (DENDRO_132) :name "DENDRO_133" (- DENDRO_132))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L138 (bssn_arithmetic)
+(FPCore (DENDRO_122 DENDRO_123 DENDRO_124) :name "DENDRO_134" (+ (+ (- DENDRO_122) DENDRO_123) DENDRO_124))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L139 (bssn_arithmetic)
+(FPCore (grad_0_gt5) :name "DENDRO_135" (* 0.25 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L140 (bssn_arithmetic)
+(FPCore (DENDRO_134 DENDRO_135) :name "DENDRO_136" (* DENDRO_134 DENDRO_135))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L141 (bssn_arithmetic)
+(FPCore (grad_0_gt4 grad_1_gt2 grad_2_gt1) :name "DENDRO_137" (+ (+ (- grad_0_gt4) grad_1_gt2) grad_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L142 (bssn_arithmetic)
+(FPCore (DENDRO_127 DENDRO_128 DENDRO_129) :name "DENDRO_138" (- (+ DENDRO_127 DENDRO_128) DENDRO_129))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L143 (bssn_arithmetic)
+(FPCore (DENDRO_138) :name "DENDRO_139" (* 0.5 DENDRO_138))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L144 (bssn_arithmetic)
+(FPCore (DENDRO_37 grad_0_gt5) :name "DENDRO_140" (* DENDRO_37 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L145 (bssn_arithmetic)
+(FPCore (DENDRO_40 grad_2_gt0) :name "DENDRO_141" (* DENDRO_40 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L146 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_20) :name "DENDRO_142" (* DENDRO_103 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L147 (bssn_arithmetic)
+(FPCore (DENDRO_140 DENDRO_141 DENDRO_142) :name "DENDRO_143" (- (+ DENDRO_140 DENDRO_141) DENDRO_142))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L148 (bssn_arithmetic)
+(FPCore (grad_1_gt0) :name "DENDRO_144" (* 0.25 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L149 (bssn_arithmetic)
+(FPCore (DENDRO_143 DENDRO_144) :name "DENDRO_145" (* DENDRO_143 DENDRO_144))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L150 (bssn_arithmetic)
+(FPCore (DENDRO_20 grad_0_gt3) :name "DENDRO_146" (* DENDRO_20 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L151 (bssn_arithmetic)
+(FPCore (DENDRO_40 grad_1_gt0) :name "DENDRO_147" (* DENDRO_40 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L152 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_37) :name "DENDRO_148" (* DENDRO_109 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L153 (bssn_arithmetic)
+(FPCore (DENDRO_146 DENDRO_147 DENDRO_148) :name "DENDRO_149" (+ (+ (- DENDRO_146) DENDRO_147) DENDRO_148))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L154 (bssn_arithmetic)
+(FPCore (grad_2_gt0) :name "DENDRO_150" (* 0.25 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L155 (bssn_arithmetic)
+(FPCore (DENDRO_149 DENDRO_150) :name "DENDRO_151" (* DENDRO_149 DENDRO_150))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L156 (bssn_arithmetic)
+(FPCore (DENDRO_121) :name "DENDRO_152" (* 2 DENDRO_121))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L157 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_37) :name "DENDRO_153" (* DENDRO_115 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L158 (bssn_arithmetic)
+(FPCore (DENDRO_153) :name "DENDRO_154" (* 4 DENDRO_153))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L159 (bssn_arithmetic)
+(FPCore (DENDRO_149 grad_0_gt0) :name "DENDRO_155" (* DENDRO_149 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L160 (bssn_arithmetic)
+(FPCore (DENDRO_155) :name "DENDRO_156" (* 0.25 DENDRO_155))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L161 (bssn_arithmetic)
+(FPCore (DENDRO_78 DENDRO_80 DENDRO_82) :name "DENDRO_157" (- (+ DENDRO_78 DENDRO_80) DENDRO_82))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L162 (bssn_arithmetic)
+(FPCore (DENDRO_157 grad_1_gt0) :name "DENDRO_158" (* DENDRO_157 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L163 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_20) :name "DENDRO_159" (* DENDRO_115 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L164 (bssn_arithmetic)
+(FPCore (DENDRO_159) :name "DENDRO_160" (* 4 DENDRO_159))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L165 (bssn_arithmetic)
+(FPCore (DENDRO_59) :name "DENDRO_161" (* 0.5 DENDRO_59))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L166 (bssn_arithmetic)
+(FPCore (DENDRO_143 grad_0_gt0) :name "DENDRO_162" (* DENDRO_143 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L167 (bssn_arithmetic)
+(FPCore (DENDRO_162) :name "DENDRO_163" (* 0.25 DENDRO_162))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L168 (bssn_arithmetic)
+(FPCore (DENDRO_157 grad_2_gt0) :name "DENDRO_164" (* DENDRO_157 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L169 (bssn_arithmetic)
+(FPCore (DENDRO_153) :name "DENDRO_165" (* 2.0 DENDRO_153))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L170 (bssn_arithmetic)
+(FPCore (DENDRO_138 grad_2_gt0) :name "DENDRO_166" (* DENDRO_138 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L171 (bssn_arithmetic)
+(FPCore (DENDRO_75 grad_0_gt5) :name "DENDRO_167" (* DENDRO_75 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L172 (bssn_arithmetic)
+(FPCore (DENDRO_140 DENDRO_141 DENDRO_142) :name "DENDRO_168" (+ (- (- DENDRO_140) DENDRO_141) DENDRO_142))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L173 (bssn_arithmetic)
+(FPCore (DENDRO_168 DENDRO_37) :name "DENDRO_169" (* DENDRO_168 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L174 (bssn_arithmetic)
+(FPCore (DENDRO_20 grad_2_gt3) :name "DENDRO_170" (* DENDRO_20 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L175 (bssn_arithmetic)
+(FPCore (DENDRO_37 grad_1_gt5) :name "DENDRO_171" (* DENDRO_37 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L176 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_40) :name "DENDRO_172" (* DENDRO_137 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L177 (bssn_arithmetic)
+(FPCore (DENDRO_170 DENDRO_171 DENDRO_172) :name "DENDRO_173" (- (- DENDRO_170 DENDRO_171) DENDRO_172))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L178 (bssn_arithmetic)
+(FPCore (DENDRO_173 DENDRO_22) :name "DENDRO_174" (* DENDRO_173 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L179 (bssn_arithmetic)
+(FPCore (DENDRO_146 DENDRO_147 DENDRO_148) :name "DENDRO_175" (- (- DENDRO_146 DENDRO_147) DENDRO_148))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L180 (bssn_arithmetic)
+(FPCore (DENDRO_175 DENDRO_20) :name "DENDRO_176" (* DENDRO_175 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L181 (bssn_arithmetic)
+(FPCore (grad_2_gt5) :name "DENDRO_177" (* 0.5 grad_2_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L182 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_37) :name "DENDRO_178" (* DENDRO_177 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L183 (bssn_arithmetic)
+(FPCore (DENDRO_121 DENDRO_40) :name "DENDRO_179" (* DENDRO_121 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L184 (bssn_arithmetic)
+(FPCore (grad_1_gt5) :name "DENDRO_180" (* 0.5 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L185 (bssn_arithmetic)
+(FPCore (grad_2_gt4) :name "DENDRO_181" (* 1.0 grad_2_gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L186 (bssn_arithmetic)
+(FPCore (DENDRO_181) :name "DENDRO_182" (- DENDRO_181))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L187 (bssn_arithmetic)
+(FPCore (DENDRO_180 DENDRO_182) :name "DENDRO_183" (+ DENDRO_180 DENDRO_182))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L188 (bssn_arithmetic)
+(FPCore (DENDRO_183 DENDRO_20) :name "DENDRO_184" (* DENDRO_183 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L189 (bssn_arithmetic)
+(FPCore (DENDRO_178 DENDRO_179 DENDRO_184) :name "DENDRO_185" (- (+ (- DENDRO_178) DENDRO_179) DENDRO_184))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L190 (bssn_arithmetic)
+(FPCore (DENDRO_185 DENDRO_46) :name "DENDRO_186" (* DENDRO_185 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L191 (bssn_arithmetic)
+(FPCore (grad_1_gt3) :name "DENDRO_187" (* 0.5 grad_1_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L192 (bssn_arithmetic)
+(FPCore (DENDRO_187 DENDRO_20) :name "DENDRO_188" (* DENDRO_187 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L193 (bssn_arithmetic)
+(FPCore (grad_1_gt4) :name "DENDRO_189" (* 1.0 grad_1_gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L194 (bssn_arithmetic)
+(FPCore (grad_2_gt3) :name "DENDRO_190" (* 0.5 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L195 (bssn_arithmetic)
+(FPCore (DENDRO_189 DENDRO_190) :name "DENDRO_191" (- DENDRO_189 DENDRO_190))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L196 (bssn_arithmetic)
+(FPCore (DENDRO_102 DENDRO_40 DENDRO_188 DENDRO_191 DENDRO_37) :name "DENDRO_192" (- (+ (* DENDRO_102 DENDRO_40) DENDRO_188) (* DENDRO_191 DENDRO_37)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L197 (bssn_arithmetic)
+(FPCore (DENDRO_192 DENDRO_26) :name "DENDRO_193" (* DENDRO_192 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L198 (bssn_arithmetic)
+(FPCore (DENDRO_40 DENDRO_94) :name "DENDRO_194" (* DENDRO_40 DENDRO_94))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L199 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_169 DENDRO_174 DENDRO_176 DENDRO_186 DENDRO_193 DENDRO_194) :name "DENDRO_195" (* DENDRO_115 (+ (+ (+ (- (- DENDRO_169 (* 1.0 DENDRO_174)) (* 1.0 DENDRO_176)) DENDRO_186) DENDRO_193) DENDRO_194)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L200 (bssn_arithmetic)
+(FPCore (grad_0_gt0) :name "DENDRO_196" (* 2.0 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L201 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_37) :name "DENDRO_197" (* DENDRO_105 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L202 (bssn_arithmetic)
+(FPCore (DENDRO_26 grad_2_gt3) :name "DENDRO_198" (* DENDRO_26 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L203 (bssn_arithmetic)
+(FPCore (DENDRO_22 grad_1_gt5) :name "DENDRO_199" (* DENDRO_22 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L204 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_20) :name "DENDRO_200" (* DENDRO_137 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L205 (bssn_arithmetic)
+(FPCore (DENDRO_199 DENDRO_200) :name "DENDRO_201" (+ DENDRO_199 DENDRO_200))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L206 (bssn_arithmetic)
+(FPCore (DENDRO_198 DENDRO_201) :name "DENDRO_202" (+ (- DENDRO_198) DENDRO_201))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L207 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_22) :name "DENDRO_203" (* DENDRO_202 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L208 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_20) :name "DENDRO_204" (* DENDRO_112 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L209 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_22) :name "DENDRO_205" (* DENDRO_177 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L210 (bssn_arithmetic)
+(FPCore (DENDRO_121 DENDRO_20 DENDRO_183 DENDRO_26 DENDRO_205) :name "DENDRO_206" (+ (+ (* (- DENDRO_121) DENDRO_20) (* DENDRO_183 DENDRO_26)) DENDRO_205))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L211 (bssn_arithmetic)
+(FPCore (DENDRO_206 DENDRO_46) :name "DENDRO_207" (* DENDRO_206 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L212 (bssn_arithmetic)
+(FPCore (DENDRO_187 DENDRO_26) :name "DENDRO_208" (* DENDRO_187 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L213 (bssn_arithmetic)
+(FPCore (DENDRO_191 DENDRO_22) :name "DENDRO_209" (* DENDRO_191 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L214 (bssn_arithmetic)
+(FPCore (DENDRO_102 DENDRO_20) :name "DENDRO_210" (* DENDRO_102 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L215 (bssn_arithmetic)
+(FPCore (DENDRO_208 DENDRO_209 DENDRO_210) :name "DENDRO_211" (- (+ (- DENDRO_208) DENDRO_209) DENDRO_210))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L216 (bssn_arithmetic)
+(FPCore (DENDRO_211 DENDRO_26) :name "DENDRO_212" (* DENDRO_211 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L217 (bssn_arithmetic)
+(FPCore (DENDRO_40 DENDRO_62) :name "DENDRO_213" (* DENDRO_40 DENDRO_62))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L218 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_197 DENDRO_203 DENDRO_204 DENDRO_207 DENDRO_212 DENDRO_213) :name "DENDRO_214" (* DENDRO_115 (+ (+ (+ (- (- DENDRO_197 (* 1.0 DENDRO_203)) (* 1.0 DENDRO_204)) DENDRO_207) DENDRO_212) DENDRO_213)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L219 (bssn_arithmetic)
+(FPCore (grad_1_gt0) :name "DENDRO_215" (* 2.0 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L220 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_37) :name "DENDRO_216" (* DENDRO_130 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L221 (bssn_arithmetic)
+(FPCore (DENDRO_22 grad_2_gt3) :name "DENDRO_217" (* DENDRO_22 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L222 (bssn_arithmetic)
+(FPCore (DENDRO_46 grad_1_gt5) :name "DENDRO_218" (* DENDRO_46 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L223 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_37) :name "DENDRO_219" (* DENDRO_137 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L224 (bssn_arithmetic)
+(FPCore (DENDRO_217 DENDRO_218 DENDRO_219) :name "DENDRO_220" (- (- DENDRO_217 DENDRO_218) DENDRO_219))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L225 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_220) :name "DENDRO_221" (* DENDRO_22 DENDRO_220))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L226 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_20) :name "DENDRO_222" (* DENDRO_125 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L227 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_46) :name "DENDRO_223" (* DENDRO_177 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L228 (bssn_arithmetic)
+(FPCore (DENDRO_121 DENDRO_37) :name "DENDRO_224" (* DENDRO_121 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L229 (bssn_arithmetic)
+(FPCore (DENDRO_183 DENDRO_22) :name "DENDRO_225" (* DENDRO_183 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L230 (bssn_arithmetic)
+(FPCore (DENDRO_223 DENDRO_224 DENDRO_225) :name "DENDRO_226" (- (+ (- DENDRO_223) DENDRO_224) DENDRO_225))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L231 (bssn_arithmetic)
+(FPCore (DENDRO_226 DENDRO_46) :name "DENDRO_227" (* DENDRO_226 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L232 (bssn_arithmetic)
+(FPCore (DENDRO_187 DENDRO_22) :name "DENDRO_228" (* DENDRO_187 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L233 (bssn_arithmetic)
+(FPCore (DENDRO_102 DENDRO_37 DENDRO_191 DENDRO_46 DENDRO_228) :name "DENDRO_229" (+ (- (* DENDRO_102 DENDRO_37) (* DENDRO_191 DENDRO_46)) DENDRO_228))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L234 (bssn_arithmetic)
+(FPCore (DENDRO_229 DENDRO_26) :name "DENDRO_230" (* DENDRO_229 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L235 (bssn_arithmetic)
+(FPCore (DENDRO_40 DENDRO_97) :name "DENDRO_231" (* DENDRO_40 DENDRO_97))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L236 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_216 DENDRO_221 DENDRO_222 DENDRO_227 DENDRO_230 DENDRO_231) :name "DENDRO_232" (* DENDRO_115 (+ (+ (+ (- (- DENDRO_216 (* 1.0 DENDRO_221)) (* 1.0 DENDRO_222)) DENDRO_227) DENDRO_230) DENDRO_231)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L237 (bssn_arithmetic)
+(FPCore (grad_2_gt0) :name "DENDRO_233" (* 2.0 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L238 (bssn_arithmetic)
+(FPCore (DENDRO_159) :name "DENDRO_234" (* 2.0 DENDRO_159))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L239 (bssn_arithmetic)
+(FPCore (DENDRO_134 grad_2_gt0) :name "DENDRO_235" (* DENDRO_134 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L240 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_75) :name "DENDRO_236" (* DENDRO_109 DENDRO_75))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L241 (bssn_arithmetic)
+(FPCore (DENDRO_52) :name "DENDRO_237" (* 3 DENDRO_52))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L242 (bssn_arithmetic)
+(FPCore (grad_0_chi grad_1_chi) :name "DENDRO_238" (* grad_0_chi grad_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L243 (bssn_arithmetic)
+(FPCore (DENDRO_20) :name "DENDRO_239" (* 2 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L244 (bssn_arithmetic)
+(FPCore (DENDRO_239 DENDRO_237 DENDRO_238 grad2_0_1_chi) :name "DENDRO_240" (* DENDRO_239 (+ (* (- DENDRO_237) DENDRO_238) (* 2 grad2_0_1_chi))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L245 (bssn_arithmetic)
+(FPCore (DENDRO_237 grad_2_chi) :name "DENDRO_241" (* DENDRO_237 grad_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L246 (bssn_arithmetic)
+(FPCore (DENDRO_37) :name "DENDRO_242" (* 2 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L247 (bssn_arithmetic)
+(FPCore (DENDRO_242 DENDRO_241 grad_0_chi grad2_0_2_chi) :name "DENDRO_243" (* DENDRO_242 (+ (* (- DENDRO_241) grad_0_chi) (* 2 grad2_0_2_chi))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L248 (bssn_arithmetic)
+(FPCore (DENDRO_22) :name "DENDRO_244" (* 2 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L249 (bssn_arithmetic)
+(FPCore (DENDRO_244 DENDRO_241 grad_1_chi grad2_1_2_chi) :name "DENDRO_245" (* DENDRO_244 (+ (* (- DENDRO_241) grad_1_chi) (* 2 grad2_1_2_chi))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L250 (bssn_arithmetic)
+(FPCore (grad_0_chi) :name "DENDRO_246" (* grad_0_chi grad_0_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L251 (bssn_arithmetic)
+(FPCore (DENDRO_40 DENDRO_237 DENDRO_246 grad2_0_0_chi) :name "DENDRO_247" (* DENDRO_40 (+ (* (- DENDRO_237) DENDRO_246) (* 2 grad2_0_0_chi))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L252 (bssn_arithmetic)
+(FPCore (grad_1_chi) :name "DENDRO_248" (* grad_1_chi grad_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L253 (bssn_arithmetic)
+(FPCore (DENDRO_26 DENDRO_237 DENDRO_248 grad2_1_1_chi) :name "DENDRO_249" (* DENDRO_26 (+ (* (- DENDRO_237) DENDRO_248) (* 2 grad2_1_1_chi))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L254 (bssn_arithmetic)
+(FPCore (grad_2_chi) :name "DENDRO_250" (* grad_2_chi grad_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L255 (bssn_arithmetic)
+(FPCore (DENDRO_46 DENDRO_237 DENDRO_250 grad2_2_2_chi) :name "DENDRO_251" (* DENDRO_46 (+ (* (- DENDRO_237) DENDRO_250) (* 2 grad2_2_2_chi))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L256 (bssn_arithmetic)
+(FPCore (DENDRO_197 DENDRO_203 DENDRO_204 DENDRO_207 DENDRO_212 DENDRO_213) :name "DENDRO_252" (- (- (- (+ (+ (* (- 1.0) DENDRO_197) DENDRO_203) DENDRO_204) DENDRO_207) DENDRO_212) DENDRO_213))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L257 (bssn_arithmetic)
+(FPCore (DENDRO_252 DENDRO_96) :name "DENDRO_253" (* (* 2 DENDRO_252) DENDRO_96))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L258 (bssn_arithmetic)
+(FPCore (DENDRO_169 DENDRO_174 DENDRO_176 DENDRO_186 DENDRO_193 DENDRO_194) :name "DENDRO_254" (- (- (- (+ (+ (* (- 1.0) DENDRO_169) DENDRO_174) DENDRO_176) DENDRO_186) DENDRO_193) DENDRO_194))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L259 (bssn_arithmetic)
+(FPCore (DENDRO_254 DENDRO_95) :name "DENDRO_255" (* (* 2 DENDRO_254) DENDRO_95))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L260 (bssn_arithmetic)
+(FPCore (DENDRO_216 DENDRO_221 DENDRO_222 DENDRO_227 DENDRO_230 DENDRO_231) :name "DENDRO_256" (- (- (- (+ (+ (* (- 1.0) DENDRO_216) DENDRO_221) DENDRO_222) DENDRO_227) DENDRO_230) DENDRO_231))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L261 (bssn_arithmetic)
+(FPCore (DENDRO_256 DENDRO_98) :name "DENDRO_257" (* (* 2 DENDRO_256) DENDRO_98))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L262 (bssn_arithmetic)
+(FPCore (DENDRO_240 DENDRO_243 DENDRO_245 DENDRO_247 DENDRO_249 DENDRO_251 DENDRO_253 DENDRO_255 DENDRO_257) :name "DENDRO_258" (+ (+ (+ (+ (+ (+ (- (+ (- DENDRO_240) DENDRO_243) DENDRO_245) DENDRO_247) DENDRO_249) DENDRO_251) DENDRO_253) DENDRO_255) DENDRO_257))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L263 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_85) :name "DENDRO_259" (* DENDRO_52 DENDRO_85))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L264 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_46) :name "DENDRO_260" (* DENDRO_115 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L265 (bssn_arithmetic)
+(FPCore (DENDRO_260) :name "DENDRO_261" (* 4 DENDRO_260))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L266 (bssn_arithmetic)
+(FPCore (grad_0_gt4) :name "DENDRO_262" (* 0.25 grad_0_gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L267 (bssn_arithmetic)
+(FPCore (DENDRO_262) :name "DENDRO_263" (- DENDRO_262))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L268 (bssn_arithmetic)
+(FPCore (grad_1_gt2) :name "DENDRO_264" (* 0.75 grad_1_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L269 (bssn_arithmetic)
+(FPCore (grad_2_gt1) :name "DENDRO_265" (* 0.25 grad_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L270 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_26) :name "DENDRO_266" (* DENDRO_115 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L271 (bssn_arithmetic)
+(FPCore (DENDRO_266) :name "DENDRO_267" (* 4 DENDRO_266))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L272 (bssn_arithmetic)
+(FPCore (DENDRO_267 DENDRO_263 DENDRO_264 DENDRO_265) :name "DENDRO_268" (* DENDRO_267 (+ (+ DENDRO_263 DENDRO_264) DENDRO_265)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L273 (bssn_arithmetic)
+(FPCore (DENDRO_57 DENDRO_58) :name "DENDRO_269" (+ DENDRO_57 DENDRO_58))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L274 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_40) :name "DENDRO_270" (* DENDRO_115 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L275 (bssn_arithmetic)
+(FPCore (DENDRO_270) :name "DENDRO_271" (* 4 DENDRO_270))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L276 (bssn_arithmetic)
+(FPCore (DENDRO_149 grad_1_gt0) :name "DENDRO_272" (* DENDRO_149 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L277 (bssn_arithmetic)
+(FPCore (DENDRO_266) :name "DENDRO_273" (* 3.0 DENDRO_266))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L278 (bssn_arithmetic)
+(FPCore (DENDRO_143 grad_2_gt0) :name "DENDRO_274" (* DENDRO_143 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L279 (bssn_arithmetic)
+(FPCore (DENDRO_260) :name "DENDRO_275" (* 3.0 DENDRO_260))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L280 (bssn_arithmetic)
+(FPCore (grad_0_gt0) :name "DENDRO_276" (* 6.0 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L281 (bssn_arithmetic)
+(FPCore (chi) :name "DENDRO_277" (pow chi (- 2)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L282 (bssn_arithmetic)
+(FPCore (gt1) :name "DENDRO_278" (* 4 gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L283 (bssn_arithmetic)
+(FPCore (gt2) :name "DENDRO_279" (* 4 gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L284 (bssn_arithmetic)
+(FPCore (DENDRO_56) :name "DENDRO_280" (* 0.5 DENDRO_56))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L285 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_280) :name "DENDRO_281" (* DENDRO_105 DENDRO_280))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L286 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_37) :name "DENDRO_282" (* DENDRO_32 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L287 (bssn_arithmetic)
+(FPCore (DENDRO_282) :name "DENDRO_283" (* 4 DENDRO_282))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L288 (bssn_arithmetic)
+(FPCore (grad_0_gt3) :name "DENDRO_284" (* 0.25 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L289 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_284) :name "DENDRO_285" (* DENDRO_105 DENDRO_284))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L290 (bssn_arithmetic)
+(FPCore (DENDRO_137) :name "DENDRO_286" (* 0.5 DENDRO_137))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L291 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_280) :name "DENDRO_287" (* DENDRO_112 DENDRO_280))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L292 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_40) :name "DENDRO_288" (* DENDRO_32 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L293 (bssn_arithmetic)
+(FPCore (DENDRO_288) :name "DENDRO_289" (* 2.0 DENDRO_288))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L294 (bssn_arithmetic)
+(FPCore (DENDRO_26 DENDRO_32) :name "DENDRO_290" (* DENDRO_26 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L295 (bssn_arithmetic)
+(FPCore (DENDRO_290) :name "DENDRO_291" (* 2.0 DENDRO_290))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L296 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_46) :name "DENDRO_292" (* DENDRO_32 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L297 (bssn_arithmetic)
+(FPCore (DENDRO_292) :name "DENDRO_293" (* 2.0 DENDRO_292))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L298 (bssn_arithmetic)
+(FPCore (DENDRO_112 grad_1_gt0) :name "DENDRO_294" (* DENDRO_112 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L299 (bssn_arithmetic)
+(FPCore (DENDRO_62 grad_0_gt3) :name "DENDRO_295" (* DENDRO_62 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L300 (bssn_arithmetic)
+(FPCore (DENDRO_105 grad_1_gt0) :name "DENDRO_296" (* DENDRO_105 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L301 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_62) :name "DENDRO_297" (* DENDRO_103 DENDRO_62))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L302 (bssn_arithmetic)
+(FPCore (DENDRO_32) :name "DENDRO_298" (* 4.0 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L303 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_298) :name "DENDRO_299" (* DENDRO_20 DENDRO_298))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L304 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_298) :name "DENDRO_300" (* DENDRO_22 DENDRO_298))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L305 (bssn_arithmetic)
+(FPCore (grad_1_gt2) :name "DENDRO_301" (* 0.25 grad_1_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L306 (bssn_arithmetic)
+(FPCore (grad_2_gt1) :name "DENDRO_302" (* 0.75 grad_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L307 (bssn_arithmetic)
+(FPCore (DENDRO_115) :name "DENDRO_303" (* 4 DENDRO_115))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L308 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_261 DENDRO_263 DENDRO_301 DENDRO_302 DENDRO_112 DENDRO_267 DENDRO_101 DENDRO_284 DENDRO_117 DENDRO_286 DENDRO_285 DENDRO_154 DENDRO_137 DENDRO_62 DENDRO_281 DENDRO_160 DENDRO_102 DENDRO_287 DENDRO_165 DENDRO_296 DENDRO_297 DENDRO_213 DENDRO_303 DENDRO_54 DENDRO_55 DENDRO_234 DENDRO_294 DENDRO_295 DENDRO_246 DENDRO_277 DENDRO_278 grad_0_Gt1 DENDRO_279 grad_0_Gt2 DENDRO_283 grad2_0_2_gt0 DENDRO_289 grad2_0_0_gt0 DENDRO_291 grad2_1_1_gt0 DENDRO_293 grad2_2_2_gt0 DENDRO_299 grad2_0_1_gt0 DENDRO_300 grad2_1_2_gt0 grad_0_Gt0 gt0) :name "DENDRO_304" (+ (- (- (+ (+ (+ (+ (+ (+ (- (+ (- (- (+ (- (+ (- (* (* (- DENDRO_105) DENDRO_261) (+ (+ DENDRO_263 DENDRO_301) DENDRO_302)) (* (* DENDRO_112 DENDRO_267) (- DENDRO_101 DENDRO_284))) (* DENDRO_117 (+ (* DENDRO_112 DENDRO_286) DENDRO_285))) (* DENDRO_154 (+ (* DENDRO_137 DENDRO_62) DENDRO_281))) (* DENDRO_160 (+ (* (* (- 2) DENDRO_102) DENDRO_62) DENDRO_287))) (* DENDRO_165 (+ DENDRO_296 DENDRO_297))) (* (* DENDRO_213 DENDRO_303) (+ DENDRO_54 DENDRO_55))) (* DENDRO_234 (+ DENDRO_294 DENDRO_295))) (* DENDRO_246 DENDRO_277)) (* DENDRO_278 grad_0_Gt1)) (* DENDRO_279 grad_0_Gt2)) (* DENDRO_283 grad2_0_2_gt0)) (* DENDRO_289 grad2_0_0_gt0)) (* DENDRO_291 grad2_1_1_gt0)) (* DENDRO_293 grad2_2_2_gt0)) (* DENDRO_299 grad2_0_1_gt0)) (* DENDRO_300 grad2_1_2_gt0)) (* (* 4 grad_0_Gt0) gt0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L309 (bssn_arithmetic)
+(FPCore (alpha) :name "DENDRO_305" (* 3 alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L310 (bssn_arithmetic)
+(FPCore (DENDRO_52 gt5) :name "DENDRO_306" (* DENDRO_52 gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L311 (bssn_arithmetic)
+(FPCore (DENDRO_206 DENDRO_306 DENDRO_51) :name "DENDRO_307" (+ DENDRO_206 (* DENDRO_306 DENDRO_51)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L312 (bssn_arithmetic)
+(FPCore (grad_1_alpha) :name "DENDRO_308" (* 4 grad_1_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L313 (bssn_arithmetic)
+(FPCore (DENDRO_308 DENDRO_32) :name "DENDRO_309" (* DENDRO_308 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L314 (bssn_arithmetic)
+(FPCore (DENDRO_306 DENDRO_90) :name "DENDRO_310" (* DENDRO_306 DENDRO_90))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L315 (bssn_arithmetic)
+(FPCore (grad_0_alpha) :name "DENDRO_311" (* 4 grad_0_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L316 (bssn_arithmetic)
+(FPCore (DENDRO_311 DENDRO_32) :name "DENDRO_312" (* DENDRO_311 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L317 (bssn_arithmetic)
+(FPCore (DENDRO_223 DENDRO_32) :name "DENDRO_313" (* DENDRO_223 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L318 (bssn_arithmetic)
+(FPCore (DENDRO_224 DENDRO_32) :name "DENDRO_314" (* DENDRO_224 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L319 (bssn_arithmetic)
+(FPCore (DENDRO_225 DENDRO_32) :name "DENDRO_315" (* DENDRO_225 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L320 (bssn_arithmetic)
+(FPCore (grad_2_chi) :name "DENDRO_316" (* 1.0 grad_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L321 (bssn_arithmetic)
+(FPCore (DENDRO_32 gt5) :name "DENDRO_317" (* DENDRO_32 gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L322 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_316 DENDRO_317 DENDRO_70) :name "DENDRO_318" (* DENDRO_52 (- DENDRO_316 (* DENDRO_317 DENDRO_70))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L323 (bssn_arithmetic)
+(FPCore (grad_2_alpha) :name "DENDRO_319" (* 4 grad_2_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L324 (bssn_arithmetic)
+(FPCore (grad2_2_2_chi) :name "DENDRO_320" (- grad2_2_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L325 (bssn_arithmetic)
+(FPCore (DENDRO_35 DENDRO_36) :name "DENDRO_321" (+ (- DENDRO_35) DENDRO_36))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L326 (bssn_arithmetic)
+(FPCore (DENDRO_118) :name "DENDRO_322" (- DENDRO_118))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L327 (bssn_arithmetic)
+(FPCore (DENDRO_119 DENDRO_322) :name "DENDRO_323" (+ DENDRO_119 DENDRO_322))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L328 (bssn_arithmetic)
+(FPCore (DENDRO_28 DENDRO_30) :name "DENDRO_324" (- DENDRO_28 DENDRO_30))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L329 (bssn_arithmetic)
+(FPCore (DENDRO_180 DENDRO_181) :name "DENDRO_325" (+ (- DENDRO_180) DENDRO_181))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L330 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_321 DENDRO_20 DENDRO_325 DENDRO_323 DENDRO_324) :name "DENDRO_326" (+ (+ (* DENDRO_177 DENDRO_321) (* DENDRO_20 DENDRO_325)) (* DENDRO_323 DENDRO_324)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L331 (bssn_arithmetic)
+(FPCore (DENDRO_24 DENDRO_25) :name "DENDRO_327" (+ (- DENDRO_24) DENDRO_25))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L332 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_323 DENDRO_205 DENDRO_325 DENDRO_327) :name "DENDRO_328" (+ (+ (* DENDRO_20 DENDRO_323) DENDRO_205) (* DENDRO_325 DENDRO_327)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L333 (bssn_arithmetic)
+(FPCore (DENDRO_29 DENDRO_45) :name "DENDRO_329" (- DENDRO_29 DENDRO_45))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L334 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_329) :name "DENDRO_330" (* DENDRO_177 DENDRO_329))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L335 (bssn_arithmetic)
+(FPCore (DENDRO_321 DENDRO_323) :name "DENDRO_331" (* DENDRO_321 DENDRO_323))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L336 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_325) :name "DENDRO_332" (* DENDRO_22 DENDRO_325))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L337 (bssn_arithmetic)
+(FPCore (DENDRO_183) :name "DENDRO_333" (* 0.5 DENDRO_183))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L338 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_333) :name "DENDRO_334" (* DENDRO_105 DENDRO_333))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L339 (bssn_arithmetic)
+(FPCore (DENDRO_334) :name "DENDRO_335" (- DENDRO_334))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L340 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_206) :name "DENDRO_336" (* DENDRO_109 DENDRO_206))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L341 (bssn_arithmetic)
+(FPCore (DENDRO_121) :name "DENDRO_337" (* 0.5 DENDRO_121))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L342 (bssn_arithmetic)
+(FPCore (DENDRO_168 DENDRO_337) :name "DENDRO_338" (* (- DENDRO_168) DENDRO_337))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L343 (bssn_arithmetic)
+(FPCore (DENDRO_59) :name "DENDRO_339" (* 2 DENDRO_59))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L344 (bssn_arithmetic)
+(FPCore (DENDRO_130 grad_2_gt5) :name "DENDRO_340" (* DENDRO_130 grad_2_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L345 (bssn_arithmetic)
+(FPCore (DENDRO_340) :name "DENDRO_341" (* 0.25 DENDRO_340))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L346 (bssn_arithmetic)
+(FPCore (DENDRO_226 grad_0_gt5) :name "DENDRO_342" (* DENDRO_226 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L347 (bssn_arithmetic)
+(FPCore (DENDRO_173 DENDRO_337) :name "DENDRO_343" (* DENDRO_173 DENDRO_337))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L348 (bssn_arithmetic)
+(FPCore (DENDRO_343) :name "DENDRO_344" (- DENDRO_343))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L349 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_185) :name "DENDRO_345" (* DENDRO_109 DENDRO_185))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L350 (bssn_arithmetic)
+(FPCore (DENDRO_220 grad_2_gt5) :name "DENDRO_346" (* DENDRO_220 grad_2_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L351 (bssn_arithmetic)
+(FPCore (DENDRO_346) :name "DENDRO_347" (* 0.25 DENDRO_346))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L352 (bssn_arithmetic)
+(FPCore (DENDRO_226 grad_1_gt5) :name "DENDRO_348" (* DENDRO_226 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L353 (bssn_arithmetic)
+(FPCore (DENDRO_173 DENDRO_59) :name "DENDRO_349" (* DENDRO_173 DENDRO_59))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L354 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_168) :name "DENDRO_350" (* DENDRO_137 DENDRO_168))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L355 (bssn_arithmetic)
+(FPCore (DENDRO_350) :name "DENDRO_351" (* 0.25 DENDRO_350))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L356 (bssn_arithmetic)
+(FPCore (DENDRO_135 DENDRO_220) :name "DENDRO_352" (* DENDRO_135 DENDRO_220))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L357 (bssn_arithmetic)
+(FPCore (grad_1_gt5) :name "DENDRO_353" (* 0.25 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L358 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_353) :name "DENDRO_354" (* DENDRO_130 DENDRO_353))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L359 (bssn_arithmetic)
+(FPCore (DENDRO_150 DENDRO_173) :name "DENDRO_355" (* DENDRO_150 DENDRO_173))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L360 (bssn_arithmetic)
+(FPCore (DENDRO_109) :name "DENDRO_356" (* 0.5 DENDRO_109))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L361 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_254) :name "DENDRO_357" (* DENDRO_115 DENDRO_254))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L362 (bssn_arithmetic)
+(FPCore (DENDRO_357) :name "DENDRO_358" (* 2.0 DENDRO_357))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L363 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_252) :name "DENDRO_359" (* DENDRO_115 DENDRO_252))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L364 (bssn_arithmetic)
+(FPCore (DENDRO_359) :name "DENDRO_360" (* 2.0 DENDRO_359))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L365 (bssn_arithmetic)
+(FPCore (DENDRO_115 DENDRO_256) :name "DENDRO_361" (* DENDRO_115 DENDRO_256))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L366 (bssn_arithmetic)
+(FPCore (DENDRO_361) :name "DENDRO_362" (* 2.0 DENDRO_361))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L367 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_185) :name "DENDRO_363" (* DENDRO_137 DENDRO_185))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L368 (bssn_arithmetic)
+(FPCore (DENDRO_116) :name "DENDRO_364" (* 2.0 DENDRO_116))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L369 (bssn_arithmetic)
+(FPCore (DENDRO_185 grad_2_gt0) :name "DENDRO_365" (* DENDRO_185 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L370 (bssn_arithmetic)
+(FPCore (DENDRO_240 DENDRO_243 DENDRO_245 DENDRO_247 DENDRO_249 DENDRO_251 DENDRO_253 DENDRO_255 DENDRO_257) :name "DENDRO_366" (- (- (- (- (- (- (+ (- DENDRO_240 DENDRO_243) DENDRO_245) DENDRO_247) DENDRO_249) DENDRO_251) DENDRO_253) DENDRO_255) DENDRO_257))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L371 (bssn_arithmetic)
+(FPCore (DENDRO_366 DENDRO_52) :name "DENDRO_367" (* DENDRO_366 DENDRO_52))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L372 (bssn_arithmetic)
+(FPCore (DENDRO_265) :name "DENDRO_368" (- DENDRO_265))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L373 (bssn_arithmetic)
+(FPCore (DENDRO_267 DENDRO_262 DENDRO_264 DENDRO_368) :name "DENDRO_369" (* DENDRO_267 (+ (+ DENDRO_262 DENDRO_264) DENDRO_368)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L374 (bssn_arithmetic)
+(FPCore (DENDRO_271 DENDRO_150 DENDRO_57) :name "DENDRO_370" (* DENDRO_271 (+ (- DENDRO_150) DENDRO_57)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L375 (bssn_arithmetic)
+(FPCore (DENDRO_130 grad_0_gt5) :name "DENDRO_371" (* DENDRO_130 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L376 (bssn_arithmetic)
+(FPCore (DENDRO_270) :name "DENDRO_372" (* 3.0 DENDRO_270))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L377 (bssn_arithmetic)
+(FPCore (DENDRO_220 grad_1_gt5) :name "DENDRO_373" (* DENDRO_220 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L378 (bssn_arithmetic)
+(FPCore (DENDRO_115) :name "DENDRO_374" (* 6.0 DENDRO_115))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L379 (bssn_arithmetic)
+(FPCore (gt4) :name "DENDRO_375" (* 4 gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L380 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_333) :name "DENDRO_376" (* (- DENDRO_202) DENDRO_333))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L381 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_191) :name "DENDRO_377" (* DENDRO_105 DENDRO_191))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L382 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_202) :name "DENDRO_378" (* DENDRO_103 DENDRO_202))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L383 (bssn_arithmetic)
+(FPCore (DENDRO_378) :name "DENDRO_379" (* 0.25 DENDRO_378))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L384 (bssn_arithmetic)
+(FPCore (grad_2_gt3) :name "DENDRO_380" (* 0.25 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L385 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_380) :name "DENDRO_381" (* DENDRO_105 DENDRO_380))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L386 (bssn_arithmetic)
+(FPCore (DENDRO_202 grad_1_gt5) :name "DENDRO_382" (* DENDRO_202 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L387 (bssn_arithmetic)
+(FPCore (DENDRO_206 grad_2_gt3) :name "DENDRO_383" (* DENDRO_206 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L388 (bssn_arithmetic)
+(FPCore (DENDRO_105 grad_1_gt5) :name "DENDRO_384" (* DENDRO_105 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L389 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_206) :name "DENDRO_385" (* DENDRO_103 DENDRO_206))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L390 (bssn_arithmetic)
+(FPCore (grad_0_gt4) :name "DENDRO_386" (* 0.75 grad_0_gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L391 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_271 DENDRO_301 DENDRO_368 DENDRO_386 DENDRO_117 DENDRO_191 DENDRO_206 DENDRO_376 DENDRO_160 DENDRO_377 DENDRO_379 DENDRO_202 DENDRO_356 DENDRO_381 DENDRO_165 DENDRO_384 DENDRO_385 DENDRO_267 DENDRO_189 DENDRO_380 DENDRO_207 DENDRO_303 DENDRO_180 DENDRO_181 DENDRO_250 DENDRO_277 DENDRO_279 grad_2_Gt0 DENDRO_283 grad2_0_2_gt5 DENDRO_289 grad2_0_0_gt5 DENDRO_291 grad2_1_1_gt5 DENDRO_293 grad2_2_2_gt5 DENDRO_299 grad2_0_1_gt5 DENDRO_300 grad2_1_2_gt5 DENDRO_364 DENDRO_382 DENDRO_383 DENDRO_375 grad_2_Gt1 grad_2_Gt2 gt5) :name "DENDRO_387" (+ (+ (+ (- (- (+ (+ (+ (+ (+ (- (- (- (- (+ (+ (+ (* (* (- DENDRO_105) DENDRO_271) (+ (+ DENDRO_301 DENDRO_368) DENDRO_386)) (* DENDRO_117 (+ (* (* 2 DENDRO_191) DENDRO_206) DENDRO_376))) (* DENDRO_160 (+ DENDRO_377 DENDRO_379))) (* DENDRO_160 (+ (* DENDRO_202 DENDRO_356) DENDRO_381))) (* DENDRO_165 (+ DENDRO_384 DENDRO_385))) (* (* DENDRO_202 DENDRO_267) (- DENDRO_189 DENDRO_380))) (* (* DENDRO_207 DENDRO_303) (+ DENDRO_180 DENDRO_181))) (* DENDRO_250 DENDRO_277)) (* DENDRO_279 grad_2_Gt0)) (* DENDRO_283 grad2_0_2_gt5)) (* DENDRO_289 grad2_0_0_gt5)) (* DENDRO_291 grad2_1_1_gt5)) (* DENDRO_293 grad2_2_2_gt5)) (* DENDRO_299 grad2_0_1_gt5)) (* DENDRO_300 grad2_1_2_gt5)) (* DENDRO_364 (+ DENDRO_382 DENDRO_383))) (* DENDRO_375 grad_2_Gt1)) (* (* 4 grad_2_Gt2) gt5)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L392 (bssn_arithmetic)
+(FPCore (DENDRO_52 gt3) :name "DENDRO_388" (* DENDRO_52 gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L393 (bssn_arithmetic)
+(FPCore (DENDRO_319 DENDRO_32) :name "DENDRO_389" (* DENDRO_319 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L394 (bssn_arithmetic)
+(FPCore (DENDRO_208 DENDRO_32) :name "DENDRO_390" (* DENDRO_208 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L395 (bssn_arithmetic)
+(FPCore (DENDRO_209 DENDRO_32) :name "DENDRO_391" (* DENDRO_209 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L396 (bssn_arithmetic)
+(FPCore (DENDRO_210 DENDRO_32) :name "DENDRO_392" (* DENDRO_210 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L397 (bssn_arithmetic)
+(FPCore (grad_1_chi) :name "DENDRO_393" (* 1.0 grad_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L398 (bssn_arithmetic)
+(FPCore (DENDRO_32 gt3) :name "DENDRO_394" (* DENDRO_32 gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L399 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_393 DENDRO_394 DENDRO_51) :name "DENDRO_395" (* DENDRO_52 (- DENDRO_393 (* DENDRO_394 DENDRO_51))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L400 (bssn_arithmetic)
+(FPCore (grad2_1_1_chi) :name "DENDRO_396" (- grad2_1_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L401 (bssn_arithmetic)
+(FPCore (DENDRO_100 DENDRO_101) :name "DENDRO_397" (+ (- DENDRO_100) DENDRO_101))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L402 (bssn_arithmetic)
+(FPCore (DENDRO_188 DENDRO_191 DENDRO_321 DENDRO_324 DENDRO_397) :name "DENDRO_398" (+ (+ DENDRO_188 (* DENDRO_191 DENDRO_321)) (* DENDRO_324 DENDRO_397)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L403 (bssn_arithmetic)
+(FPCore (DENDRO_187 DENDRO_327) :name "DENDRO_399" (* DENDRO_187 DENDRO_327))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L404 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_397) :name "DENDRO_400" (* DENDRO_20 DENDRO_397))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L405 (bssn_arithmetic)
+(FPCore (DENDRO_191 DENDRO_329 DENDRO_228 DENDRO_321 DENDRO_397) :name "DENDRO_401" (+ (+ (* DENDRO_191 DENDRO_329) DENDRO_228) (* DENDRO_321 DENDRO_397)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L406 (bssn_arithmetic)
+(FPCore (DENDRO_173 DENDRO_56) :name "DENDRO_402" (* DENDRO_173 DENDRO_56))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L407 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_175) :name "DENDRO_403" (* DENDRO_137 DENDRO_175))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L408 (bssn_arithmetic)
+(FPCore (DENDRO_403) :name "DENDRO_404" (* 0.25 DENDRO_403))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L409 (bssn_arithmetic)
+(FPCore (DENDRO_144 DENDRO_173) :name "DENDRO_405" (* DENDRO_144 DENDRO_173))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L410 (bssn_arithmetic)
+(FPCore (DENDRO_103) :name "DENDRO_406" (* 0.5 DENDRO_103))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L411 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_353) :name "DENDRO_407" (* DENDRO_125 DENDRO_353))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L412 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_220) :name "DENDRO_408" (* DENDRO_109 DENDRO_220))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L413 (bssn_arithmetic)
+(FPCore (DENDRO_408) :name "DENDRO_409" (* 0.25 DENDRO_408))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L414 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_183) :name "DENDRO_410" (* DENDRO_125 DENDRO_183))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L415 (bssn_arithmetic)
+(FPCore (DENDRO_102) :name "DENDRO_411" (* 0.5 DENDRO_102))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L416 (bssn_arithmetic)
+(FPCore (DENDRO_173 DENDRO_411) :name "DENDRO_412" (* DENDRO_173 DENDRO_411))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L417 (bssn_arithmetic)
+(FPCore (DENDRO_412) :name "DENDRO_413" (- DENDRO_412))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L418 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_192) :name "DENDRO_414" (* DENDRO_103 DENDRO_192))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L419 (bssn_arithmetic)
+(FPCore (DENDRO_191) :name "DENDRO_415" (* 0.5 DENDRO_191))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L420 (bssn_arithmetic)
+(FPCore (DENDRO_220 DENDRO_415) :name "DENDRO_416" (* DENDRO_220 DENDRO_415))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L421 (bssn_arithmetic)
+(FPCore (DENDRO_183 DENDRO_229) :name "DENDRO_417" (* (* 2 DENDRO_183) DENDRO_229))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L422 (bssn_arithmetic)
+(FPCore (DENDRO_202 grad_1_gt3) :name "DENDRO_418" (* DENDRO_202 grad_1_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L423 (bssn_arithmetic)
+(FPCore (DENDRO_418) :name "DENDRO_419" (* 0.25 DENDRO_418))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L424 (bssn_arithmetic)
+(FPCore (DENDRO_211 grad_2_gt3) :name "DENDRO_420" (* DENDRO_211 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L425 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_415) :name "DENDRO_421" (* DENDRO_125 DENDRO_415))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L426 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_229) :name "DENDRO_422" (* DENDRO_103 DENDRO_229))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L427 (bssn_arithmetic)
+(FPCore (DENDRO_175 DENDRO_411) :name "DENDRO_423" (* (- DENDRO_175) DENDRO_411))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L428 (bssn_arithmetic)
+(FPCore (DENDRO_192 DENDRO_56) :name "DENDRO_424" (* (* 2 DENDRO_192) DENDRO_56))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L429 (bssn_arithmetic)
+(FPCore (DENDRO_112 grad_1_gt3) :name "DENDRO_425" (* DENDRO_112 grad_1_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L430 (bssn_arithmetic)
+(FPCore (DENDRO_425) :name "DENDRO_426" (* 0.25 DENDRO_425))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L431 (bssn_arithmetic)
+(FPCore (DENDRO_211 grad_0_gt3) :name "DENDRO_427" (* DENDRO_211 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L432 (bssn_arithmetic)
+(FPCore (DENDRO_192 grad_1_gt0) :name "DENDRO_428" (* DENDRO_192 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L433 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_192) :name "DENDRO_429" (* DENDRO_137 DENDRO_192))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L434 (bssn_arithmetic)
+(FPCore (DENDRO_229 grad_1_gt5) :name "DENDRO_430" (* DENDRO_229 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L435 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_229) :name "DENDRO_431" (* DENDRO_109 DENDRO_229))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L436 (bssn_arithmetic)
+(FPCore (DENDRO_301) :name "DENDRO_432" (- DENDRO_301))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L437 (bssn_arithmetic)
+(FPCore (DENDRO_261 DENDRO_262 DENDRO_302 DENDRO_432) :name "DENDRO_433" (* DENDRO_261 (+ (+ DENDRO_262 DENDRO_302) DENDRO_432)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L438 (bssn_arithmetic)
+(FPCore (DENDRO_271 DENDRO_144 DENDRO_54) :name "DENDRO_434" (* DENDRO_271 (+ (- DENDRO_144) DENDRO_54)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L439 (bssn_arithmetic)
+(FPCore (DENDRO_271 DENDRO_265 DENDRO_386 DENDRO_432) :name "DENDRO_435" (* DENDRO_271 (+ (+ DENDRO_265 DENDRO_386) DENDRO_432)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L440 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_284) :name "DENDRO_436" (* DENDRO_202 DENDRO_284))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L441 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_380) :name "DENDRO_437" (* DENDRO_112 DENDRO_380))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L442 (bssn_arithmetic)
+(FPCore (DENDRO_112 grad_0_gt3) :name "DENDRO_438" (* DENDRO_112 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L443 (bssn_arithmetic)
+(FPCore (DENDRO_202 grad_2_gt3) :name "DENDRO_439" (* DENDRO_202 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L444 (bssn_arithmetic)
+(FPCore (DENDRO_154 DENDRO_100 DENDRO_202 DENDRO_437 DENDRO_112 DENDRO_190 DENDRO_436 DENDRO_193 DENDRO_303 DENDRO_101 DENDRO_230 DENDRO_189 DENDRO_248 DENDRO_277 DENDRO_275 DENDRO_439 DENDRO_278 grad_1_Gt0 DENDRO_283 grad2_0_2_gt3 DENDRO_289 grad2_0_0_gt3 DENDRO_291 grad2_1_1_gt3 DENDRO_293 grad2_2_2_gt3 DENDRO_299 grad2_0_1_gt3 DENDRO_300 grad2_1_2_gt3 DENDRO_372 DENDRO_438 DENDRO_375 grad_1_Gt2 grad_1_Gt1 gt3) :name "DENDRO_440" (+ (+ (- (- (- (+ (+ (+ (+ (+ (- (- (- (- (- (* (- DENDRO_154) (+ (* DENDRO_100 DENDRO_202) DENDRO_437)) (* DENDRO_154 (+ (* DENDRO_112 DENDRO_190) DENDRO_436))) (* (* DENDRO_193 DENDRO_303) (+ DENDRO_100 DENDRO_101))) (* (* DENDRO_230 DENDRO_303) (+ DENDRO_189 DENDRO_190))) (* DENDRO_248 DENDRO_277)) (* DENDRO_275 DENDRO_439)) (* DENDRO_278 grad_1_Gt0)) (* DENDRO_283 grad2_0_2_gt3)) (* DENDRO_289 grad2_0_0_gt3)) (* DENDRO_291 grad2_1_1_gt3)) (* DENDRO_293 grad2_2_2_gt3)) (* DENDRO_299 grad2_0_1_gt3)) (* DENDRO_300 grad2_1_2_gt3)) (* DENDRO_372 DENDRO_438)) (* DENDRO_375 grad_1_Gt2)) (* (* 4 grad_1_Gt1) gt3)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L445 (bssn_arithmetic)
+(FPCore (DENDRO_324 DENDRO_60) :name "DENDRO_441" (* DENDRO_324 DENDRO_60))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L446 (bssn_arithmetic)
+(FPCore (DENDRO_321 DENDRO_59) :name "DENDRO_442" (* DENDRO_321 DENDRO_59))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L447 (bssn_arithmetic)
+(FPCore (DENDRO_327 DENDRO_56 DENDRO_61) :name "DENDRO_443" (+ (* DENDRO_327 DENDRO_56) DENDRO_61))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L448 (bssn_arithmetic)
+(FPCore (DENDRO_321 DENDRO_60 DENDRO_329 DENDRO_59 DENDRO_73) :name "DENDRO_444" (+ (+ (* DENDRO_321 DENDRO_60) (* DENDRO_329 DENDRO_59)) DENDRO_73))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L449 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_161) :name "DENDRO_445" (* DENDRO_130 DENDRO_161))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L450 (bssn_arithmetic)
+(FPCore (DENDRO_168 grad_0_gt0) :name "DENDRO_446" (* DENDRO_168 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L451 (bssn_arithmetic)
+(FPCore (DENDRO_446) :name "DENDRO_447" (* 0.25 DENDRO_446))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L452 (bssn_arithmetic)
+(FPCore (DENDRO_94 grad_2_gt0) :name "DENDRO_448" (* DENDRO_94 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L453 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_135) :name "DENDRO_449" (* DENDRO_125 DENDRO_135))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L454 (bssn_arithmetic)
+(FPCore (DENDRO_144 DENDRO_168) :name "DENDRO_450" (* DENDRO_144 DENDRO_168))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L455 (bssn_arithmetic)
+(FPCore (DENDRO_150 DENDRO_175) :name "DENDRO_451" (* DENDRO_150 DENDRO_175))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L456 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_161) :name "DENDRO_452" (* DENDRO_125 DENDRO_161))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L457 (bssn_arithmetic)
+(FPCore (DENDRO_175 grad_0_gt0) :name "DENDRO_453" (* DENDRO_175 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L458 (bssn_arithmetic)
+(FPCore (DENDRO_453) :name "DENDRO_454" (* 0.25 DENDRO_453))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L459 (bssn_arithmetic)
+(FPCore (DENDRO_94 grad_1_gt0) :name "DENDRO_455" (* DENDRO_94 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L460 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_97) :name "DENDRO_456" (* DENDRO_109 DENDRO_97))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L461 (bssn_arithmetic)
+(FPCore (DENDRO_97 grad_0_gt5) :name "DENDRO_457" (* DENDRO_97 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L462 (bssn_arithmetic)
+(FPCore (DENDRO_175 grad_1_gt0) :name "DENDRO_458" (* DENDRO_175 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L463 (bssn_arithmetic)
+(FPCore (DENDRO_168 grad_2_gt0) :name "DENDRO_459" (* DENDRO_168 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L464 (bssn_arithmetic)
+(FPCore (DENDRO_202 grad_1_gt0) :name "DENDRO_460" (* DENDRO_202 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L465 (bssn_arithmetic)
+(FPCore (DENDRO_105 grad_0_gt3) :name "DENDRO_461" (* DENDRO_105 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L466 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_112) :name "DENDRO_462" (* DENDRO_109 DENDRO_112))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L467 (bssn_arithmetic)
+(FPCore (DENDRO_461 DENDRO_462) :name "DENDRO_463" (+ DENDRO_461 DENDRO_462))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L468 (bssn_arithmetic)
+(FPCore (DENDRO_220 grad_2_gt0) :name "DENDRO_464" (* DENDRO_220 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L469 (bssn_arithmetic)
+(FPCore (DENDRO_125 grad_0_gt5) :name "DENDRO_465" (* DENDRO_125 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L470 (bssn_arithmetic)
+(FPCore (DENDRO_131 DENDRO_465) :name "DENDRO_466" (+ DENDRO_131 DENDRO_465))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L471 (bssn_arithmetic)
+(FPCore (DENDRO_135 DENDRO_168) :name "DENDRO_467" (* DENDRO_135 DENDRO_168))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L472 (bssn_arithmetic)
+(FPCore (DENDRO_121 DENDRO_226) :name "DENDRO_468" (* (- DENDRO_121) DENDRO_226))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L473 (bssn_arithmetic)
+(FPCore (DENDRO_206 DENDRO_286 DENDRO_384) :name "DENDRO_469" (+ (* DENDRO_206 DENDRO_286) (* 0.25 DENDRO_384)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L474 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_175) :name "DENDRO_470" (* DENDRO_109 DENDRO_175))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L475 (bssn_arithmetic)
+(FPCore (DENDRO_470) :name "DENDRO_471" (* 0.25 DENDRO_470))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L476 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_415) :name "DENDRO_472" (* DENDRO_112 DENDRO_415))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L477 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_411) :name "DENDRO_473" (* (- DENDRO_202) DENDRO_411))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L478 (bssn_arithmetic)
+(FPCore (DENDRO_472 DENDRO_473) :name "DENDRO_474" (+ DENDRO_472 DENDRO_473))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L479 (bssn_arithmetic)
+(FPCore (DENDRO_59 DENDRO_94) :name "DENDRO_475" (* DENDRO_59 DENDRO_94))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L480 (bssn_arithmetic)
+(FPCore (DENDRO_296 DENDRO_356 DENDRO_62) :name "DENDRO_476" (+ (* 0.25 DENDRO_296) (* DENDRO_356 DENDRO_62)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L481 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_150) :name "DENDRO_477" (* DENDRO_130 DENDRO_150))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L482 (bssn_arithmetic)
+(FPCore (DENDRO_105) :name "DENDRO_478" (* 0.25 DENDRO_105))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L483 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_478 DENDRO_180 DENDRO_62) :name "DENDRO_479" (+ (* DENDRO_137 DENDRO_478) (* DENDRO_180 DENDRO_62)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L484 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_337) :name "DENDRO_480" (* (- DENDRO_130) DENDRO_337))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L485 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_97) :name "DENDRO_481" (* DENDRO_177 DENDRO_97))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L486 (bssn_arithmetic)
+(FPCore (DENDRO_150 DENDRO_168) :name "DENDRO_482" (* DENDRO_150 DENDRO_168))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L487 (bssn_arithmetic)
+(FPCore (DENDRO_185 DENDRO_60) :name "DENDRO_483" (* DENDRO_185 DENDRO_60))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L488 (bssn_arithmetic)
+(FPCore (DENDRO_161 DENDRO_168 DENDRO_483) :name "DENDRO_484" (+ (* DENDRO_161 DENDRO_168) DENDRO_483))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L489 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_478) :name "DENDRO_485" (* DENDRO_103 DENDRO_478))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L490 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_478 DENDRO_206 DENDRO_55) :name "DENDRO_486" (+ (* DENDRO_109 DENDRO_478) (* DENDRO_206 DENDRO_55)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L491 (bssn_arithmetic)
+(FPCore (DENDRO_102 DENDRO_206) :name "DENDRO_487" (* DENDRO_102 DENDRO_206))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L492 (bssn_arithmetic)
+(FPCore (DENDRO_377) :name "DENDRO_488" (* 0.5 DENDRO_377))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L493 (bssn_arithmetic)
+(FPCore (DENDRO_487 DENDRO_488) :name "DENDRO_489" (+ (- DENDRO_487) DENDRO_488))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L494 (bssn_arithmetic)
+(FPCore (DENDRO_185 DENDRO_55) :name "DENDRO_490" (* DENDRO_185 DENDRO_55))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L495 (bssn_arithmetic)
+(FPCore (DENDRO_135 DENDRO_175 DENDRO_490) :name "DENDRO_491" (+ (* DENDRO_135 DENDRO_175) DENDRO_490))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L496 (bssn_arithmetic)
+(FPCore (DENDRO_226 DENDRO_286) :name "DENDRO_492" (* DENDRO_226 DENDRO_286))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L497 (bssn_arithmetic)
+(FPCore (DENDRO_352 DENDRO_354) :name "DENDRO_493" (+ DENDRO_352 DENDRO_354))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L498 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_202) :name "DENDRO_494" (* DENDRO_137 DENDRO_202))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L499 (bssn_arithmetic)
+(FPCore (DENDRO_494) :name "DENDRO_495" (* 0.25 DENDRO_494))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L500 (bssn_arithmetic)
+(FPCore (DENDRO_100 DENDRO_206) :name "DENDRO_496" (* DENDRO_100 DENDRO_206))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L501 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_353 DENDRO_496) :name "DENDRO_497" (+ (* DENDRO_112 DENDRO_353) DENDRO_496))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L502 (bssn_arithmetic)
+(FPCore (DENDRO_109) :name "DENDRO_498" (* 0.25 DENDRO_109))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L503 (bssn_arithmetic)
+(FPCore (DENDRO_168 DENDRO_498 DENDRO_490) :name "DENDRO_499" (+ (* DENDRO_168 DENDRO_498) DENDRO_490))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L504 (bssn_arithmetic)
+(FPCore (DENDRO_220 DENDRO_337) :name "DENDRO_500" (* DENDRO_220 DENDRO_337))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L505 (bssn_arithmetic)
+(FPCore (DENDRO_500) :name "DENDRO_501" (- DENDRO_500))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L506 (bssn_arithmetic)
+(FPCore (DENDRO_125) :name "DENDRO_502" (* 0.25 DENDRO_125))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L507 (bssn_arithmetic)
+(FPCore (DENDRO_502 grad_2_gt5) :name "DENDRO_503" (* DENDRO_502 grad_2_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L508 (bssn_arithmetic)
+(FPCore (DENDRO_226 DENDRO_356 DENDRO_503) :name "DENDRO_504" (+ (* DENDRO_226 DENDRO_356) DENDRO_503))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L509 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_280) :name "DENDRO_505" (* DENDRO_202 DENDRO_280))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L510 (bssn_arithmetic)
+(FPCore (DENDRO_106 DENDRO_191 DENDRO_62) :name "DENDRO_506" (+ (* (- 0.5) DENDRO_106) (* DENDRO_191 DENDRO_62)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L511 (bssn_arithmetic)
+(FPCore (DENDRO_173) :name "DENDRO_507" (* 0.25 DENDRO_173))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L512 (bssn_arithmetic)
+(FPCore (DENDRO_507 grad_0_gt0) :name "DENDRO_508" (* DENDRO_507 grad_0_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L513 (bssn_arithmetic)
+(FPCore (DENDRO_161 DENDRO_175) :name "DENDRO_509" (* DENDRO_161 DENDRO_175))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L514 (bssn_arithmetic)
+(FPCore (DENDRO_508 DENDRO_509) :name "DENDRO_510" (+ DENDRO_508 DENDRO_509))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L515 (bssn_arithmetic)
+(FPCore (DENDRO_356 DENDRO_94 DENDRO_450) :name "DENDRO_511" (+ (* DENDRO_356 DENDRO_94) DENDRO_450))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L516 (bssn_arithmetic)
+(FPCore (DENDRO_137) :name "DENDRO_512" (* 0.25 DENDRO_137))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L517 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_512) :name "DENDRO_513" (* DENDRO_130 DENDRO_512))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L518 (bssn_arithmetic)
+(FPCore (DENDRO_161 DENDRO_220) :name "DENDRO_514" (* DENDRO_161 DENDRO_220))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L519 (bssn_arithmetic)
+(FPCore (DENDRO_180 DENDRO_97) :name "DENDRO_515" (* DENDRO_180 DENDRO_97))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L520 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_220) :name "DENDRO_516" (* DENDRO_137 DENDRO_220))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L521 (bssn_arithmetic)
+(FPCore (DENDRO_125 grad_1_gt5) :name "DENDRO_517" (* DENDRO_125 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L522 (bssn_arithmetic)
+(FPCore (DENDRO_408 DENDRO_517) :name "DENDRO_518" (+ DENDRO_408 DENDRO_517))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L523 (bssn_arithmetic)
+(FPCore (DENDRO_266) :name "DENDRO_519" (* 1.0 DENDRO_266))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L524 (bssn_arithmetic)
+(FPCore (grad2_0_2_chi) :name "DENDRO_520" (- grad2_0_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L525 (bssn_arithmetic)
+(FPCore (DENDRO_321 grad_0_gt5) :name "DENDRO_521" (* DENDRO_321 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L526 (bssn_arithmetic)
+(FPCore (DENDRO_324 grad_2_gt0) :name "DENDRO_522" (* DENDRO_324 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L527 (bssn_arithmetic)
+(FPCore (DENDRO_95) :name "DENDRO_523" (* 0.5 DENDRO_95))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L528 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_327 DENDRO_104) :name "DENDRO_524" (+ (* DENDRO_103 DENDRO_327) DENDRO_104))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L529 (bssn_arithmetic)
+(FPCore (DENDRO_96) :name "DENDRO_525" (* 0.5 DENDRO_96))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L530 (bssn_arithmetic)
+(FPCore (DENDRO_329 grad_0_gt5) :name "DENDRO_526" (* DENDRO_329 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L531 (bssn_arithmetic)
+(FPCore (DENDRO_321 grad_2_gt0) :name "DENDRO_527" (* DENDRO_321 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L532 (bssn_arithmetic)
+(FPCore (DENDRO_98) :name "DENDRO_528" (* 0.5 DENDRO_98))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L533 (bssn_arithmetic)
+(FPCore (gt2) :name "DENDRO_529" (* 2.0 gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L534 (bssn_arithmetic)
+(FPCore (DENDRO_529 grad_0_Gt0) :name "DENDRO_530" (* DENDRO_529 grad_0_Gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L535 (bssn_arithmetic)
+(FPCore (gt4) :name "DENDRO_531" (* 2.0 gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L536 (bssn_arithmetic)
+(FPCore (DENDRO_531 grad_0_Gt1) :name "DENDRO_532" (* DENDRO_531 grad_0_Gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L537 (bssn_arithmetic)
+(FPCore (gt5) :name "DENDRO_533" (* 2.0 gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L538 (bssn_arithmetic)
+(FPCore (DENDRO_533 grad_0_Gt2) :name "DENDRO_534" (* DENDRO_533 grad_0_Gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L539 (bssn_arithmetic)
+(FPCore (grad_2_Gt0) :name "DENDRO_535" (* 2.0 grad_2_Gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L540 (bssn_arithmetic)
+(FPCore (DENDRO_535 gt0) :name "DENDRO_536" (* DENDRO_535 gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L541 (bssn_arithmetic)
+(FPCore (grad_2_Gt1) :name "DENDRO_537" (* 2.0 grad_2_Gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L542 (bssn_arithmetic)
+(FPCore (DENDRO_537 gt1) :name "DENDRO_538" (* DENDRO_537 gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L543 (bssn_arithmetic)
+(FPCore (DENDRO_529 grad_2_Gt2) :name "DENDRO_539" (* DENDRO_529 grad_2_Gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L544 (bssn_arithmetic)
+(FPCore (DENDRO_277 grad_2_chi) :name "DENDRO_540" (* DENDRO_277 grad_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L545 (bssn_arithmetic)
+(FPCore (DENDRO_540 grad_0_chi) :name "DENDRO_541" (* (- DENDRO_540) grad_0_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L546 (bssn_arithmetic)
+(FPCore (DENDRO_283 grad2_0_2_gt2) :name "DENDRO_542" (* DENDRO_283 grad2_0_2_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L547 (bssn_arithmetic)
+(FPCore (DENDRO_289 grad2_0_0_gt2) :name "DENDRO_543" (* DENDRO_289 grad2_0_0_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L548 (bssn_arithmetic)
+(FPCore (DENDRO_291 grad2_1_1_gt2) :name "DENDRO_544" (* DENDRO_291 grad2_1_1_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L549 (bssn_arithmetic)
+(FPCore (DENDRO_293 grad2_2_2_gt2) :name "DENDRO_545" (* DENDRO_293 grad2_2_2_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L550 (bssn_arithmetic)
+(FPCore (DENDRO_299 grad2_0_1_gt2) :name "DENDRO_546" (* (- DENDRO_299) grad2_0_1_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L551 (bssn_arithmetic)
+(FPCore (DENDRO_300 grad2_1_2_gt2) :name "DENDRO_547" (* (- DENDRO_300) grad2_1_2_gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L552 (bssn_arithmetic)
+(FPCore (DENDRO_32 gt2) :name "DENDRO_548" (* DENDRO_32 gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L553 (bssn_arithmetic)
+(FPCore (DENDRO_358 grad_0_gt2 DENDRO_360 grad_1_gt2 DENDRO_362 grad_2_gt2 DENDRO_367 DENDRO_548 DENDRO_530 DENDRO_532 DENDRO_534 DENDRO_536 DENDRO_538 DENDRO_539 DENDRO_541 DENDRO_542 DENDRO_543 DENDRO_544 DENDRO_545 DENDRO_546 DENDRO_547 DENDRO_99 DENDRO_520 DENDRO_523 DENDRO_142 DENDRO_521 DENDRO_522 DENDRO_524 DENDRO_525 DENDRO_528 DENDRO_129 DENDRO_526 DENDRO_527) :name "DENDRO_549" (- (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (* DENDRO_358 grad_0_gt2) (* DENDRO_360 grad_1_gt2)) (* DENDRO_362 grad_2_gt2)) (* DENDRO_367 DENDRO_548)) DENDRO_530) DENDRO_532) DENDRO_534) DENDRO_536) DENDRO_538) DENDRO_539) DENDRO_541) DENDRO_542) DENDRO_543) DENDRO_544) DENDRO_545) DENDRO_546) DENDRO_547) (* DENDRO_99 (+ (+ (+ DENDRO_520 (* DENDRO_523 (+ (+ DENDRO_142 DENDRO_521) DENDRO_522))) (* DENDRO_524 DENDRO_525)) (* DENDRO_528 (+ (+ DENDRO_129 DENDRO_526) DENDRO_527))))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L554 (bssn_arithmetic)
+(FPCore (DENDRO_140 DENDRO_32) :name "DENDRO_550" (* DENDRO_140 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L555 (bssn_arithmetic)
+(FPCore (DENDRO_141 DENDRO_32) :name "DENDRO_551" (* DENDRO_141 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L556 (bssn_arithmetic)
+(FPCore (DENDRO_142 DENDRO_32) :name "DENDRO_552" (* DENDRO_142 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L557 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_548 DENDRO_89 grad_2_chi) :name "DENDRO_553" (* DENDRO_52 (+ (* (- DENDRO_548) DENDRO_89) grad_2_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L558 (bssn_arithmetic)
+(FPCore (grad_0_alpha) :name "DENDRO_554" (* 2.0 grad_0_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L559 (bssn_arithmetic)
+(FPCore (DENDRO_127 DENDRO_32) :name "DENDRO_555" (* DENDRO_127 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L560 (bssn_arithmetic)
+(FPCore (DENDRO_128 DENDRO_32) :name "DENDRO_556" (* DENDRO_128 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L561 (bssn_arithmetic)
+(FPCore (DENDRO_129 DENDRO_32) :name "DENDRO_557" (* DENDRO_129 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L562 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_548 DENDRO_69 grad_0_chi) :name "DENDRO_558" (* DENDRO_52 (+ (* (- DENDRO_548) DENDRO_69) grad_0_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L563 (bssn_arithmetic)
+(FPCore (grad_2_alpha) :name "DENDRO_559" (* 2.0 grad_2_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L564 (bssn_arithmetic)
+(FPCore (grad_1_alpha) :name "DENDRO_560" (* 2.0 grad_1_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L565 (bssn_arithmetic)
+(FPCore (DENDRO_52 gt2) :name "DENDRO_561" (* DENDRO_52 gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L566 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_105 DENDRO_50 DENDRO_561) :name "DENDRO_562" (* DENDRO_32 (+ DENDRO_105 (* DENDRO_50 DENDRO_561))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L567 (bssn_arithmetic)
+(FPCore (DENDRO_554 DENDRO_550 DENDRO_551 DENDRO_552 DENDRO_553 DENDRO_559 DENDRO_555 DENDRO_556 DENDRO_557 DENDRO_558 DENDRO_560 DENDRO_562 grad2_0_2_alpha) :name "DENDRO_563" (- (+ (+ (* DENDRO_554 (- (+ (- (- DENDRO_550) DENDRO_551) DENDRO_552) DENDRO_553)) (* DENDRO_559 (- (+ (- (- DENDRO_555) DENDRO_556) DENDRO_557) DENDRO_558))) (* DENDRO_560 DENDRO_562)) (* 4 grad2_0_2_alpha)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L568 (bssn_arithmetic)
+(FPCore (DENDRO_173 grad_2_gt0) :name "DENDRO_564" (* DENDRO_173 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L569 (bssn_arithmetic)
+(FPCore (DENDRO_175 grad_0_gt5 DENDRO_564) :name "DENDRO_565" (+ (* DENDRO_175 grad_0_gt5) DENDRO_564))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L570 (bssn_arithmetic)
+(FPCore (DENDRO_516) :name "DENDRO_566" (* 0.25 DENDRO_516))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L571 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_135 DENDRO_481) :name "DENDRO_567" (+ (* DENDRO_130 DENDRO_135) DENDRO_481))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L572 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_333) :name "DENDRO_568" (* DENDRO_112 DENDRO_333))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L573 (bssn_arithmetic)
+(FPCore (DENDRO_568) :name "DENDRO_569" (- DENDRO_568))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L574 (bssn_arithmetic)
+(FPCore (DENDRO_354 DENDRO_503) :name "DENDRO_570" (+ DENDRO_354 DENDRO_503))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L575 (bssn_arithmetic)
+(FPCore (DENDRO_175 DENDRO_337) :name "DENDRO_571" (* (- DENDRO_175) DENDRO_337))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L576 (bssn_arithmetic)
+(FPCore (DENDRO_286 DENDRO_94) :name "DENDRO_572" (* DENDRO_286 DENDRO_94))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L577 (bssn_arithmetic)
+(FPCore (DENDRO_150 DENDRO_220) :name "DENDRO_573" (* DENDRO_150 DENDRO_220))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L578 (bssn_arithmetic)
+(FPCore (DENDRO_449 DENDRO_515) :name "DENDRO_574" (+ DENDRO_449 DENDRO_515))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L579 (bssn_arithmetic)
+(FPCore (DENDRO_173 grad_1_gt0) :name "DENDRO_575" (* DENDRO_173 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L580 (bssn_arithmetic)
+(FPCore (DENDRO_470 DENDRO_575) :name "DENDRO_576" (+ DENDRO_470 DENDRO_575))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L581 (bssn_arithmetic)
+(FPCore (DENDRO_105 grad_2_gt3) :name "DENDRO_577" (* DENDRO_105 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L582 (bssn_arithmetic)
+(FPCore (DENDRO_112 grad_1_gt5 DENDRO_577) :name "DENDRO_578" (+ (* DENDRO_112 grad_1_gt5) DENDRO_577))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L583 (bssn_arithmetic)
+(FPCore (DENDRO_462) :name "DENDRO_579" (* 0.25 DENDRO_462))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L584 (bssn_arithmetic)
+(FPCore (DENDRO_190 DENDRO_62) :name "DENDRO_580" (* DENDRO_190 DENDRO_62))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L585 (bssn_arithmetic)
+(FPCore (DENDRO_144 DENDRO_202 DENDRO_580) :name "DENDRO_581" (+ (* DENDRO_144 DENDRO_202) DENDRO_580))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L586 (bssn_arithmetic)
+(FPCore (DENDRO_116 DENDRO_494 DENDRO_578 DENDRO_154 DENDRO_479 DENDRO_485 DENDRO_183 DENDRO_62 DENDRO_486 DENDRO_160 DENDRO_114 DENDRO_506 DENDRO_579 DENDRO_581 DENDRO_261 DENDRO_335 DENDRO_469 DENDRO_267 DENDRO_437 DENDRO_474 DENDRO_271 DENDRO_297 DENDRO_476) :name "DENDRO_582" (- (- (- (+ (+ (- (- (* DENDRO_116 (+ DENDRO_494 DENDRO_578)) (* DENDRO_154 (+ DENDRO_479 DENDRO_485))) (* DENDRO_154 (+ (* (- DENDRO_183) DENDRO_62) DENDRO_486))) (* DENDRO_160 (+ DENDRO_114 DENDRO_506))) (* DENDRO_160 (+ DENDRO_579 DENDRO_581))) (* DENDRO_261 (+ DENDRO_335 DENDRO_469))) (* DENDRO_267 (+ DENDRO_437 DENDRO_474))) (* DENDRO_271 (+ (* 0.5 DENDRO_297) DENDRO_476))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L587 (bssn_arithmetic)
+(FPCore (DENDRO_168 grad_0_gt3) :name "DENDRO_583" (* DENDRO_168 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L588 (bssn_arithmetic)
+(FPCore (DENDRO_130 grad_2_gt3) :name "DENDRO_584" (* DENDRO_130 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L589 (bssn_arithmetic)
+(FPCore (DENDRO_382) :name "DENDRO_585" (* 0.25 DENDRO_382))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L590 (bssn_arithmetic)
+(FPCore (DENDRO_183 DENDRO_226) :name "DENDRO_586" (* (- DENDRO_183) DENDRO_226))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L591 (bssn_arithmetic)
+(FPCore (DENDRO_135 DENDRO_173 DENDRO_185 DENDRO_406) :name "DENDRO_587" (+ (* DENDRO_135 DENDRO_173) (* DENDRO_185 DENDRO_406)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L592 (bssn_arithmetic)
+(FPCore (DENDRO_191 DENDRO_211) :name "DENDRO_588" (* DENDRO_191 DENDRO_211))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L593 (bssn_arithmetic)
+(FPCore (DENDRO_192 DENDRO_356) :name "DENDRO_589" (* DENDRO_192 DENDRO_356))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L594 (bssn_arithmetic)
+(FPCore (DENDRO_173 DENDRO_284 DENDRO_589) :name "DENDRO_590" (+ (* DENDRO_173 DENDRO_284) DENDRO_589))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L595 (bssn_arithmetic)
+(FPCore (DENDRO_220 DENDRO_380) :name "DENDRO_591" (* DENDRO_220 DENDRO_380))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L596 (bssn_arithmetic)
+(FPCore (DENDRO_168 DENDRO_280) :name "DENDRO_592" (* DENDRO_168 DENDRO_280))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L597 (bssn_arithmetic)
+(FPCore (DENDRO_509 DENDRO_592) :name "DENDRO_593" (+ DENDRO_509 DENDRO_592))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L598 (bssn_arithmetic)
+(FPCore (DENDRO_185 DENDRO_56 DENDRO_349) :name "DENDRO_594" (+ (* DENDRO_185 DENDRO_56) (* 0.5 DENDRO_349)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L599 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_168) :name "DENDRO_595" (* DENDRO_103 DENDRO_168))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L600 (bssn_arithmetic)
+(FPCore (DENDRO_595) :name "DENDRO_596" (* 0.25 DENDRO_595))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L601 (bssn_arithmetic)
+(FPCore (DENDRO_226 DENDRO_406) :name "DENDRO_597" (* DENDRO_226 DENDRO_406))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L602 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_498 DENDRO_496) :name "DENDRO_598" (+ (* DENDRO_202 DENDRO_498) DENDRO_496))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L603 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_333) :name "DENDRO_599" (* DENDRO_130 DENDRO_333))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L604 (bssn_arithmetic)
+(FPCore (DENDRO_599) :name "DENDRO_600" (- DENDRO_599))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L605 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_229) :name "DENDRO_601" (* DENDRO_177 DENDRO_229))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L606 (bssn_arithmetic)
+(FPCore (DENDRO_220 DENDRO_333 DENDRO_601) :name "DENDRO_602" (+ (* (- DENDRO_220) DENDRO_333) DENDRO_601))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L607 (bssn_arithmetic)
+(FPCore (DENDRO_118 DENDRO_192) :name "DENDRO_603" (* DENDRO_118 DENDRO_192))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L608 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_507 DENDRO_603) :name "DENDRO_604" (+ (* DENDRO_103 DENDRO_507) DENDRO_603))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L609 (bssn_arithmetic)
+(FPCore (DENDRO_187 DENDRO_206) :name "DENDRO_605" (* DENDRO_187 DENDRO_206))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L610 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_380 DENDRO_605) :name "DENDRO_606" (+ (* DENDRO_202 DENDRO_380) DENDRO_605))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L611 (bssn_arithmetic)
+(FPCore (DENDRO_202 DENDRO_415) :name "DENDRO_607" (* DENDRO_202 DENDRO_415))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L612 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_507) :name "DENDRO_608" (* DENDRO_137 DENDRO_507))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L613 (bssn_arithmetic)
+(FPCore (DENDRO_100 DENDRO_185 DENDRO_173 DENDRO_498) :name "DENDRO_609" (+ (* DENDRO_100 DENDRO_185) (* DENDRO_173 DENDRO_498)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L614 (bssn_arithmetic)
+(FPCore (DENDRO_168 DENDRO_411) :name "DENDRO_610" (* (- DENDRO_168) DENDRO_411))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L615 (bssn_arithmetic)
+(FPCore (DENDRO_192 DENDRO_59) :name "DENDRO_611" (* DENDRO_192 DENDRO_59))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L616 (bssn_arithmetic)
+(FPCore (DENDRO_402 DENDRO_611) :name "DENDRO_612" (+ (* 0.5 DENDRO_402) DENDRO_611))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L617 (bssn_arithmetic)
+(FPCore (DENDRO_478 grad_1_gt3) :name "DENDRO_613" (* DENDRO_478 grad_1_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L618 (bssn_arithmetic)
+(FPCore (DENDRO_436 DENDRO_613) :name "DENDRO_614" (+ DENDRO_436 DENDRO_613))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L619 (bssn_arithmetic)
+(FPCore (DENDRO_211 DENDRO_356) :name "DENDRO_615" (* DENDRO_211 DENDRO_356))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L620 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_415) :name "DENDRO_616" (* DENDRO_130 DENDRO_415))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L621 (bssn_arithmetic)
+(FPCore (DENDRO_103) :name "DENDRO_617" (* 0.25 DENDRO_103))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L622 (bssn_arithmetic)
+(FPCore (DENDRO_118 DENDRO_229) :name "DENDRO_618" (* DENDRO_118 DENDRO_229))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L623 (bssn_arithmetic)
+(FPCore (DENDRO_220 DENDRO_617 DENDRO_618) :name "DENDRO_619" (+ (* DENDRO_220 DENDRO_617) DENDRO_618))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L624 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_130) :name "DENDRO_620" (* DENDRO_103 DENDRO_130))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L625 (bssn_arithmetic)
+(FPCore (DENDRO_270) :name "DENDRO_621" (* 1.0 DENDRO_270))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L626 (bssn_arithmetic)
+(FPCore (grad2_1_2_chi) :name "DENDRO_622" (- grad2_1_2_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L627 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_324 DENDRO_170 DENDRO_321 grad_1_gt5) :name "DENDRO_623" (+ (+ (* DENDRO_137 DENDRO_324) DENDRO_170) (* DENDRO_321 grad_1_gt5)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L628 (bssn_arithmetic)
+(FPCore (DENDRO_327 grad_2_gt3) :name "DENDRO_624" (* DENDRO_327 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L629 (bssn_arithmetic)
+(FPCore (DENDRO_329 grad_1_gt5) :name "DENDRO_625" (* DENDRO_329 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L630 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_321) :name "DENDRO_626" (* DENDRO_137 DENDRO_321))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L631 (bssn_arithmetic)
+(FPCore (DENDRO_32 gt4) :name "DENDRO_627" (* DENDRO_32 gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L632 (bssn_arithmetic)
+(FPCore (DENDRO_283 grad2_0_2_gt4 DENDRO_289 grad2_0_0_gt4 DENDRO_291 grad2_1_1_gt4 DENDRO_293 grad2_2_2_gt4 DENDRO_299 grad2_0_1_gt4 DENDRO_300 grad2_1_2_gt4 DENDRO_529 grad_1_Gt0 DENDRO_531 grad_1_Gt1 grad_2_Gt2 DENDRO_533 grad_1_Gt2 DENDRO_535 gt1 DENDRO_537 gt3 DENDRO_540 grad_1_chi) :name "DENDRO_628" (- (+ (+ (+ (+ (+ (+ (- (- (+ (+ (+ (* DENDRO_283 grad2_0_2_gt4) (* DENDRO_289 grad2_0_0_gt4)) (* DENDRO_291 grad2_1_1_gt4)) (* DENDRO_293 grad2_2_2_gt4)) (* DENDRO_299 grad2_0_1_gt4)) (* DENDRO_300 grad2_1_2_gt4)) (* DENDRO_529 grad_1_Gt0)) (* DENDRO_531 grad_1_Gt1)) (* DENDRO_531 grad_2_Gt2)) (* DENDRO_533 grad_1_Gt2)) (* DENDRO_535 gt1)) (* DENDRO_537 gt3)) (* DENDRO_540 grad_1_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L633 (bssn_arithmetic)
+(FPCore (DENDRO_358 grad_0_gt4 DENDRO_360 grad_1_gt4 DENDRO_362 grad_2_gt4 DENDRO_367 DENDRO_627 DENDRO_628 DENDRO_99 DENDRO_523 DENDRO_623 DENDRO_525 DENDRO_201 DENDRO_624 DENDRO_528 DENDRO_217 DENDRO_625 DENDRO_626 DENDRO_622) :name "DENDRO_629" (- (+ (+ (+ (+ (* DENDRO_358 grad_0_gt4) (* DENDRO_360 grad_1_gt4)) (* DENDRO_362 grad_2_gt4)) (* DENDRO_367 DENDRO_627)) DENDRO_628) (* DENDRO_99 (+ (+ (+ (* DENDRO_523 DENDRO_623) (* DENDRO_525 (+ DENDRO_201 DENDRO_624))) (* DENDRO_528 (+ (+ DENDRO_217 DENDRO_625) DENDRO_626))) DENDRO_622))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L634 (bssn_arithmetic)
+(FPCore (DENDRO_199 DENDRO_32 DENDRO_200) :name "DENDRO_630" (+ (* DENDRO_199 DENDRO_32) (* DENDRO_200 DENDRO_32)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L635 (bssn_arithmetic)
+(FPCore (DENDRO_198 DENDRO_32 DENDRO_52 DENDRO_50 DENDRO_627 grad_2_chi DENDRO_630) :name "DENDRO_631" (+ (- (* (- DENDRO_198) DENDRO_32) (* DENDRO_52 (+ (* (- DENDRO_50) DENDRO_627) grad_2_chi))) DENDRO_630))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L636 (bssn_arithmetic)
+(FPCore (DENDRO_217 DENDRO_32) :name "DENDRO_632" (* DENDRO_217 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L637 (bssn_arithmetic)
+(FPCore (DENDRO_218 DENDRO_32) :name "DENDRO_633" (* DENDRO_218 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L638 (bssn_arithmetic)
+(FPCore (DENDRO_219 DENDRO_32) :name "DENDRO_634" (* DENDRO_219 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L639 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_627 DENDRO_69 grad_1_chi) :name "DENDRO_635" (* DENDRO_52 (+ (* (- DENDRO_627) DENDRO_69) grad_1_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L640 (bssn_arithmetic)
+(FPCore (DENDRO_52 gt4) :name "DENDRO_636" (* DENDRO_52 gt4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L641 (bssn_arithmetic)
+(FPCore (DENDRO_636 DENDRO_89) :name "DENDRO_637" (* DENDRO_636 DENDRO_89))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L642 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_554 DENDRO_173 DENDRO_637 DENDRO_559 DENDRO_632 DENDRO_633 DENDRO_634 DENDRO_635 DENDRO_560 DENDRO_631 grad2_1_2_alpha) :name "DENDRO_638" (- (+ (+ (* (* DENDRO_32 DENDRO_554) (+ DENDRO_173 DENDRO_637)) (* DENDRO_559 (- (- (- DENDRO_632 DENDRO_633) DENDRO_634) DENDRO_635))) (* DENDRO_560 DENDRO_631)) (* 4 grad2_1_2_alpha)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L643 (bssn_arithmetic)
+(FPCore (DENDRO_430) :name "DENDRO_639" (* 1.0 DENDRO_430))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L644 (bssn_arithmetic)
+(FPCore (DENDRO_429) :name "DENDRO_640" (* 0.5 DENDRO_429))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L645 (bssn_arithmetic)
+(FPCore (DENDRO_620) :name "DENDRO_641" (* 0.25 DENDRO_620))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L646 (bssn_arithmetic)
+(FPCore (DENDRO_352 DENDRO_503) :name "DENDRO_642" (+ DENDRO_352 DENDRO_503))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L647 (bssn_arithmetic)
+(FPCore (DENDRO_121 DENDRO_192) :name "DENDRO_643" (* DENDRO_121 DENDRO_192))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L648 (bssn_arithmetic)
+(FPCore (DENDRO_605 DENDRO_607) :name "DENDRO_644" (+ DENDRO_605 DENDRO_607))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L649 (bssn_arithmetic)
+(FPCore (DENDRO_220 DENDRO_353) :name "DENDRO_645" (* DENDRO_220 DENDRO_353))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L650 (bssn_arithmetic)
+(FPCore (DENDRO_436 DENDRO_437) :name "DENDRO_646" (+ DENDRO_436 DENDRO_437))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L651 (bssn_arithmetic)
+(FPCore (DENDRO_192 DENDRO_58) :name "DENDRO_647" (* DENDRO_192 DENDRO_58))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L652 (bssn_arithmetic)
+(FPCore (DENDRO_168 DENDRO_284 DENDRO_647) :name "DENDRO_648" (+ (* DENDRO_168 DENDRO_284) DENDRO_647))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L653 (bssn_arithmetic)
+(FPCore (DENDRO_211 DENDRO_406 DENDRO_613) :name "DENDRO_649" (+ (* DENDRO_211 DENDRO_406) DENDRO_613))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L654 (bssn_arithmetic)
+(FPCore (DENDRO_130 DENDRO_380 DENDRO_618) :name "DENDRO_650" (+ (* DENDRO_130 DENDRO_380) DENDRO_618))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L655 (bssn_arithmetic)
+(FPCore (DENDRO_153) :name "DENDRO_651" (* 1.0 DENDRO_153))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L656 (bssn_arithmetic)
+(FPCore (DENDRO_154 DENDRO_569 DENDRO_598 DENDRO_261 DENDRO_190 DENDRO_206 DENDRO_376 DENDRO_585 DENDRO_621 DENDRO_113 DENDRO_463 DENDRO_651 DENDRO_378 DENDRO_578) :name "DENDRO_652" (- (- (- (* (- DENDRO_154) (+ DENDRO_569 DENDRO_598)) (* DENDRO_261 (+ (+ (* DENDRO_190 DENDRO_206) DENDRO_376) DENDRO_585))) (* DENDRO_621 (+ DENDRO_113 DENDRO_463))) (* DENDRO_651 (+ DENDRO_378 DENDRO_578))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L657 (bssn_arithmetic)
+(FPCore (DENDRO_501 DENDRO_600) :name "DENDRO_653" (+ DENDRO_501 DENDRO_600))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L658 (bssn_arithmetic)
+(FPCore (DENDRO_175 DENDRO_284) :name "DENDRO_654" (* DENDRO_175 DENDRO_284))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L659 (bssn_arithmetic)
+(FPCore (DENDRO_102 DENDRO_211) :name "DENDRO_655" (* (- DENDRO_102) DENDRO_211))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L660 (bssn_arithmetic)
+(FPCore (DENDRO_229 DENDRO_286) :name "DENDRO_656" (* DENDRO_229 DENDRO_286))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L661 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_380 DENDRO_656) :name "DENDRO_657" (+ (* DENDRO_125 DENDRO_380) DENDRO_656))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L662 (bssn_arithmetic)
+(FPCore (DENDRO_56 DENDRO_94) :name "DENDRO_658" (* DENDRO_56 DENDRO_94))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L663 (bssn_arithmetic)
+(FPCore (DENDRO_294) :name "DENDRO_659" (* 0.25 DENDRO_294))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L664 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_150 DENDRO_406 DENDRO_97) :name "DENDRO_660" (+ (* DENDRO_125 DENDRO_150) (* DENDRO_406 DENDRO_97)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L665 (bssn_arithmetic)
+(FPCore (DENDRO_183 DENDRO_97) :name "DENDRO_661" (* DENDRO_183 DENDRO_97))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L666 (bssn_arithmetic)
+(FPCore (DENDRO_126) :name "DENDRO_662" (* 0.5 DENDRO_126))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L667 (bssn_arithmetic)
+(FPCore (DENDRO_661 DENDRO_662) :name "DENDRO_663" (- (- DENDRO_661) DENDRO_662))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L668 (bssn_arithmetic)
+(FPCore (DENDRO_508 DENDRO_592) :name "DENDRO_664" (+ DENDRO_508 DENDRO_592))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L669 (bssn_arithmetic)
+(FPCore (DENDRO_406 DENDRO_94 DENDRO_451) :name "DENDRO_665" (+ (* DENDRO_406 DENDRO_94) DENDRO_451))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L670 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_512 DENDRO_580) :name "DENDRO_666" (+ (* DENDRO_112 DENDRO_512) DENDRO_580))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L671 (bssn_arithmetic)
+(FPCore (DENDRO_121 DENDRO_229) :name "DENDRO_667" (* DENDRO_121 DENDRO_229))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L672 (bssn_arithmetic)
+(FPCore (DENDRO_410) :name "DENDRO_668" (* 0.5 DENDRO_410))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L673 (bssn_arithmetic)
+(FPCore (DENDRO_667 DENDRO_668) :name "DENDRO_669" (- (- DENDRO_667) DENDRO_668))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L674 (bssn_arithmetic)
+(FPCore (DENDRO_211 DENDRO_286) :name "DENDRO_670" (* DENDRO_211 DENDRO_286))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L675 (bssn_arithmetic)
+(FPCore (DENDRO_175 DENDRO_617 DENDRO_647) :name "DENDRO_671" (+ (* DENDRO_175 DENDRO_617) DENDRO_647))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L676 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_411) :name "DENDRO_672" (* (- DENDRO_112) DENDRO_411))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L677 (bssn_arithmetic)
+(FPCore (DENDRO_187 DENDRO_62) :name "DENDRO_673" (* DENDRO_187 DENDRO_62))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L678 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_502 DENDRO_190 DENDRO_97) :name "DENDRO_674" (+ (* DENDRO_137 DENDRO_502) (* DENDRO_190 DENDRO_97)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L679 (bssn_arithmetic)
+(FPCore (DENDRO_144 DENDRO_175) :name "DENDRO_675" (* DENDRO_144 DENDRO_175))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L680 (bssn_arithmetic)
+(FPCore (DENDRO_192 DENDRO_60) :name "DENDRO_676" (* DENDRO_192 DENDRO_60))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L681 (bssn_arithmetic)
+(FPCore (DENDRO_175 DENDRO_280 DENDRO_676) :name "DENDRO_677" (+ (* DENDRO_175 DENDRO_280) DENDRO_676))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L682 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_502) :name "DENDRO_678" (* DENDRO_109 DENDRO_502))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L683 (bssn_arithmetic)
+(FPCore (DENDRO_229 DENDRO_58) :name "DENDRO_679" (* DENDRO_229 DENDRO_58))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L684 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_502 DENDRO_679) :name "DENDRO_680" (+ (* DENDRO_103 DENDRO_502) DENDRO_679))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L685 (bssn_arithmetic)
+(FPCore (DENDRO_260) :name "DENDRO_681" (* 1.0 DENDRO_260))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L686 (bssn_arithmetic)
+(FPCore (grad2_0_1_chi) :name "DENDRO_682" (- grad2_0_1_chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L687 (bssn_arithmetic)
+(FPCore (DENDRO_324 grad_1_gt0) :name "DENDRO_683" (* DENDRO_324 grad_1_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L688 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_321) :name "DENDRO_684" (* DENDRO_109 DENDRO_321))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L689 (bssn_arithmetic)
+(FPCore (DENDRO_327 grad_0_gt3) :name "DENDRO_685" (* DENDRO_327 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L690 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_329 DENDRO_122 DENDRO_321 grad_1_gt0) :name "DENDRO_686" (+ (+ (* DENDRO_109 DENDRO_329) DENDRO_122) (* DENDRO_321 grad_1_gt0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L691 (bssn_arithmetic)
+(FPCore (gt1) :name "DENDRO_687" (* 2.0 gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L692 (bssn_arithmetic)
+(FPCore (DENDRO_687 grad_0_Gt0) :name "DENDRO_688" (* DENDRO_687 grad_0_Gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L693 (bssn_arithmetic)
+(FPCore (grad_0_Gt1 gt3) :name "DENDRO_689" (* (* 2.0 grad_0_Gt1) gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L694 (bssn_arithmetic)
+(FPCore (DENDRO_531 grad_0_Gt2) :name "DENDRO_690" (* DENDRO_531 grad_0_Gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L695 (bssn_arithmetic)
+(FPCore (grad_1_Gt0 gt0) :name "DENDRO_691" (* (* 2.0 grad_1_Gt0) gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L696 (bssn_arithmetic)
+(FPCore (DENDRO_687 grad_1_Gt1) :name "DENDRO_692" (* DENDRO_687 grad_1_Gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L697 (bssn_arithmetic)
+(FPCore (DENDRO_529 grad_1_Gt2) :name "DENDRO_693" (* DENDRO_529 grad_1_Gt2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L698 (bssn_arithmetic)
+(FPCore (DENDRO_238 DENDRO_277) :name "DENDRO_694" (* (- DENDRO_238) DENDRO_277))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L699 (bssn_arithmetic)
+(FPCore (DENDRO_283 grad2_0_2_gt1) :name "DENDRO_695" (* DENDRO_283 grad2_0_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L700 (bssn_arithmetic)
+(FPCore (DENDRO_289 grad2_0_0_gt1) :name "DENDRO_696" (* DENDRO_289 grad2_0_0_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L701 (bssn_arithmetic)
+(FPCore (DENDRO_291 grad2_1_1_gt1) :name "DENDRO_697" (* DENDRO_291 grad2_1_1_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L702 (bssn_arithmetic)
+(FPCore (DENDRO_293 grad2_2_2_gt1) :name "DENDRO_698" (* DENDRO_293 grad2_2_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L703 (bssn_arithmetic)
+(FPCore (DENDRO_299 grad2_0_1_gt1) :name "DENDRO_699" (* (- DENDRO_299) grad2_0_1_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L704 (bssn_arithmetic)
+(FPCore (DENDRO_300 grad2_1_2_gt1) :name "DENDRO_700" (* (- DENDRO_300) grad2_1_2_gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L705 (bssn_arithmetic)
+(FPCore (DENDRO_32 gt1) :name "DENDRO_701" (* DENDRO_32 gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L706 (bssn_arithmetic)
+(FPCore (DENDRO_358 grad_0_gt1 DENDRO_360 grad_1_gt1 DENDRO_362 grad_2_gt1 DENDRO_367 DENDRO_701 DENDRO_688 DENDRO_689 DENDRO_690 DENDRO_691 DENDRO_692 DENDRO_693 DENDRO_694 DENDRO_695 DENDRO_696 DENDRO_697 DENDRO_698 DENDRO_699 DENDRO_700 DENDRO_99 DENDRO_523 DENDRO_146 DENDRO_683 DENDRO_684 DENDRO_525 DENDRO_111 DENDRO_685 DENDRO_528 DENDRO_686 DENDRO_682) :name "DENDRO_702" (- (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (* DENDRO_358 grad_0_gt1) (* DENDRO_360 grad_1_gt1)) (* DENDRO_362 grad_2_gt1)) (* DENDRO_367 DENDRO_701)) DENDRO_688) DENDRO_689) DENDRO_690) DENDRO_691) DENDRO_692) DENDRO_693) DENDRO_694) DENDRO_695) DENDRO_696) DENDRO_697) DENDRO_698) DENDRO_699) DENDRO_700) (* DENDRO_99 (+ (+ (+ (* DENDRO_523 (+ (+ DENDRO_146 DENDRO_683) DENDRO_684)) (* DENDRO_525 (+ DENDRO_111 DENDRO_685))) (* DENDRO_528 DENDRO_686)) DENDRO_682))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L707 (bssn_arithmetic)
+(FPCore (DENDRO_146 DENDRO_32) :name "DENDRO_703" (* DENDRO_146 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L708 (bssn_arithmetic)
+(FPCore (DENDRO_147 DENDRO_32) :name "DENDRO_704" (* DENDRO_147 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L709 (bssn_arithmetic)
+(FPCore (DENDRO_148 DENDRO_32) :name "DENDRO_705" (* DENDRO_148 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L710 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_701 DENDRO_89 grad_1_chi) :name "DENDRO_706" (* DENDRO_52 (+ (* (- DENDRO_701) DENDRO_89) grad_1_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L711 (bssn_arithmetic)
+(FPCore (DENDRO_52 DENDRO_50 DENDRO_701 grad_0_chi) :name "DENDRO_707" (* DENDRO_52 (+ (* (- DENDRO_50) DENDRO_701) grad_0_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L712 (bssn_arithmetic)
+(FPCore (DENDRO_107 DENDRO_32) :name "DENDRO_708" (* DENDRO_107 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L713 (bssn_arithmetic)
+(FPCore (DENDRO_108 DENDRO_32) :name "DENDRO_709" (* DENDRO_108 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L714 (bssn_arithmetic)
+(FPCore (DENDRO_110 DENDRO_32) :name "DENDRO_710" (* DENDRO_110 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L715 (bssn_arithmetic)
+(FPCore (DENDRO_709 DENDRO_710) :name "DENDRO_711" (+ DENDRO_709 DENDRO_710))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L716 (bssn_arithmetic)
+(FPCore (DENDRO_52 gt1) :name "DENDRO_712" (* DENDRO_52 gt1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L717 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_559 DENDRO_125 DENDRO_69 DENDRO_712 DENDRO_554 DENDRO_703 DENDRO_704 DENDRO_705 DENDRO_706 DENDRO_560 DENDRO_707 DENDRO_708 DENDRO_711 grad2_0_1_alpha) :name "DENDRO_713" (- (+ (+ (* (* DENDRO_32 DENDRO_559) (+ DENDRO_125 (* DENDRO_69 DENDRO_712))) (* DENDRO_554 (- (- (- DENDRO_703 DENDRO_704) DENDRO_705) DENDRO_706))) (* DENDRO_560 (+ (- (- DENDRO_707) DENDRO_708) DENDRO_711))) (* 4 grad2_0_1_alpha)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L718 (bssn_arithmetic)
+(FPCore (DENDRO_425) :name "DENDRO_714" (* 0.5 DENDRO_425))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L719 (bssn_arithmetic)
+(FPCore (DENDRO_192 DENDRO_55) :name "DENDRO_715" (* DENDRO_192 DENDRO_55))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L720 (bssn_arithmetic)
+(FPCore (DENDRO_437 DENDRO_613) :name "DENDRO_716" (+ DENDRO_437 DENDRO_613))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L721 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_284 DENDRO_673) :name "DENDRO_717" (+ (* DENDRO_112 DENDRO_284) DENDRO_673))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L722 (bssn_arithmetic)
+(FPCore (DENDRO_117 DENDRO_473 DENDRO_716 DENDRO_154 DENDRO_285 DENDRO_581 DENDRO_666 DENDRO_160 DENDRO_672 DENDRO_717 DENDRO_261 DENDRO_105 DENDRO_190 DENDRO_495 DENDRO_271 DENDRO_295 DENDRO_659) :name "DENDRO_718" (- (- (+ (- (- (* DENDRO_117 (+ DENDRO_473 DENDRO_716)) (* DENDRO_154 (+ DENDRO_285 DENDRO_581))) (* DENDRO_154 (+ DENDRO_285 DENDRO_666))) (* DENDRO_160 (+ DENDRO_672 DENDRO_717))) (* DENDRO_261 (+ (* DENDRO_105 DENDRO_190) DENDRO_495))) (* DENDRO_271 (+ (* 1.0 DENDRO_295) DENDRO_659))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L723 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_713 alpha DENDRO_116 DENDRO_403 DENDRO_575 DENDRO_583 DENDRO_516 DENDRO_517 DENDRO_584 DENDRO_117 DENDRO_610 DENDRO_671 DENDRO_616 DENDRO_669 DENDRO_670 DENDRO_716 DENDRO_154 DENDRO_132 DENDRO_663 DENDRO_450 DENDRO_665 DENDRO_572 DENDRO_664 DENDRO_515 DENDRO_573 DENDRO_641 DENDRO_160 DENDRO_674 DENDRO_678 DENDRO_102 DENDRO_94 DENDRO_677 DENDRO_191 DENDRO_97 DENDRO_680 DENDRO_211 DENDRO_55 DENDRO_717 DENDRO_234 DENDRO_458 grad_0_gt3 DENDRO_261 DENDRO_354 DENDRO_653 DENDRO_267 DENDRO_421 DENDRO_657 DENDRO_655 DENDRO_714 DENDRO_423 DENDRO_654 DENDRO_715 DENDRO_271 DENDRO_456 DENDRO_660 DENDRO_454 DENDRO_658 DENDRO_681 DENDRO_350 DENDRO_564 DENDRO_595 DENDRO_702 DENDRO_718 DENDRO_405 DENDRO_648 DENDRO_409 DENDRO_473 DENDRO_649 DENDRO_566 DENDRO_650 DENDRO_646 DENDRO_451 DENDRO_505 DENDRO_666 DENDRO_508 DENDRO_514 DENDRO_675 DENDRO_229 DENDRO_59 DENDRO_100 DENDRO_676 DENDRO_56 DENDRO_672 DENDRO_673 grad_1_gt0 DENDRO_438 DENDRO_352 DENDRO_173 DENDRO_58 DENDRO_596 DENDRO_428 DENDRO_431 DENDRO_426 DENDRO_452 DENDRO_453 DENDRO_62 DENDRO_287 DENDRO_659 DENDRO_651 DENDRO_113 DENDRO_460 DENDRO_461 DENDRO_464 DENDRO_465 DENDRO_620 DENDRO_378 DENDRO_494 DENDRO_577 DENDRO_22 DENDRO_638 DENDRO_602 DENDRO_645 DENDRO_604 DENDRO_608 DENDRO_609 DENDRO_643 DENDRO_183 DENDRO_644 DENDRO_190 DENDRO_226 DENDRO_601 DENDRO_571 DENDRO_594 DENDRO_597 DENDRO_642 DENDRO_600 DENDRO_404 DENDRO_612 DENDRO_407 DENDRO_619 DENDRO_471 DENDRO_472 DENDRO_615 DENDRO_344 DENDRO_587 DENDRO_346 DENDRO_586 DENDRO_590 DENDRO_640 DENDRO_591 DENDRO_639 DENDRO_419 DENDRO_588 DENDRO_593 DENDRO_118 DENDRO_125 DENDRO_364 grad_1_gt5 DENDRO_439 DENDRO_629 DENDRO_565 DENDRO_652 DENDRO_606 DENDRO_607 DENDRO_185 DENDRO_180 DENDRO_351 DENDRO_381 DENDRO_497 DENDRO_598 DENDRO_491 DENDRO_493 DENDRO_504 DENDRO_159 DENDRO_518 DENDRO_576 DENDRO_614 DENDRO_363 DENDRO_383 DENDRO_585 DENDRO_347 DENDRO_413 DENDRO_418 DENDRO_416 DENDRO_105 DENDRO_579 grad_2_gt3 DENDRO_373 DENDRO_621 DENDRO_466 DENDRO_26 DENDRO_308 DENDRO_390 DENDRO_391 DENDRO_392 DENDRO_395 DENDRO_312 DENDRO_192 DENDRO_388 DENDRO_90 DENDRO_389 DENDRO_70 DENDRO_414 DENDRO_417 DENDRO_420 DENDRO_435 DENDRO_402 DENDRO_410 DENDRO_175 DENDRO_406 DENDRO_220 DENDRO_422 DENDRO_424 DENDRO_427 DENDRO_433 DENDRO_434 DENDRO_212 DENDRO_374 grad_1_gt3 DENDRO_181 DENDRO_353 DENDRO_425 DENDRO_358 DENDRO_360 DENDRO_362 DENDRO_429 DENDRO_430 DENDRO_367 DENDRO_394 DENDRO_440 DENDRO_99 DENDRO_396 DENDRO_398 DENDRO_95 DENDRO_401 DENDRO_98 DENDRO_96 DENDRO_209 DENDRO_399 DENDRO_400 grad2_1_1_alpha DENDRO_37 DENDRO_563 DENDRO_489 DENDRO_569 DENDRO_492 DENDRO_570 DENDRO_499 DENDRO_501 DENDRO_480 DENDRO_567 DENDRO_121 DENDRO_484 DENDRO_511 DENDRO_510 DENDRO_513 DENDRO_574 DENDRO_165 DENDRO_459 grad_0_gt5 DENDRO_340 DENDRO_468 DENDRO_338 DENDRO_467 DENDRO_457 DENDRO_477 DENDRO_447 DENDRO_475 DENDRO_519 DENDRO_549 DENDRO_582 DENDRO_355 DENDRO_379 DENDRO_495 DENDRO_482 DENDRO_485 DENDRO_486 DENDRO_206 DENDRO_479 DENDRO_483 DENDRO_481 DENDRO_463 DENDRO_506 grad_2_gt0 DENDRO_371 DENDRO_365 DENDRO_385 DENDRO_469 DENDRO_341 DENDRO_436 DENDRO_474 DENDRO_281 DENDRO_476 DENDRO_446 DENDRO_445 DENDRO_40 DENDRO_309 DENDRO_63 DENDRO_311 DENDRO_79 DENDRO_81 DENDRO_83 DENDRO_91 DENDRO_71 DENDRO_115 DENDRO_194 DENDRO_276 DENDRO_106 DENDRO_114 DENDRO_126 DENDRO_130 DENDRO_286 DENDRO_449 DENDRO_168 DENDRO_268 DENDRO_119 DENDRO_135 DENDRO_448 DENDRO_152 DENDRO_455 DENDRO_137 DENDRO_196 DENDRO_357 DENDRO_215 DENDRO_359 DENDRO_231 DENDRO_269 DENDRO_303 DENDRO_233 DENDRO_361 DENDRO_259 DENDRO_366 DENDRO_273 DENDRO_275 DENDRO_304 DENDRO_443 DENDRO_444 DENDRO_93 DENDRO_441 DENDRO_442 DENDRO_82 grad2_0_0_alpha DENDRO_46 DENDRO_307 DENDRO_310 DENDRO_319 DENDRO_313 DENDRO_314 DENDRO_315 DENDRO_318 DENDRO_345 DENDRO_348 DENDRO_335 DENDRO_336 DENDRO_342 DENDRO_339 DENDRO_349 DENDRO_356 DENDRO_370 DENDRO_369 DENDRO_186 DENDRO_227 grad_2_gt5 DENDRO_317 DENDRO_372 DENDRO_387 DENDRO_320 DENDRO_326 DENDRO_328 DENDRO_330 DENDRO_331 DENDRO_332 grad2_2_2_alpha) :name "DENDRO_719" (+ (+ (+ (+ (+ (- (- (- (* (- DENDRO_20) (+ DENDRO_713 (* alpha (+ (+ (- (- (- (- (- (- (- (+ (+ (+ (+ (+ (- (- (- (- (+ (+ (+ (+ (* DENDRO_116 (+ (+ DENDRO_403 DENDRO_575) DENDRO_583)) (* DENDRO_116 (+ (+ DENDRO_516 DENDRO_517) DENDRO_584))) (* DENDRO_117 (+ DENDRO_610 DENDRO_671))) (* DENDRO_117 (+ DENDRO_616 DENDRO_669))) (* DENDRO_117 (+ DENDRO_670 DENDRO_716))) (* DENDRO_154 (+ DENDRO_132 DENDRO_663))) (* DENDRO_154 (+ DENDRO_450 DENDRO_665))) (* DENDRO_154 (+ DENDRO_572 DENDRO_664))) (* DENDRO_154 (+ (+ DENDRO_515 DENDRO_573) DENDRO_641))) (* DENDRO_160 (+ DENDRO_674 DENDRO_678))) (* DENDRO_160 (+ (* (- DENDRO_102) DENDRO_94) DENDRO_677))) (* DENDRO_160 (+ (* DENDRO_191 DENDRO_97) DENDRO_680))) (* DENDRO_160 (+ (* DENDRO_211 DENDRO_55) DENDRO_717))) (* DENDRO_234 (+ DENDRO_458 (* DENDRO_94 grad_0_gt3)))) (* DENDRO_261 (+ DENDRO_354 DENDRO_653))) (* DENDRO_267 (+ DENDRO_421 DENDRO_657))) (* DENDRO_267 (+ DENDRO_655 DENDRO_714))) (* DENDRO_267 (+ (+ DENDRO_423 DENDRO_654) DENDRO_715))) (* DENDRO_271 (+ (* 0.5 DENDRO_456) DENDRO_660))) (* DENDRO_271 (+ (+ DENDRO_454 (* DENDRO_55 DENDRO_94)) DENDRO_658))) (* DENDRO_681 (+ (+ DENDRO_350 DENDRO_564) DENDRO_595))) DENDRO_702) DENDRO_718)))) (* DENDRO_20 (+ DENDRO_713 (* alpha (+ (- (- (- (- (- (- (- (- (- (- (- (+ (+ (+ (+ (+ (+ (- (- (- (- (+ (+ (+ (+ (+ (* DENDRO_117 (+ DENDRO_405 DENDRO_648)) (* DENDRO_117 (+ DENDRO_405 DENDRO_671))) (* DENDRO_117 (+ DENDRO_409 DENDRO_669))) (* DENDRO_117 (+ DENDRO_473 DENDRO_649))) (* DENDRO_117 (+ DENDRO_566 DENDRO_650))) (* DENDRO_117 (+ DENDRO_646 DENDRO_670))) (* DENDRO_154 (+ DENDRO_451 DENDRO_664))) (* DENDRO_154 (+ DENDRO_505 DENDRO_666))) (* DENDRO_154 (+ DENDRO_508 DENDRO_665))) (* DENDRO_154 (+ DENDRO_514 DENDRO_663))) (* DENDRO_160 (+ DENDRO_675 DENDRO_677))) (* DENDRO_160 (+ DENDRO_678 DENDRO_680))) (* DENDRO_160 (+ (* DENDRO_229 DENDRO_59) DENDRO_674))) (* DENDRO_160 (+ (+ (* DENDRO_100 DENDRO_94) DENDRO_675) DENDRO_676))) (* DENDRO_160 (+ (+ (* DENDRO_211 DENDRO_56) DENDRO_672) DENDRO_673))) (* DENDRO_234 (+ (* DENDRO_211 grad_1_gt0) DENDRO_438))) (* DENDRO_261 (+ DENDRO_352 DENDRO_653))) (* DENDRO_261 (+ (* DENDRO_173 DENDRO_58) DENDRO_596))) (* DENDRO_267 (+ (* 1.0 DENDRO_428) DENDRO_654))) (* DENDRO_267 (+ (* 0.5 DENDRO_431) DENDRO_657))) (* DENDRO_267 (+ (+ (* DENDRO_100 DENDRO_211) DENDRO_426) DENDRO_655))) (* DENDRO_271 (+ DENDRO_452 DENDRO_660))) (* DENDRO_271 (+ (* 0.5 DENDRO_453) DENDRO_658))) (* DENDRO_271 (+ (+ (* DENDRO_100 DENDRO_62) DENDRO_287) DENDRO_659))) (* DENDRO_651 (+ (+ DENDRO_113 DENDRO_460) DENDRO_461))) (* DENDRO_651 (+ (+ DENDRO_464 DENDRO_465) DENDRO_620))) (* DENDRO_681 (+ (+ DENDRO_378 DENDRO_494) DENDRO_577))) DENDRO_702))))) (* DENDRO_22 (+ DENDRO_638 (* alpha (+ (- (+ (+ (- (- (- (- (- (- (- (+ (+ (+ (+ (+ (+ (- (- (- (+ (+ (+ (+ (* DENDRO_117 (+ DENDRO_602 DENDRO_645)) (* DENDRO_117 (+ DENDRO_604 DENDRO_608))) (* DENDRO_117 (- DENDRO_609 DENDRO_643))) (* DENDRO_117 (+ (* (- DENDRO_183) DENDRO_211) DENDRO_644))) (* DENDRO_117 (+ (+ (* DENDRO_190 DENDRO_226) DENDRO_601) DENDRO_645))) (* DENDRO_154 (+ DENDRO_571 DENDRO_594))) (* DENDRO_154 (+ DENDRO_597 DENDRO_642))) (* DENDRO_154 (+ DENDRO_600 DENDRO_642))) (* DENDRO_160 (+ DENDRO_404 DENDRO_612))) (* DENDRO_160 (+ DENDRO_407 DENDRO_619))) (* DENDRO_160 (+ DENDRO_407 DENDRO_650))) (* DENDRO_160 (+ DENDRO_471 DENDRO_648))) (* DENDRO_160 (+ DENDRO_472 DENDRO_649))) (* DENDRO_160 (+ DENDRO_615 DENDRO_646))) (* DENDRO_261 (+ DENDRO_344 DENDRO_587))) (* DENDRO_261 (+ (* 0.5 DENDRO_346) DENDRO_586))) (* DENDRO_267 (+ DENDRO_590 DENDRO_640))) (* DENDRO_267 (+ DENDRO_591 DENDRO_639))) (* DENDRO_267 (+ (+ (* DENDRO_190 DENDRO_211) DENDRO_419) DENDRO_588))) (* DENDRO_271 (+ DENDRO_451 DENDRO_593))) (* DENDRO_271 (+ (* DENDRO_118 DENDRO_125) DENDRO_641))) (* DENDRO_364 (+ (* DENDRO_211 grad_1_gt5) DENDRO_439))) DENDRO_629) (* DENDRO_651 (+ DENDRO_565 DENDRO_595))) DENDRO_652))))) (* DENDRO_22 (+ DENDRO_638 (* alpha (+ (- (+ (- (- (- (- (- (- (- (- (+ (+ (+ (+ (+ (+ (- (- (- (- (- (- (+ (+ (+ (+ (* DENDRO_117 (+ DENDRO_606 DENDRO_607)) (* DENDRO_117 (+ DENDRO_608 DENDRO_609))) (* DENDRO_117 (+ (* (- DENDRO_102) DENDRO_185) DENDRO_604))) (* DENDRO_117 (+ (* DENDRO_180 DENDRO_211) DENDRO_606))) (* DENDRO_117 (+ (* DENDRO_191 DENDRO_226) DENDRO_602))) (* DENDRO_154 (+ DENDRO_351 DENDRO_594))) (* DENDRO_154 (+ DENDRO_381 DENDRO_497))) (* DENDRO_154 (+ DENDRO_381 DENDRO_598))) (* DENDRO_154 (+ DENDRO_491 DENDRO_596))) (* DENDRO_154 (+ DENDRO_493 DENDRO_597))) (* DENDRO_154 (+ DENDRO_504 DENDRO_600))) (* DENDRO_159 (+ DENDRO_518 DENDRO_584))) (* DENDRO_159 (+ DENDRO_576 DENDRO_583))) (* DENDRO_160 (+ DENDRO_472 DENDRO_614))) (* DENDRO_160 (+ DENDRO_610 DENDRO_612))) (* DENDRO_160 (+ DENDRO_614 DENDRO_615))) (* DENDRO_160 (+ DENDRO_616 DENDRO_619))) (* DENDRO_261 (+ (* 0.5 DENDRO_363) DENDRO_587))) (* DENDRO_261 (+ (* 1.0 DENDRO_383) DENDRO_585))) (* DENDRO_261 (+ (+ (* DENDRO_180 DENDRO_226) DENDRO_347) DENDRO_586))) (* DENDRO_267 (+ DENDRO_413 DENDRO_590))) (* DENDRO_267 (+ (* 0.5 DENDRO_418) DENDRO_588))) (* DENDRO_267 (+ (+ (* DENDRO_180 DENDRO_229) DENDRO_416) DENDRO_591))) (* DENDRO_271 (+ DENDRO_450 DENDRO_593))) (* DENDRO_271 (+ (* DENDRO_100 DENDRO_105) DENDRO_579))) (* DENDRO_364 (+ (* DENDRO_226 grad_2_gt3) DENDRO_373))) (* DENDRO_621 (+ DENDRO_466 DENDRO_620))) DENDRO_629))))) (* DENDRO_26 (- (+ (+ (+ (* DENDRO_308 (- (- (+ (- DENDRO_390) DENDRO_391) DENDRO_392) DENDRO_395)) (* DENDRO_312 (+ DENDRO_192 (* DENDRO_388 DENDRO_90)))) (* DENDRO_389 (+ DENDRO_229 (* DENDRO_388 DENDRO_70)))) (* alpha (- (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (- (- (- (- (+ (+ (+ (- (- (- (- (- (+ (+ (* DENDRO_117 (+ DENDRO_413 DENDRO_414)) (* DENDRO_117 (- DENDRO_416 DENDRO_417))) (* DENDRO_117 (+ DENDRO_419 (* 1.0 DENDRO_420)))) (* DENDRO_125 DENDRO_435)) (* DENDRO_154 (+ DENDRO_402 DENDRO_404))) (* DENDRO_154 (- DENDRO_409 (* 1.0 DENDRO_410)))) (* DENDRO_154 (+ (* DENDRO_175 DENDRO_406) DENDRO_405))) (* DENDRO_154 (+ (* DENDRO_220 DENDRO_406) DENDRO_407))) (* DENDRO_160 (+ DENDRO_421 DENDRO_422))) (* DENDRO_160 (+ DENDRO_423 DENDRO_424))) (* DENDRO_160 (+ DENDRO_426 (* 1.0 DENDRO_427)))) (* DENDRO_173 DENDRO_433)) (* DENDRO_175 DENDRO_434)) (* (* DENDRO_212 DENDRO_374) grad_1_gt3)) (* (* DENDRO_220 DENDRO_261) (- DENDRO_181 DENDRO_353))) (* DENDRO_234 (+ DENDRO_425 DENDRO_427))) (* DENDRO_234 (+ (* DENDRO_125 grad_2_gt3) DENDRO_431))) (* DENDRO_234 (+ (* DENDRO_175 grad_0_gt3) DENDRO_428))) (* DENDRO_358 grad_0_gt3)) (* DENDRO_360 grad_1_gt3)) (* DENDRO_362 grad_2_gt3)) (* DENDRO_364 (+ DENDRO_418 DENDRO_420))) (* DENDRO_364 (+ (* DENDRO_173 grad_0_gt3) DENDRO_429))) (* DENDRO_364 (+ (* DENDRO_220 grad_2_gt3) DENDRO_430))) (* DENDRO_367 DENDRO_394)) DENDRO_440) (* DENDRO_99 (+ (+ (+ DENDRO_396 (* DENDRO_398 DENDRO_95)) (* DENDRO_401 DENDRO_98)) (* DENDRO_96 (+ (+ DENDRO_209 DENDRO_399) DENDRO_400))))))) (* 4 grad2_1_1_alpha)))) (* DENDRO_37 (+ DENDRO_563 (* alpha (+ (+ (- (- (- (- (- (- (- (+ (+ (+ (+ (- (- (- (+ (+ (+ (+ (* DENDRO_116 (+ DENDRO_350 DENDRO_565)) (* DENDRO_117 (+ DENDRO_489 DENDRO_569))) (* DENDRO_117 (+ DENDRO_492 DENDRO_570))) (* DENDRO_117 (+ DENDRO_499 DENDRO_571))) (* DENDRO_117 (+ DENDRO_501 DENDRO_570))) (* DENDRO_154 (+ DENDRO_480 DENDRO_567))) (* DENDRO_154 (+ (* (- DENDRO_121) DENDRO_94) DENDRO_484))) (* DENDRO_154 (+ (* DENDRO_226 DENDRO_58) DENDRO_567))) (* DENDRO_160 (+ DENDRO_451 DENDRO_511))) (* DENDRO_160 (+ DENDRO_510 DENDRO_572))) (* DENDRO_160 (+ DENDRO_513 DENDRO_574))) (* DENDRO_160 (+ DENDRO_573 DENDRO_574))) (* DENDRO_165 (+ DENDRO_459 (* DENDRO_94 grad_0_gt5)))) (* DENDRO_261 (+ (* 0.5 DENDRO_340) DENDRO_468))) (* DENDRO_261 (+ (+ (* DENDRO_185 DENDRO_58) DENDRO_338) DENDRO_467))) (* DENDRO_267 (+ (* DENDRO_125 DENDRO_180) DENDRO_566))) (* DENDRO_271 (+ (* 1.0 DENDRO_457) DENDRO_477))) (* DENDRO_271 (+ (+ DENDRO_447 DENDRO_475) (* DENDRO_58 DENDRO_94)))) (* DENDRO_519 (+ DENDRO_403 DENDRO_576))) DENDRO_549) DENDRO_582))))) (* DENDRO_37 (+ DENDRO_563 (* alpha (+ (- (- (- (- (- (- (- (- (- (- (+ (+ (+ (+ (+ (+ (- (- (- (- (- (+ (+ (+ (+ (+ (* DENDRO_117 (+ DENDRO_355 DENDRO_491)) (* DENDRO_117 (+ DENDRO_355 DENDRO_499))) (* DENDRO_117 (+ DENDRO_379 DENDRO_489))) (* DENDRO_117 (+ DENDRO_492 DENDRO_493))) (* DENDRO_117 (+ DENDRO_495 DENDRO_497))) (* DENDRO_117 (+ DENDRO_501 DENDRO_504))) (* DENDRO_154 (+ DENDRO_482 DENDRO_484))) (* DENDRO_154 (+ DENDRO_485 DENDRO_486))) (* DENDRO_154 (+ (* DENDRO_206 DENDRO_56) DENDRO_479))) (* DENDRO_154 (+ (+ (* DENDRO_118 DENDRO_94) DENDRO_482) DENDRO_483))) (* DENDRO_154 (+ (+ (* DENDRO_226 DENDRO_59) DENDRO_480) DENDRO_481))) (* DENDRO_159 (+ DENDRO_460 DENDRO_463))) (* DENDRO_159 (+ DENDRO_464 DENDRO_466))) (* DENDRO_160 (+ DENDRO_450 DENDRO_510))) (* DENDRO_160 (+ DENDRO_505 DENDRO_506))) (* DENDRO_160 (+ DENDRO_508 DENDRO_511))) (* DENDRO_160 (+ (+ DENDRO_513 DENDRO_514) DENDRO_515))) (* DENDRO_165 (+ (* DENDRO_226 grad_2_gt0) DENDRO_371))) (* DENDRO_261 (+ (* 1.0 DENDRO_365) DENDRO_467))) (* DENDRO_261 (+ (* 0.5 DENDRO_385) DENDRO_469))) (* DENDRO_261 (+ (+ (* DENDRO_118 DENDRO_226) DENDRO_341) DENDRO_468))) (* DENDRO_267 (+ DENDRO_436 DENDRO_474))) (* DENDRO_267 (+ (* DENDRO_173 DENDRO_55) DENDRO_471))) (* DENDRO_271 (+ DENDRO_281 DENDRO_476))) (* DENDRO_271 (+ (* 0.5 DENDRO_446) DENDRO_475))) (* DENDRO_271 (+ (+ (* DENDRO_118 DENDRO_97) DENDRO_445) DENDRO_477))) (* DENDRO_519 (+ DENDRO_516 DENDRO_518))) DENDRO_549))))) (* DENDRO_40 (- (+ (+ (+ (* DENDRO_309 DENDRO_63) (* DENDRO_311 (- (+ (- (- DENDRO_79) DENDRO_81) DENDRO_83) DENDRO_91))) (* DENDRO_389 (+ DENDRO_71 DENDRO_97))) (* alpha (- (+ (- (- (+ (+ (+ (+ (- (+ (+ (- (- (+ (+ (- (- (- (- (+ (+ (+ (+ (+ (* (* (- DENDRO_115) DENDRO_194) DENDRO_276) (* DENDRO_117 (+ (* (- 1.0) DENDRO_106) DENDRO_114))) (* DENDRO_117 (+ (* (- 1.0) DENDRO_126) DENDRO_132))) (* DENDRO_117 (+ (* DENDRO_130 DENDRO_286) DENDRO_449))) (* DENDRO_117 (+ (* DENDRO_168 DENDRO_55) DENDRO_451))) (* DENDRO_117 (+ (* DENDRO_175 DENDRO_58) DENDRO_450))) (* DENDRO_125 DENDRO_268)) (* (* DENDRO_130 DENDRO_261) (- DENDRO_119 DENDRO_135))) (* DENDRO_154 (+ DENDRO_447 (* 1.0 DENDRO_448)))) (* DENDRO_154 (+ (* (- DENDRO_152) DENDRO_97) DENDRO_445))) (* DENDRO_160 (+ DENDRO_454 (* 1.0 DENDRO_455)))) (* DENDRO_160 (+ (* DENDRO_137 DENDRO_97) DENDRO_452))) (* DENDRO_165 (+ DENDRO_446 DENDRO_448))) (* DENDRO_165 (+ (* DENDRO_130 grad_2_gt0) DENDRO_457))) (* DENDRO_196 DENDRO_357)) (* DENDRO_215 DENDRO_359)) (* (* DENDRO_231 DENDRO_269) DENDRO_303)) (* DENDRO_233 DENDRO_361)) (* DENDRO_234 (+ DENDRO_453 DENDRO_455))) (* DENDRO_234 (+ (* DENDRO_125 grad_2_gt0) DENDRO_456))) (* DENDRO_259 DENDRO_366)) (* DENDRO_273 DENDRO_458)) (* DENDRO_275 DENDRO_459)) DENDRO_304) (* DENDRO_99 (+ (+ (+ (* DENDRO_443 DENDRO_96) (* DENDRO_444 DENDRO_98)) DENDRO_93) (* DENDRO_95 (+ (+ DENDRO_441 DENDRO_442) DENDRO_82))))))) (* 4 grad2_0_0_alpha)))) (* DENDRO_46 (- (+ (+ (+ (* DENDRO_307 DENDRO_309) (* DENDRO_312 (+ DENDRO_185 DENDRO_310))) (* DENDRO_319 (- (- (+ (- DENDRO_313) DENDRO_314) DENDRO_315) DENDRO_318))) (* alpha (- (+ (- (+ (+ (+ (+ (+ (+ (- (- (- (- (- (- (- (+ (+ (+ (+ (- (- (- (+ (* DENDRO_117 (+ DENDRO_344 DENDRO_345)) (* DENDRO_117 (+ DENDRO_347 (* 1.0 DENDRO_348)))) (* DENDRO_154 (+ DENDRO_335 DENDRO_336))) (* DENDRO_154 (+ DENDRO_341 (* 1.0 DENDRO_342)))) (* DENDRO_154 (+ (* DENDRO_185 DENDRO_339) DENDRO_338))) (* DENDRO_160 (+ DENDRO_349 DENDRO_351))) (* DENDRO_160 (+ (* DENDRO_118 DENDRO_220) DENDRO_354))) (* DENDRO_160 (+ (* DENDRO_130 DENDRO_180) DENDRO_352))) (* DENDRO_160 (+ (* DENDRO_168 DENDRO_356) DENDRO_355))) (* DENDRO_165 (+ DENDRO_340 DENDRO_342))) (* DENDRO_165 (+ (* DENDRO_168 grad_0_gt5) DENDRO_365))) (* DENDRO_168 DENDRO_370)) (* DENDRO_173 DENDRO_369)) (* (* DENDRO_186 DENDRO_303) (+ DENDRO_118 DENDRO_119))) (* (* DENDRO_227 DENDRO_374) grad_2_gt5)) (* DENDRO_273 DENDRO_373)) (* DENDRO_317 DENDRO_367)) (* DENDRO_358 grad_0_gt5)) (* DENDRO_360 grad_1_gt5)) (* DENDRO_362 grad_2_gt5)) (* DENDRO_364 (+ DENDRO_346 DENDRO_348))) (* DENDRO_364 (+ (* DENDRO_173 grad_0_gt5) DENDRO_363))) (* DENDRO_371 DENDRO_372)) DENDRO_387) (* DENDRO_99 (+ (+ (+ DENDRO_320 (* DENDRO_326 DENDRO_95)) (* DENDRO_328 DENDRO_96)) (* DENDRO_98 (+ (+ DENDRO_330 DENDRO_331) DENDRO_332))))))) (* 4 grad2_2_2_alpha)))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L724 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_719) :name "DENDRO_720" (* DENDRO_32 DENDRO_719))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L725 (bssn_arithmetic)
+(FPCore (chi) :name "DENDRO_721" (* (/ 1.0 12.0) chi))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L726 (bssn_arithmetic)
+(FPCore (At1) :name "DENDRO_722" (* (/ 1.0 3.0) At1))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L727 (bssn_arithmetic)
+(FPCore (At4 DENDRO_22) :name "DENDRO_723" (* At4 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L728 (bssn_arithmetic)
+(FPCore (At3 DENDRO_26) :name "DENDRO_724" (* At3 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L729 (bssn_arithmetic)
+(FPCore (DENDRO_34 DENDRO_723 DENDRO_724) :name "DENDRO_725" (- (+ DENDRO_34 DENDRO_723) DENDRO_724))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L730 (bssn_arithmetic)
+(FPCore (At3 DENDRO_20) :name "DENDRO_726" (* At3 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L731 (bssn_arithmetic)
+(FPCore (At4 DENDRO_37) :name "DENDRO_727" (* At4 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L732 (bssn_arithmetic)
+(FPCore (At1 DENDRO_40 DENDRO_726 DENDRO_727) :name "DENDRO_728" (- (+ (* (- At1) DENDRO_40) DENDRO_726) DENDRO_727))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L733 (bssn_arithmetic)
+(FPCore (At4 DENDRO_46) :name "DENDRO_729" (* At4 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L734 (bssn_arithmetic)
+(FPCore (At1 DENDRO_37 At3 DENDRO_22 DENDRO_729) :name "DENDRO_730" (- (+ (* (- At1) DENDRO_37) (* At3 DENDRO_22)) DENDRO_729))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L735 (bssn_arithmetic)
+(FPCore (DENDRO_66 DENDRO_67 DENDRO_68) :name "DENDRO_731" (+ (+ (- DENDRO_66) DENDRO_67) DENDRO_68))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L736 (bssn_arithmetic)
+(FPCore (grad_2_alpha) :name "DENDRO_732" (* 6.0 grad_2_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L737 (bssn_arithmetic)
+(FPCore (grad_0_alpha) :name "DENDRO_733" (* 6.0 grad_0_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L738 (bssn_arithmetic)
+(FPCore (grad_1_alpha) :name "DENDRO_734" (* 6.0 grad_1_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L739 (bssn_arithmetic)
+(FPCore (DENDRO_103 DENDRO_143) :name "DENDRO_735" (* DENDRO_103 DENDRO_143))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L740 (bssn_arithmetic)
+(FPCore (DENDRO_170 DENDRO_171 DENDRO_172) :name "DENDRO_736" (+ (+ (- DENDRO_170) DENDRO_171) DENDRO_172))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L741 (bssn_arithmetic)
+(FPCore (DENDRO_736 grad_2_gt0) :name "DENDRO_737" (* DENDRO_736 grad_2_gt0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L742 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_143) :name "DENDRO_738" (* DENDRO_137 DENDRO_143))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L743 (bssn_arithmetic)
+(FPCore (DENDRO_737 DENDRO_738) :name "DENDRO_739" (+ DENDRO_737 DENDRO_738))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L744 (bssn_arithmetic)
+(FPCore (DENDRO_208 DENDRO_209 DENDRO_210) :name "DENDRO_740" (+ (- DENDRO_208 DENDRO_209) DENDRO_210))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L745 (bssn_arithmetic)
+(FPCore (DENDRO_149 DENDRO_411) :name "DENDRO_741" (* DENDRO_149 DENDRO_411))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L746 (bssn_arithmetic)
+(FPCore (DENDRO_134 DENDRO_415) :name "DENDRO_742" (* (- DENDRO_134) DENDRO_415))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L747 (bssn_arithmetic)
+(FPCore (DENDRO_143 DENDRO_280) :name "DENDRO_743" (* DENDRO_143 DENDRO_280))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L748 (bssn_arithmetic)
+(FPCore (DENDRO_157 DENDRO_286 DENDRO_736 grad_0_gt0) :name "DENDRO_744" (+ (* DENDRO_157 DENDRO_286) (* (* 0.25 DENDRO_736) grad_0_gt0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L749 (bssn_arithmetic)
+(FPCore (DENDRO_145 DENDRO_151) :name "DENDRO_745" (+ DENDRO_145 DENDRO_151))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L750 (bssn_arithmetic)
+(FPCore (DENDRO_138 DENDRO_617) :name "DENDRO_746" (* DENDRO_138 DENDRO_617))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L751 (bssn_arithmetic)
+(FPCore (DENDRO_217 DENDRO_218 DENDRO_219) :name "DENDRO_747" (+ (+ (- DENDRO_217) DENDRO_218) DENDRO_219))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L752 (bssn_arithmetic)
+(FPCore (DENDRO_180 DENDRO_75) :name "DENDRO_748" (* DENDRO_180 DENDRO_75))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L753 (bssn_arithmetic)
+(FPCore (DENDRO_150 DENDRO_747 DENDRO_748) :name "DENDRO_749" (+ (* DENDRO_150 DENDRO_747) DENDRO_748))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L754 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_149) :name "DENDRO_750" (* DENDRO_137 DENDRO_149))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L755 (bssn_arithmetic)
+(FPCore (DENDRO_736 grad_1_gt0 DENDRO_750) :name "DENDRO_751" (+ (* DENDRO_736 grad_1_gt0) DENDRO_750))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L756 (bssn_arithmetic)
+(FPCore (DENDRO_116) :name "DENDRO_752" (* 1.0 DENDRO_116))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L757 (bssn_arithmetic)
+(FPCore (DENDRO_137 DENDRO_747) :name "DENDRO_753" (* DENDRO_137 DENDRO_747))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L758 (bssn_arithmetic)
+(FPCore (DENDRO_195) :name "DENDRO_754" (* 2.0 DENDRO_195))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L759 (bssn_arithmetic)
+(FPCore (DENDRO_214) :name "DENDRO_755" (* 2.0 DENDRO_214))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L760 (bssn_arithmetic)
+(FPCore (DENDRO_232) :name "DENDRO_756" (* 2.0 DENDRO_232))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L761 (bssn_arithmetic)
+(FPCore (DENDRO_258 DENDRO_52) :name "DENDRO_757" (* DENDRO_258 DENDRO_52))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L762 (bssn_arithmetic)
+(FPCore (At2) :name "DENDRO_758" (* (/ 1.0 3.0) At2))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L763 (bssn_arithmetic)
+(FPCore (At5 DENDRO_22) :name "DENDRO_759" (* At5 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L764 (bssn_arithmetic)
+(FPCore (At2 DENDRO_20 At4 DENDRO_26 DENDRO_759) :name "DENDRO_760" (+ (- (* At2 DENDRO_20) (* At4 DENDRO_26)) DENDRO_759))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L765 (bssn_arithmetic)
+(FPCore (At5 DENDRO_37) :name "DENDRO_761" (* At5 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L766 (bssn_arithmetic)
+(FPCore (At2 DENDRO_40 At4 DENDRO_20 DENDRO_761) :name "DENDRO_762" (- (+ (* (- At2) DENDRO_40) (* At4 DENDRO_20)) DENDRO_761))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L767 (bssn_arithmetic)
+(FPCore (At5 DENDRO_46 DENDRO_39 DENDRO_723) :name "DENDRO_763" (+ (+ (* (- At5) DENDRO_46) DENDRO_39) DENDRO_723))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L768 (bssn_arithmetic)
+(FPCore (DENDRO_109 DENDRO_149) :name "DENDRO_764" (* DENDRO_109 DENDRO_149))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L769 (bssn_arithmetic)
+(FPCore (DENDRO_138 grad_2_gt5) :name "DENDRO_765" (* DENDRO_138 grad_2_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L770 (bssn_arithmetic)
+(FPCore (DENDRO_223 DENDRO_224 DENDRO_225) :name "DENDRO_766" (+ (- DENDRO_223 DENDRO_224) DENDRO_225))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L771 (bssn_arithmetic)
+(FPCore (DENDRO_143 DENDRO_337) :name "DENDRO_767" (* DENDRO_143 DENDRO_337))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L772 (bssn_arithmetic)
+(FPCore (DENDRO_178 DENDRO_179 DENDRO_184) :name "DENDRO_768" (+ (- DENDRO_178 DENDRO_179) DENDRO_184))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L773 (bssn_arithmetic)
+(FPCore (DENDRO_138 DENDRO_353) :name "DENDRO_769" (* DENDRO_138 DENDRO_353))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L774 (bssn_arithmetic)
+(FPCore (DENDRO_134 grad_2_gt5) :name "DENDRO_770" (* (* 0.25 DENDRO_134) grad_2_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L775 (bssn_arithmetic)
+(FPCore (DENDRO_135 DENDRO_138) :name "DENDRO_771" (* DENDRO_135 DENDRO_138))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L776 (bssn_arithmetic)
+(FPCore (DENDRO_177 DENDRO_75) :name "DENDRO_772" (* DENDRO_177 DENDRO_75))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L777 (bssn_arithmetic)
+(FPCore (DENDRO_149 DENDRO_161) :name "DENDRO_773" (* DENDRO_149 DENDRO_161))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L778 (bssn_arithmetic)
+(FPCore (DENDRO_149 DENDRO_337) :name "DENDRO_774" (* DENDRO_149 DENDRO_337))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L779 (bssn_arithmetic)
+(FPCore (DENDRO_770) :name "DENDRO_775" (- DENDRO_770))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L780 (bssn_arithmetic)
+(FPCore (DENDRO_149 grad_0_gt5) :name "DENDRO_776" (* DENDRO_149 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L781 (bssn_arithmetic)
+(FPCore (At4) :name "DENDRO_777" (* 2 At4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L782 (bssn_arithmetic)
+(FPCore (At3 DENDRO_42) :name "DENDRO_778" (* At3 DENDRO_42))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L783 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_777) :name "DENDRO_779" (* DENDRO_32 DENDRO_777))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L784 (bssn_arithmetic)
+(FPCore (DENDRO_388) :name "DENDRO_780" (* 0.5 DENDRO_388))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L785 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_92) :name "DENDRO_781" (* DENDRO_32 DENDRO_92))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L786 (bssn_arithmetic)
+(FPCore (DENDRO_740 grad_2_gt3) :name "DENDRO_782" (* DENDRO_740 grad_2_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L787 (bssn_arithmetic)
+(FPCore (DENDRO_134 DENDRO_353) :name "DENDRO_783" (* DENDRO_134 DENDRO_353))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L788 (bssn_arithmetic)
+(FPCore (DENDRO_750) :name "DENDRO_784" (* 0.25 DENDRO_750))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L789 (bssn_arithmetic)
+(FPCore (DENDRO_736) :name "DENDRO_785" (* 1.0 DENDRO_736))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L790 (bssn_arithmetic)
+(FPCore (DENDRO_740 grad_0_gt3) :name "DENDRO_786" (* DENDRO_740 grad_0_gt3))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L791 (bssn_arithmetic)
+(FPCore (At4) :name "DENDRO_787" (* (/ 1.0 3.0) At4))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L792 (bssn_arithmetic)
+(FPCore (DENDRO_747 grad_2_gt5) :name "DENDRO_788" (* DENDRO_747 grad_2_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L793 (bssn_arithmetic)
+(FPCore (DENDRO_135 DENDRO_747) :name "DENDRO_789" (* DENDRO_135 DENDRO_747))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L794 (bssn_arithmetic)
+(FPCore (DENDRO_353 DENDRO_747 DENDRO_601) :name "DENDRO_790" (+ (* (- DENDRO_353) DENDRO_747) DENDRO_601))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L795 (bssn_arithmetic)
+(FPCore (DENDRO_618 DENDRO_783) :name "DENDRO_791" (- DENDRO_618 DENDRO_783))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L796 (bssn_arithmetic)
+(FPCore (DENDRO_766 grad_1_gt5) :name "DENDRO_792" (* DENDRO_766 grad_1_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L797 (bssn_arithmetic)
+(FPCore (DENDRO_766 grad_0_gt5) :name "DENDRO_793" (* DENDRO_766 grad_0_gt5))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L798 (bssn_arithmetic)
+(FPCore (DENDRO_321 grad_2_chi DENDRO_324 grad_0_chi DENDRO_86) :name "DENDRO_794" (+ (+ (* DENDRO_321 grad_2_chi) (* DENDRO_324 grad_0_chi)) DENDRO_86))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L799 (bssn_arithmetic)
+(FPCore (DENDRO_306) :name "DENDRO_795" (* 0.5 DENDRO_306))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L800 (bssn_arithmetic)
+(FPCore (DENDRO_32 grad_0_alpha) :name "DENDRO_796" (* DENDRO_32 grad_0_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L801 (bssn_arithmetic)
+(FPCore (DENDRO_327 grad_1_chi DENDRO_49) :name "DENDRO_797" (+ (* DENDRO_327 grad_1_chi) DENDRO_49))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L802 (bssn_arithmetic)
+(FPCore (DENDRO_32 grad_1_alpha) :name "DENDRO_798" (* DENDRO_32 grad_1_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L803 (bssn_arithmetic)
+(FPCore (DENDRO_321 grad_0_chi DENDRO_329 grad_2_chi DENDRO_66) :name "DENDRO_799" (+ (+ (* DENDRO_321 grad_0_chi) (* DENDRO_329 grad_2_chi)) DENDRO_66))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L804 (bssn_arithmetic)
+(FPCore (DENDRO_799) :name "DENDRO_800" (* 0.5 DENDRO_799))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L805 (bssn_arithmetic)
+(FPCore (DENDRO_32 grad_2_alpha) :name "DENDRO_801" (* DENDRO_32 grad_2_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L806 (bssn_arithmetic)
+(FPCore (DENDRO_797) :name "DENDRO_802" (* 0.5 DENDRO_797))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L807 (bssn_arithmetic)
+(FPCore (grad_1_alpha) :name "DENDRO_803" (* 0.5 grad_1_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L808 (bssn_arithmetic)
+(FPCore (grad_2_alpha) :name "DENDRO_804" (* 0.5 grad_2_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L809 (bssn_arithmetic)
+(FPCore (DENDRO_244 DENDRO_32) :name "DENDRO_805" (* DENDRO_244 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L810 (bssn_arithmetic)
+(FPCore (grad_0_alpha) :name "DENDRO_806" (* 0.5 grad_0_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L811 (bssn_arithmetic)
+(FPCore (DENDRO_242 DENDRO_32) :name "DENDRO_807" (* DENDRO_242 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L812 (bssn_arithmetic)
+(FPCore (DENDRO_239 DENDRO_32) :name "DENDRO_808" (* DENDRO_239 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L813 (bssn_arithmetic)
+(FPCore (DENDRO_20) :name "DENDRO_809" (* DENDRO_20 DENDRO_20))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L814 (bssn_arithmetic)
+(FPCore (DENDRO_37) :name "DENDRO_810" (* DENDRO_37 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L815 (bssn_arithmetic)
+(FPCore (DENDRO_40) :name "DENDRO_811" (* 2 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L816 (bssn_arithmetic)
+(FPCore (At0 DENDRO_40 At3 DENDRO_809 At5 DENDRO_810 DENDRO_239 DENDRO_727 DENDRO_34 DENDRO_811 DENDRO_38) :name "DENDRO_812" (+ (- (- (+ (+ (* At0 (* DENDRO_40 DENDRO_40)) (* At3 DENDRO_809)) (* At5 DENDRO_810)) (* DENDRO_239 DENDRO_727)) (* DENDRO_34 DENDRO_811)) (* DENDRO_38 DENDRO_811)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L817 (bssn_arithmetic)
+(FPCore (DENDRO_115) :name "DENDRO_813" (* 3 DENDRO_115))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L818 (bssn_arithmetic)
+(FPCore (DENDRO_22) :name "DENDRO_814" (* DENDRO_22 DENDRO_22))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L819 (bssn_arithmetic)
+(FPCore (DENDRO_26) :name "DENDRO_815" (* 2 DENDRO_26))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L820 (bssn_arithmetic)
+(FPCore (At0 DENDRO_809 At3 DENDRO_26 At5 DENDRO_814 DENDRO_23 DENDRO_239 DENDRO_34 DENDRO_815 DENDRO_723) :name "DENDRO_816" (- (- (+ (+ (+ (* At0 DENDRO_809) (* At3 (* DENDRO_26 DENDRO_26))) (* At5 DENDRO_814)) (* DENDRO_23 DENDRO_239)) (* DENDRO_34 DENDRO_815)) (* DENDRO_723 DENDRO_815)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L821 (bssn_arithmetic)
+(FPCore (DENDRO_46) :name "DENDRO_817" (* 2 DENDRO_46))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L822 (bssn_arithmetic)
+(FPCore (At0 DENDRO_810 At3 DENDRO_814 At5 DENDRO_46 DENDRO_242 DENDRO_44 DENDRO_38 DENDRO_817 DENDRO_723) :name "DENDRO_818" (- (+ (- (+ (+ (* At0 DENDRO_810) (* At3 DENDRO_814)) (* At5 (* DENDRO_46 DENDRO_46))) (* DENDRO_242 DENDRO_44)) (* DENDRO_38 DENDRO_817)) (* DENDRO_723 DENDRO_817)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L823 (bssn_arithmetic)
+(FPCore (At2 DENDRO_810 DENDRO_20 DENDRO_729 DENDRO_22 DENDRO_726 DENDRO_727 DENDRO_34 DENDRO_37 DENDRO_41 DENDRO_40 DENDRO_44 DENDRO_47 DENDRO_46 DENDRO_761) :name "DENDRO_819" (+ (+ (- (+ (- (- (+ (- (* At2 DENDRO_810) (* DENDRO_20 DENDRO_729)) (* DENDRO_22 DENDRO_726)) (* DENDRO_22 DENDRO_727)) (* DENDRO_34 DENDRO_37)) (* DENDRO_37 DENDRO_41)) (* DENDRO_40 DENDRO_44)) (* DENDRO_40 DENDRO_47)) (* DENDRO_46 DENDRO_761)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L824 (bssn_arithmetic)
+(FPCore (DENDRO_115) :name "DENDRO_820" (* 6 DENDRO_115))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L825 (bssn_arithmetic)
+(FPCore (At1 DENDRO_809) :name "DENDRO_821" (* At1 DENDRO_809))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L826 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_723) :name "DENDRO_822" (* DENDRO_20 DENDRO_723))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L827 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_38) :name "DENDRO_823" (* DENDRO_20 DENDRO_38))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L828 (bssn_arithmetic)
+(FPCore (DENDRO_26 DENDRO_727) :name "DENDRO_824" (* DENDRO_26 DENDRO_727))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L829 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_761) :name "DENDRO_825" (* DENDRO_22 DENDRO_761))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L830 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_41) :name "DENDRO_826" (* DENDRO_20 DENDRO_41))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L831 (bssn_arithmetic)
+(FPCore (DENDRO_27 DENDRO_40) :name "DENDRO_827" (* DENDRO_27 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L832 (bssn_arithmetic)
+(FPCore (DENDRO_23 DENDRO_40) :name "DENDRO_828" (* DENDRO_23 DENDRO_40))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L833 (bssn_arithmetic)
+(FPCore (DENDRO_26 DENDRO_726) :name "DENDRO_829" (* DENDRO_26 DENDRO_726))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L834 (bssn_arithmetic)
+(FPCore (DENDRO_821 DENDRO_822 DENDRO_823 DENDRO_824 DENDRO_825 DENDRO_826 DENDRO_827 DENDRO_828 DENDRO_829) :name "DENDRO_830" (- (- (+ (- (- (+ (- (+ DENDRO_821 DENDRO_822) DENDRO_823) DENDRO_824) DENDRO_825) DENDRO_826) DENDRO_827) DENDRO_828) DENDRO_829))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L835 (bssn_arithmetic)
+(FPCore (At4 DENDRO_814) :name "DENDRO_831" (* At4 DENDRO_814))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L836 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_34) :name "DENDRO_832" (* DENDRO_22 DENDRO_34))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L837 (bssn_arithmetic)
+(FPCore (DENDRO_21 DENDRO_37) :name "DENDRO_833" (* DENDRO_21 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L838 (bssn_arithmetic)
+(FPCore (DENDRO_27 DENDRO_37) :name "DENDRO_834" (* DENDRO_27 DENDRO_37))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L839 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_38) :name "DENDRO_835" (* DENDRO_22 DENDRO_38))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L840 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_47) :name "DENDRO_836" (* DENDRO_20 DENDRO_47))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L841 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_724) :name "DENDRO_837" (* DENDRO_22 DENDRO_724))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L842 (bssn_arithmetic)
+(FPCore (DENDRO_26 DENDRO_729) :name "DENDRO_838" (* DENDRO_26 DENDRO_729))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L843 (bssn_arithmetic)
+(FPCore (DENDRO_46 DENDRO_759) :name "DENDRO_839" (* DENDRO_46 DENDRO_759))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L844 (bssn_arithmetic)
+(FPCore (DENDRO_831 DENDRO_832 DENDRO_833 DENDRO_834 DENDRO_835 DENDRO_836 DENDRO_837 DENDRO_838 DENDRO_839) :name "DENDRO_840" (- (+ (- (- (- (+ (- (+ DENDRO_831 DENDRO_832) DENDRO_833) DENDRO_834) DENDRO_835) DENDRO_836) DENDRO_837) DENDRO_838) DENDRO_839))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L845 (bssn_arithmetic)
+(FPCore (alpha) :name "DENDRO_841" (* (/ 1.0 3.0) alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L846 (bssn_arithmetic)
+(FPCore (DENDRO_115) :name "DENDRO_842" (* 2 DENDRO_115))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L847 (bssn_arithmetic)
+(FPCore (DENDRO_842 grad_0_alpha) :name "DENDRO_843" (* DENDRO_842 grad_0_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L848 (bssn_arithmetic)
+(FPCore (DENDRO_842 grad_1_alpha) :name "DENDRO_844" (* DENDRO_842 grad_1_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L849 (bssn_arithmetic)
+(FPCore (DENDRO_842 grad_2_alpha) :name "DENDRO_845" (* DENDRO_842 grad_2_alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L850 (bssn_arithmetic)
+(FPCore (DENDRO_282) :name "DENDRO_846" (* (/ 7.0 3.0) DENDRO_282))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L851 (bssn_arithmetic)
+(FPCore (grad_0_K) :name "DENDRO_847" (* 4 grad_0_K))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L852 (bssn_arithmetic)
+(FPCore (DENDRO_52) :name "DENDRO_848" (* 9 DENDRO_52))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L853 (bssn_arithmetic)
+(FPCore (DENDRO_848 DENDRO_95) :name "DENDRO_849" (* DENDRO_848 DENDRO_95))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L854 (bssn_arithmetic)
+(FPCore (DENDRO_32 DENDRO_841) :name "DENDRO_850" (* DENDRO_32 DENDRO_841))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L855 (bssn_arithmetic)
+(FPCore (grad_2_K) :name "DENDRO_851" (* 4 grad_2_K))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L856 (bssn_arithmetic)
+(FPCore (DENDRO_848 DENDRO_98) :name "DENDRO_852" (* DENDRO_848 DENDRO_98))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L857 (bssn_arithmetic)
+(FPCore (grad_1_K) :name "DENDRO_853" (* 4 grad_1_K))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L858 (bssn_arithmetic)
+(FPCore (DENDRO_848 DENDRO_96) :name "DENDRO_854" (* DENDRO_848 DENDRO_96))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L859 (bssn_arithmetic)
+(FPCore (DENDRO_288) :name "DENDRO_855" (* (/ 1.0 3.0) DENDRO_288))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L860 (bssn_arithmetic)
+(FPCore (DENDRO_282) :name "DENDRO_856" (* (/ 1.0 3.0) DENDRO_282))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L861 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_32) :name "DENDRO_857" (* DENDRO_20 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L862 (bssn_arithmetic)
+(FPCore (DENDRO_857) :name "DENDRO_858" (* (/ 1.0 3.0) DENDRO_857))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L863 (bssn_arithmetic)
+(FPCore (DENDRO_16) :name "DENDRO_859" (* (/ 2.0 3.0) DENDRO_16))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L864 (bssn_arithmetic)
+(FPCore (DENDRO_857) :name "DENDRO_860" (* (/ 7.0 3.0) DENDRO_857))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L865 (bssn_arithmetic)
+(FPCore (DENDRO_31) :name "DENDRO_861" (pow DENDRO_31 (- 3)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L866 (bssn_arithmetic)
+(FPCore (DENDRO_0 DENDRO_861) :name "DENDRO_862" (* DENDRO_0 DENDRO_861))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L867 (bssn_arithmetic)
+(FPCore (DENDRO_816 DENDRO_862) :name "DENDRO_863" (* DENDRO_816 DENDRO_862))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L868 (bssn_arithmetic)
+(FPCore (DENDRO_818 DENDRO_862) :name "DENDRO_864" (* DENDRO_818 DENDRO_862))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L869 (bssn_arithmetic)
+(FPCore (DENDRO_812 DENDRO_862) :name "DENDRO_865" (* DENDRO_812 DENDRO_862))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L870 (bssn_arithmetic)
+(FPCore (DENDRO_861 alpha) :name "DENDRO_866" (* (* 2.0 DENDRO_861) alpha))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L871 (bssn_arithmetic)
+(FPCore (DENDRO_830 DENDRO_866) :name "DENDRO_867" (* DENDRO_830 DENDRO_866))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L872 (bssn_arithmetic)
+(FPCore (DENDRO_840 DENDRO_866) :name "DENDRO_868" (* DENDRO_840 DENDRO_866))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L873 (bssn_arithmetic)
+(FPCore (DENDRO_819 DENDRO_866) :name "DENDRO_869" (* DENDRO_819 DENDRO_866))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L874 (bssn_arithmetic)
+(FPCore (beta0 grad_0_Gt0 beta1 grad_1_Gt0 beta2 grad_2_Gt0) :name "DENDRO_870" (+ (+ (* beta0 grad_0_Gt0) (* beta1 grad_1_Gt0)) (* beta2 grad_2_Gt0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L875 (bssn_arithmetic)
+(FPCore (DENDRO_168 DENDRO_869 DENDRO_173 DENDRO_868 DENDRO_175 DENDRO_867 DENDRO_185 DENDRO_864 DENDRO_192 DENDRO_863 DENDRO_288 grad2_0_0_beta0 DENDRO_290 grad2_1_1_beta0 DENDRO_292 grad2_2_2_beta0 DENDRO_357 DENDRO_859 grad_0_beta0 DENDRO_359 grad_1_beta0 DENDRO_361 grad_2_beta0 DENDRO_805 grad2_1_2_beta0 DENDRO_812 DENDRO_843 DENDRO_819 DENDRO_845 DENDRO_830 DENDRO_844 DENDRO_846 grad2_0_2_beta0 DENDRO_850 DENDRO_20 DENDRO_853 DENDRO_854 DENDRO_37 DENDRO_851 DENDRO_852 DENDRO_40 DENDRO_847 DENDRO_849 DENDRO_855 grad2_0_1_beta1 grad2_0_2_beta2 DENDRO_856 grad2_1_2_beta1 grad2_2_2_beta2 DENDRO_858 grad2_1_1_beta1 grad2_1_2_beta2 DENDRO_860 grad2_0_1_beta0 DENDRO_865 DENDRO_94 DENDRO_870) :name "DENDRO_871" (+ (+ (+ (+ (+ (- (- (- (- (- (- (- (- (- (- (- (+ (- (- (- (+ (- (- (- (+ (+ (+ (+ (* DENDRO_168 DENDRO_869) (* DENDRO_173 DENDRO_868)) (* DENDRO_175 DENDRO_867)) (* DENDRO_185 DENDRO_864)) (* DENDRO_192 DENDRO_863)) (* (* (/ 4.0 3.0) DENDRO_288) grad2_0_0_beta0)) (* DENDRO_290 grad2_1_1_beta0)) (* DENDRO_292 grad2_2_2_beta0)) (* DENDRO_357 DENDRO_859)) (* DENDRO_357 grad_0_beta0)) (* DENDRO_359 grad_1_beta0)) (* DENDRO_361 grad_2_beta0)) (* DENDRO_805 grad2_1_2_beta0)) (* DENDRO_812 DENDRO_843)) (* DENDRO_819 DENDRO_845)) (* DENDRO_830 DENDRO_844)) (* DENDRO_846 grad2_0_2_beta0)) (* DENDRO_850 (+ (* DENDRO_20 DENDRO_853) (* DENDRO_830 DENDRO_854)))) (* DENDRO_850 (+ (* (- DENDRO_37) DENDRO_851) (* DENDRO_819 DENDRO_852)))) (* DENDRO_850 (+ (* (- DENDRO_40) DENDRO_847) (* DENDRO_812 DENDRO_849)))) (* DENDRO_855 grad2_0_1_beta1)) (* DENDRO_855 grad2_0_2_beta2)) (* DENDRO_856 grad2_1_2_beta1)) (* DENDRO_856 grad2_2_2_beta2)) (* DENDRO_858 grad2_1_1_beta1)) (* DENDRO_858 grad2_1_2_beta2)) (* DENDRO_860 grad2_0_1_beta0)) (* DENDRO_865 DENDRO_94)) DENDRO_870))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L876 (bssn_arithmetic)
+(FPCore (DENDRO_821 DENDRO_822 DENDRO_823 DENDRO_824 DENDRO_825 DENDRO_826 DENDRO_827 DENDRO_828 DENDRO_829) :name "DENDRO_872" (+ (+ (- (+ (+ (- (+ (- (- DENDRO_821) DENDRO_822) DENDRO_823) DENDRO_824) DENDRO_825) DENDRO_826) DENDRO_827) DENDRO_828) DENDRO_829))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L877 (bssn_arithmetic)
+(FPCore (DENDRO_831 DENDRO_832 DENDRO_833 DENDRO_834 DENDRO_835 DENDRO_836 DENDRO_837 DENDRO_838 DENDRO_839) :name "DENDRO_873" (+ (- (+ (+ (+ (- (+ (- (- DENDRO_831) DENDRO_832) DENDRO_833) DENDRO_834) DENDRO_835) DENDRO_836) DENDRO_837) DENDRO_838) DENDRO_839))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L878 (bssn_arithmetic)
+(FPCore (DENDRO_20 DENDRO_847) :name "DENDRO_874" (* DENDRO_20 DENDRO_847))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L879 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_851) :name "DENDRO_875" (* DENDRO_22 DENDRO_851))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L880 (bssn_arithmetic)
+(FPCore (DENDRO_26 DENDRO_853) :name "DENDRO_876" (* DENDRO_26 DENDRO_853))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L881 (bssn_arithmetic)
+(FPCore (DENDRO_816 DENDRO_854) :name "DENDRO_877" (* DENDRO_816 DENDRO_854))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L882 (bssn_arithmetic)
+(FPCore (DENDRO_290) :name "DENDRO_878" (* (/ 1.0 3.0) DENDRO_290))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L883 (bssn_arithmetic)
+(FPCore (DENDRO_22 DENDRO_32) :name "DENDRO_879" (* DENDRO_22 DENDRO_32))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L884 (bssn_arithmetic)
+(FPCore (grad2_0_2_beta0) :name "DENDRO_880" (* (/ 1.0 3.0) grad2_0_2_beta0))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L885 (bssn_arithmetic)
+(FPCore (DENDRO_879) :name "DENDRO_881" (* (/ 1.0 3.0) DENDRO_879))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L886 (bssn_arithmetic)
+(FPCore (DENDRO_879) :name "DENDRO_882" (* (/ 7.0 3.0) DENDRO_879))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L887 (bssn_arithmetic)
+(FPCore (beta0 grad_0_Gt1 beta1 grad_1_Gt1 beta2 grad_2_Gt1) :name "DENDRO_883" (+ (+ (* beta0 grad_0_Gt1) (* beta1 grad_1_Gt1)) (* beta2 grad_2_Gt1)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L888 (bssn_arithmetic)
+(FPCore (DENDRO_105 DENDRO_869 DENDRO_206 DENDRO_864 DENDRO_288 grad2_0_0_beta1 DENDRO_290 grad2_1_1_beta1 DENDRO_292 grad2_2_2_beta1 DENDRO_62 DENDRO_865 DENDRO_807 grad2_0_2_beta1 DENDRO_816 DENDRO_844 DENDRO_858 grad2_0_0_beta0 grad2_0_2_beta2 DENDRO_860 grad2_0_1_beta1 DENDRO_878 grad2_0_1_beta0 grad2_1_2_beta2 DENDRO_879 DENDRO_880 DENDRO_881 grad2_2_2_beta2 DENDRO_882 grad2_1_2_beta1 DENDRO_883) :name "DENDRO_884" (+ (+ (+ (+ (- (- (+ (+ (+ (- (- (+ (- (- (- (+ (* DENDRO_105 DENDRO_869) (* DENDRO_206 DENDRO_864)) (* DENDRO_288 grad2_0_0_beta1)) (* (* (/ 4.0 3.0) DENDRO_290) grad2_1_1_beta1)) (* DENDRO_292 grad2_2_2_beta1)) (* DENDRO_62 DENDRO_865)) (* DENDRO_807 grad2_0_2_beta1)) (* DENDRO_816 DENDRO_844)) (* DENDRO_858 grad2_0_0_beta0)) (* DENDRO_858 grad2_0_2_beta2)) (* DENDRO_860 grad2_0_1_beta1)) (* DENDRO_878 grad2_0_1_beta0)) (* DENDRO_878 grad2_1_2_beta2)) (* DENDRO_879 DENDRO_880)) (* DENDRO_881 grad2_2_2_beta2)) (* DENDRO_882 grad2_1_2_beta1)) DENDRO_883))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L889 (bssn_arithmetic)
+(FPCore (beta0 grad_0_Gt2 beta1 grad_1_Gt2 beta2 grad_2_Gt2) :name "DENDRO_885" (+ (+ (* beta0 grad_0_Gt2) (* beta1 grad_1_Gt2)) (* beta2 grad_2_Gt2)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L890 (bssn_arithmetic)
+(FPCore (DENDRO_125 DENDRO_867 DENDRO_130 DENDRO_869 DENDRO_220 DENDRO_868 DENDRO_226 DENDRO_864 DENDRO_229 DENDRO_863 DENDRO_288 grad2_0_0_beta2 DENDRO_290 grad2_1_1_beta2 DENDRO_292 DENDRO_880 grad2_1_2_beta1 grad2_2_2_beta2 DENDRO_357 grad_0_beta2 DENDRO_359 grad_1_beta2 DENDRO_361 DENDRO_859 grad_2_beta2 DENDRO_808 grad2_0_1_beta2 DENDRO_818 DENDRO_845 DENDRO_819 DENDRO_843 DENDRO_840 DENDRO_844 DENDRO_846 grad2_0_2_beta2 DENDRO_850 DENDRO_22 DENDRO_853 DENDRO_854 DENDRO_37 DENDRO_847 DENDRO_849 DENDRO_46 DENDRO_851 DENDRO_852 DENDRO_856 grad2_0_0_beta0 grad2_0_1_beta1 DENDRO_865 DENDRO_97 DENDRO_881 grad2_0_1_beta0 grad2_1_1_beta1 DENDRO_882 grad2_1_2_beta2 DENDRO_885) :name "DENDRO_886" (+ (+ (+ (+ (+ (- (- (- (- (- (- (- (- (- (+ (- (+ (- (- (- (- (- (- (- (+ (+ (+ (+ (* DENDRO_125 DENDRO_867) (* DENDRO_130 DENDRO_869)) (* DENDRO_220 DENDRO_868)) (* DENDRO_226 DENDRO_864)) (* DENDRO_229 DENDRO_863)) (* DENDRO_288 grad2_0_0_beta2)) (* DENDRO_290 grad2_1_1_beta2)) (* DENDRO_292 DENDRO_880)) (* (* (/ 1.0 3.0) DENDRO_292) grad2_1_2_beta1)) (* (* (/ 4.0 3.0) DENDRO_292) grad2_2_2_beta2)) (* DENDRO_357 grad_0_beta2)) (* DENDRO_359 grad_1_beta2)) (* DENDRO_361 DENDRO_859)) (* DENDRO_361 grad_2_beta2)) (* DENDRO_808 grad2_0_1_beta2)) (* DENDRO_818 DENDRO_845)) (* DENDRO_819 DENDRO_843)) (* DENDRO_840 DENDRO_844)) (* DENDRO_846 grad2_0_2_beta2)) (* DENDRO_850 (+ (* DENDRO_22 DENDRO_853) (* DENDRO_840 DENDRO_854)))) (* DENDRO_850 (+ (* (- DENDRO_37) DENDRO_847) (* DENDRO_819 DENDRO_849)))) (* DENDRO_850 (+ (* (- DENDRO_46) DENDRO_851) (* DENDRO_818 DENDRO_852)))) (* DENDRO_856 grad2_0_0_beta0)) (* DENDRO_856 grad2_0_1_beta1)) (* DENDRO_865 DENDRO_97)) (* DENDRO_881 grad2_0_1_beta0)) (* DENDRO_881 grad2_1_1_beta1)) (* DENDRO_882 grad2_1_2_beta2)) DENDRO_885))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L894 (bssn_arithmetic)
+(FPCore (DENDRO_0 K lambda_0 beta0 grad_0_alpha beta1 grad_1_alpha beta2 grad_2_alpha) :name "a_rhs" (+ (* (- DENDRO_0) K) (* lambda_0 (+ (+ (* beta0 grad_0_alpha) (* beta1 grad_1_alpha)) (* beta2 grad_2_alpha)))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L896 (bssn_arithmetic)
+(FPCore (B0 DENDRO_1 lambda_1 beta0 grad_0_beta0 beta1 grad_1_beta0 beta2 grad_2_beta0) :name "b_rhs0" (+ (* B0 DENDRO_1) (* lambda_1 (+ (+ (* beta0 grad_0_beta0) (* beta1 grad_1_beta0)) (* beta2 grad_2_beta0)))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L898 (bssn_arithmetic)
+(FPCore (B1 DENDRO_1 lambda_1 beta0 grad_0_beta1 beta1 grad_1_beta1 beta2 grad_2_beta1) :name "b_rhs1" (+ (* B1 DENDRO_1) (* lambda_1 (+ (+ (* beta0 grad_0_beta1) (* beta1 grad_1_beta1)) (* beta2 grad_2_beta1)))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L900 (bssn_arithmetic)
+(FPCore (B2 DENDRO_1 lambda_1 beta0 grad_0_beta2 beta1 grad_1_beta2 beta2 grad_2_beta2) :name "b_rhs2" (+ (* B2 DENDRO_1) (* lambda_1 (+ (+ (* beta0 grad_0_beta2) (* beta1 grad_1_beta2)) (* beta2 grad_2_beta2)))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L902 (bssn_arithmetic)
+(FPCore (At0 DENDRO_0 DENDRO_2 gt0 DENDRO_3 grad_0_beta1 DENDRO_4 grad_0_beta2 DENDRO_5 grad_1_beta1 grad_2_beta2 beta0 grad_0_gt0 beta1 grad_1_gt0 beta2 grad_2_gt0) :name "gt_rhs00" (+ (+ (+ (- (- (+ (+ (+ (* (- At0) DENDRO_0) (* DENDRO_2 gt0)) (* DENDRO_3 grad_0_beta1)) (* DENDRO_4 grad_0_beta2)) (* DENDRO_5 grad_1_beta1)) (* DENDRO_5 grad_2_beta2)) (* beta0 grad_0_gt0)) (* beta1 grad_1_gt0)) (* beta2 grad_2_gt0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L904 (bssn_arithmetic)
+(FPCore (At1 DENDRO_0 DENDRO_6 grad_0_beta0 grad_1_beta1 DENDRO_7 gt1 beta0 grad_0_gt1 beta1 grad_1_gt1 beta2 grad_2_gt1 grad_0_beta1 gt3 grad_0_beta2 gt4 grad_1_beta0 gt0 grad_1_beta2 gt2) :name "gt_rhs01" (+ (+ (+ (+ (+ (+ (+ (- (+ (+ (* (- At1) DENDRO_0) (* DENDRO_6 grad_0_beta0)) (* DENDRO_6 grad_1_beta1)) (* DENDRO_7 gt1)) (* beta0 grad_0_gt1)) (* beta1 grad_1_gt1)) (* beta2 grad_2_gt1)) (* grad_0_beta1 gt3)) (* grad_0_beta2 gt4)) (* grad_1_beta0 gt0)) (* grad_1_beta2 gt2)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L906 (bssn_arithmetic)
+(FPCore (At2 DENDRO_0 DENDRO_8 grad_0_beta0 grad_2_beta2 DENDRO_9 gt2 beta0 grad_0_gt2 beta1 grad_1_gt2 beta2 grad_2_gt2 grad_0_beta1 gt4 grad_0_beta2 gt5 grad_2_beta0 gt0 grad_2_beta1 gt1) :name "gt_rhs02" (+ (+ (+ (+ (+ (+ (+ (- (+ (+ (* (- At2) DENDRO_0) (* DENDRO_8 grad_0_beta0)) (* DENDRO_8 grad_2_beta2)) (* DENDRO_9 gt2)) (* beta0 grad_0_gt2)) (* beta1 grad_1_gt2)) (* beta2 grad_2_gt2)) (* grad_0_beta1 gt4)) (* grad_0_beta2 gt5)) (* grad_2_beta0 gt0)) (* grad_2_beta1 gt1)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L908 (bssn_arithmetic)
+(FPCore (At3 DENDRO_0 DENDRO_10 gt3 DENDRO_11 DENDRO_12 grad_1_beta2 DENDRO_3 grad_1_beta0 DENDRO_7 beta0 grad_0_gt3 beta1 grad_1_gt3 beta2 grad_2_gt3) :name "gt_rhs11" (+ (+ (+ (- (+ (+ (+ (- (* (- At3) DENDRO_0) (* DENDRO_10 gt3)) (* DENDRO_11 gt3)) (* DENDRO_12 grad_1_beta2)) (* DENDRO_3 grad_1_beta0)) (* DENDRO_7 gt3)) (* beta0 grad_0_gt3)) (* beta1 grad_1_gt3)) (* beta2 grad_2_gt3)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L910 (bssn_arithmetic)
+(FPCore (At4 DENDRO_0 DENDRO_10 gt4 DENDRO_13 grad_1_beta1 grad_2_beta2 beta0 grad_0_gt4 beta1 grad_1_gt4 beta2 grad_2_gt4 grad_1_beta0 gt2 grad_1_beta2 gt5 grad_2_beta0 gt1 grad_2_beta1 gt3) :name "gt_rhs12" (+ (+ (+ (+ (+ (+ (+ (+ (+ (- (* (- At4) DENDRO_0) (* DENDRO_10 gt4)) (* DENDRO_13 grad_1_beta1)) (* DENDRO_13 grad_2_beta2)) (* beta0 grad_0_gt4)) (* beta1 grad_1_gt4)) (* beta2 grad_2_gt4)) (* grad_1_beta0 gt2)) (* grad_1_beta2 gt5)) (* grad_2_beta0 gt1)) (* grad_2_beta1 gt3)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L912 (bssn_arithmetic)
+(FPCore (At5 DENDRO_0 DENDRO_10 gt5 DENDRO_12 grad_2_beta1 DENDRO_14 DENDRO_4 grad_2_beta0 DENDRO_9 beta0 grad_0_gt5 beta1 grad_1_gt5 beta2 grad_2_gt5) :name "gt_rhs22" (+ (+ (+ (- (+ (+ (+ (- (* (- At5) DENDRO_0) (* DENDRO_10 gt5)) (* DENDRO_12 grad_2_beta1)) (* DENDRO_14 gt5)) (* DENDRO_4 grad_2_beta0)) (* DENDRO_9 gt5)) (* beta0 grad_0_gt5)) (* beta1 grad_1_gt5)) (* beta2 grad_2_gt5)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L914 (bssn_arithmetic)
+(FPCore (DENDRO_15 DENDRO_16 K alpha beta0 grad_0_chi beta1 grad_1_chi beta2 grad_2_chi) :name "chi_rhs" (+ (+ (+ (+ (* (- DENDRO_15) DENDRO_16) (* (* DENDRO_15 K) alpha)) (* beta0 grad_0_chi)) (* beta1 grad_1_chi)) (* beta2 grad_2_chi)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L916 (bssn_arithmetic)
+(FPCore (At0 DENDRO_2 DENDRO_7 DENDRO_9 DENDRO_17 grad_0_beta1 DENDRO_18 grad_0_beta2 DENDRO_721 DENDRO_305 DENDRO_117 DENDRO_106 DENDRO_114 DENDRO_126 DENDRO_133 DENDRO_136 DENDRO_137 DENDRO_139 DENDRO_145 DENDRO_149 DENDRO_58 DENDRO_143 DENDRO_55 DENDRO_151 DENDRO_134 DENDRO_268 DENDRO_138 DENDRO_261 DENDRO_120 DENDRO_135 DENDRO_154 DENDRO_163 DENDRO_164 DENDRO_59 DENDRO_152 DENDRO_75 DENDRO_157 DENDRO_270 DENDRO_276 DENDRO_160 DENDRO_156 DENDRO_158 DENDRO_161 DENDRO_165 DENDRO_162 DENDRO_166 DENDRO_167 DENDRO_195 DENDRO_196 DENDRO_214 DENDRO_215 DENDRO_232 DENDRO_233 DENDRO_234 DENDRO_155 DENDRO_235 DENDRO_236 DENDRO_258 DENDRO_259 DENDRO_269 DENDRO_271 DENDRO_272 DENDRO_273 DENDRO_274 DENDRO_275 DENDRO_304 DENDRO_99 DENDRO_62 DENDRO_96 DENDRO_93 DENDRO_94 DENDRO_95 DENDRO_97 DENDRO_98 DENDRO_63 DENDRO_65 DENDRO_720 gt0 DENDRO_77 DENDRO_71 DENDRO_92 DENDRO_79 DENDRO_81 DENDRO_83 DENDRO_91 grad2_0_0_alpha alpha K DENDRO_33 DENDRO_21 DENDRO_23 DENDRO_27 DENDRO_43 DENDRO_34 DENDRO_39 DENDRO_41 DENDRO_48 DENDRO_37 DENDRO_44 DENDRO_47 beta0 grad_0_At0 beta1 grad_1_At0 beta2 grad_2_At0) :name "At_rhs00" (+ (+ (+ (- (+ (+ (+ (- (- (* At0 DENDRO_2) (* At0 DENDRO_7)) (* At0 DENDRO_9)) (* DENDRO_17 grad_0_beta1)) (* DENDRO_18 grad_0_beta2)) (* DENDRO_721 (- (- (- (+ (+ (* DENDRO_305 (- (+ (+ (+ (+ (- (- (- (- (- (- (+ (+ (- (- (+ (- (+ (- (+ (- (- (- (- (* (- DENDRO_117) (- DENDRO_106 DENDRO_114)) (* DENDRO_117 (+ DENDRO_126 DENDRO_133))) (* DENDRO_117 (+ DENDRO_136 (* DENDRO_137 DENDRO_139)))) (* DENDRO_117 (+ DENDRO_145 (* DENDRO_149 DENDRO_58)))) (* DENDRO_117 (+ (* DENDRO_143 DENDRO_55) DENDRO_151))) (* DENDRO_134 DENDRO_268)) (* (* DENDRO_138 DENDRO_261) (+ DENDRO_120 DENDRO_135))) (* DENDRO_154 (+ DENDRO_163 (* 1.0 DENDRO_164)))) (* DENDRO_154 (+ (* (- DENDRO_139) DENDRO_59) (* DENDRO_152 DENDRO_75)))) (* (* DENDRO_157 DENDRO_270) DENDRO_276)) (* DENDRO_160 (+ DENDRO_156 (* 1.0 DENDRO_158)))) (* DENDRO_160 (+ (* DENDRO_134 DENDRO_161) (* (* 1.0 DENDRO_137) DENDRO_75)))) (* DENDRO_165 (+ DENDRO_162 DENDRO_164))) (* DENDRO_165 (+ DENDRO_166 DENDRO_167))) (* DENDRO_195 DENDRO_196)) (* DENDRO_214 DENDRO_215)) (* DENDRO_232 DENDRO_233)) (* DENDRO_234 (+ DENDRO_155 DENDRO_158))) (* DENDRO_234 (+ DENDRO_235 DENDRO_236))) (* DENDRO_258 DENDRO_259)) (* (* DENDRO_269 DENDRO_271) DENDRO_75)) (* DENDRO_272 DENDRO_273)) (* DENDRO_274 DENDRO_275)) DENDRO_304) (* DENDRO_99 (+ (+ (+ (* DENDRO_62 DENDRO_96) DENDRO_93) (* DENDRO_94 DENDRO_95)) (* DENDRO_97 DENDRO_98))))) (* DENDRO_63 DENDRO_65)) (* DENDRO_720 gt0)) (* DENDRO_77 (+ (- DENDRO_71) DENDRO_75))) (* DENDRO_92 (+ (- (+ DENDRO_79 DENDRO_81) DENDRO_83) DENDRO_91))) (* 12 grad2_0_0_alpha)))) (* alpha (+ (+ (+ (* (- At0) K) (* DENDRO_33 (- (+ DENDRO_21 DENDRO_23) DENDRO_27))) (* DENDRO_43 (- (+ DENDRO_34 DENDRO_39) DENDRO_41))) (* DENDRO_48 (- (+ (* (- At0) DENDRO_37) DENDRO_44) DENDRO_47))))) (* beta0 grad_0_At0)) (* beta1 grad_1_At0)) (* beta2 grad_2_At0)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L918 (bssn_arithmetic)
+(FPCore (At0 grad_1_beta0 At1 DENDRO_7 At2 grad_1_beta2 At3 grad_0_beta1 At4 grad_0_beta2 DENDRO_721 DENDRO_305 DENDRO_117 DENDRO_286 DENDRO_740 DENDRO_716 DENDRO_616 DENDRO_667 DENDRO_668 DENDRO_143 DENDRO_411 DENDRO_149 DENDRO_617 DENDRO_647 DENDRO_154 DENDRO_743 DENDRO_744 DENDRO_746 DENDRO_749 DENDRO_157 DENDRO_406 DENDRO_745 DENDRO_133 DENDRO_661 DENDRO_662 DENDRO_160 DENDRO_55 DENDRO_717 DENDRO_102 DENDRO_280 DENDRO_676 DENDRO_134 DENDRO_498 DENDRO_512 DENDRO_190 DENDRO_75 DENDRO_191 DENDRO_679 DENDRO_234 grad_0_gt3 DENDRO_272 DENDRO_260 DENDRO_735 DENDRO_739 DENDRO_261 DENDRO_354 DENDRO_500 DENDRO_599 DENDRO_267 DENDRO_714 DENDRO_380 DENDRO_656 DENDRO_742 DENDRO_284 DENDRO_715 DENDRO_741 DENDRO_271 DENDRO_156 DENDRO_56 DENDRO_235 DENDRO_236 DENDRO_688 DENDRO_689 DENDRO_690 DENDRO_691 DENDRO_692 DENDRO_693 DENDRO_694 DENDRO_695 DENDRO_696 DENDRO_697 DENDRO_698 DENDRO_699 DENDRO_700 DENDRO_701 DENDRO_757 DENDRO_718 DENDRO_752 DENDRO_751 grad_1_gt5 DENDRO_138 grad_2_gt3 DENDRO_753 DENDRO_754 grad_0_gt1 DENDRO_755 grad_1_gt1 DENDRO_756 grad_2_gt1 DENDRO_99 DENDRO_112 DENDRO_525 DENDRO_125 DENDRO_528 DENDRO_175 DENDRO_523 DENDRO_682 DENDRO_32 DENDRO_732 DENDRO_712 DENDRO_731 DENDRO_719 DENDRO_733 DENDRO_703 DENDRO_704 DENDRO_705 DENDRO_706 DENDRO_734 DENDRO_707 DENDRO_708 DENDRO_709 DENDRO_710 grad2_0_1_alpha DENDRO_722 grad_0_beta0 grad_1_beta1 alpha K DENDRO_33 DENDRO_725 DENDRO_43 DENDRO_728 DENDRO_48 DENDRO_730 beta0 grad_0_At1 beta1 grad_1_At1 beta2 grad_2_At1) :name "At_rhs01" (+ (+ (+ (- (+ (+ (+ (+ (+ (+ (- (* At0 grad_1_beta0) (* At1 DENDRO_7)) (* At2 grad_1_beta2)) (* At3 grad_0_beta1)) (* At4 grad_0_beta2)) (* DENDRO_721 (- (- (- (+ (+ (* DENDRO_305 (- (- (- (- (- (- (+ (- (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (- (- (- (+ (+ (- (+ (- (+ (+ (+ (+ (+ (+ (+ (- (* DENDRO_117 (+ (* (- DENDRO_286) DENDRO_740) DENDRO_716)) (* DENDRO_117 (+ (+ (- DENDRO_616) DENDRO_667) DENDRO_668))) (* DENDRO_117 (+ (- (* DENDRO_143 DENDRO_411) (* DENDRO_149 DENDRO_617)) DENDRO_647))) (* DENDRO_154 (+ DENDRO_743 DENDRO_744))) (* DENDRO_154 (+ DENDRO_746 DENDRO_749))) (* DENDRO_154 (+ (* DENDRO_157 DENDRO_406) DENDRO_745))) (* DENDRO_154 (+ (+ DENDRO_133 DENDRO_661) DENDRO_662))) (* DENDRO_160 (+ (* (- DENDRO_55) DENDRO_740) DENDRO_717))) (* DENDRO_160 (+ (- (* DENDRO_102 DENDRO_157) (* DENDRO_149 DENDRO_280)) DENDRO_676))) (* DENDRO_160 (+ (+ (* DENDRO_134 DENDRO_498) (* DENDRO_134 DENDRO_512)) (* DENDRO_190 DENDRO_75)))) (* DENDRO_160 (+ (- (* (- DENDRO_134) DENDRO_617) (* DENDRO_191 DENDRO_75)) DENDRO_679))) (* DENDRO_234 (+ (* DENDRO_157 grad_0_gt3) DENDRO_272))) (* DENDRO_260 (+ DENDRO_735 DENDRO_739))) (* DENDRO_261 (+ (+ (- DENDRO_354) DENDRO_500) DENDRO_599))) (* DENDRO_267 (+ (* DENDRO_102 DENDRO_740) DENDRO_714))) (* DENDRO_267 (+ (+ (* (- DENDRO_134) DENDRO_380) DENDRO_656) DENDRO_742))) (* DENDRO_267 (+ (+ (* (- DENDRO_149) DENDRO_284) DENDRO_715) DENDRO_741))) (* DENDRO_271 (+ (+ DENDRO_156 (* DENDRO_157 DENDRO_55)) (* DENDRO_157 DENDRO_56)))) (* DENDRO_271 (+ (+ (* 0.25 DENDRO_235) (* 0.5 DENDRO_236)) (* DENDRO_406 DENDRO_75)))) DENDRO_688) DENDRO_689) DENDRO_690) DENDRO_691) DENDRO_692) DENDRO_693) DENDRO_694) DENDRO_695) DENDRO_696) DENDRO_697) DENDRO_698) DENDRO_699) DENDRO_700) (* DENDRO_701 DENDRO_757)) DENDRO_718) (* DENDRO_752 (+ (* DENDRO_143 grad_0_gt3) DENDRO_751))) (* DENDRO_752 (+ (+ (* DENDRO_134 grad_1_gt5) (* DENDRO_138 grad_2_gt3)) DENDRO_753))) (* DENDRO_754 grad_0_gt1)) (* DENDRO_755 grad_1_gt1)) (* DENDRO_756 grad_2_gt1)) (* DENDRO_99 (+ (+ (+ (* DENDRO_112 DENDRO_525) (* DENDRO_125 DENDRO_528)) (* DENDRO_175 DENDRO_523)) DENDRO_682)))) (* (* DENDRO_32 DENDRO_732) (- DENDRO_125 (* DENDRO_712 DENDRO_731)))) (* DENDRO_701 DENDRO_719)) (* DENDRO_733 (+ (+ (+ (- DENDRO_703) DENDRO_704) DENDRO_705) DENDRO_706))) (* DENDRO_734 (- (- (+ DENDRO_707 DENDRO_708) DENDRO_709) DENDRO_710))) (* 12 grad2_0_1_alpha)))) (* DENDRO_722 grad_0_beta0)) (* DENDRO_722 grad_1_beta1)) (* alpha (+ (+ (+ (* (- At1) K) (* DENDRO_33 DENDRO_725)) (* DENDRO_43 DENDRO_728)) (* DENDRO_48 DENDRO_730)))) (* beta0 grad_0_At1)) (* beta1 grad_1_At1)) (* beta2 grad_2_At1)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L920 (bssn_arithmetic)
+(FPCore (At0 grad_2_beta0 At1 grad_2_beta1 At2 DENDRO_9 At4 grad_0_beta1 At5 grad_0_beta2 DENDRO_721 DENDRO_305 DENDRO_117 DENDRO_487 DENDRO_488 DENDRO_568 DENDRO_143 DENDRO_498 DENDRO_55 DENDRO_768 DENDRO_774 DENDRO_286 DENDRO_766 DENDRO_769 DENDRO_770 DENDRO_337 DENDRO_747 DENDRO_775 DENDRO_154 DENDRO_121 DENDRO_139 DENDRO_771 DENDRO_772 DENDRO_157 DENDRO_161 DENDRO_60 DENDRO_58 DENDRO_160 DENDRO_136 DENDRO_749 DENDRO_744 DENDRO_773 DENDRO_356 DENDRO_745 DENDRO_138 DENDRO_512 DENDRO_748 DENDRO_165 grad_0_gt5 DENDRO_274 DENDRO_261 DENDRO_765 DENDRO_135 DENDRO_767 DENDRO_266 DENDRO_751 DENDRO_764 DENDRO_267 DENDRO_134 DENDRO_180 DENDRO_753 DENDRO_271 DENDRO_166 DENDRO_167 DENDRO_59 DENDRO_163 DENDRO_530 DENDRO_532 DENDRO_534 DENDRO_536 DENDRO_538 DENDRO_539 DENDRO_541 DENDRO_542 DENDRO_543 DENDRO_544 DENDRO_545 DENDRO_546 DENDRO_547 DENDRO_548 DENDRO_757 DENDRO_582 DENDRO_752 DENDRO_739 DENDRO_776 DENDRO_754 grad_0_gt2 DENDRO_755 grad_1_gt2 DENDRO_756 grad_2_gt2 DENDRO_99 DENDRO_105 DENDRO_525 DENDRO_130 DENDRO_528 DENDRO_168 DENDRO_523 DENDRO_520 DENDRO_719 DENDRO_562 DENDRO_734 DENDRO_732 DENDRO_555 DENDRO_556 DENDRO_557 DENDRO_558 DENDRO_733 DENDRO_550 DENDRO_551 DENDRO_552 DENDRO_553 grad2_0_2_alpha DENDRO_758 grad_0_beta0 grad_2_beta2 alpha K DENDRO_33 DENDRO_760 DENDRO_43 DENDRO_762 DENDRO_48 DENDRO_763 beta0 grad_0_At2 beta1 grad_1_At2 beta2 grad_2_At2) :name "At_rhs02" (+ (+ (+ (- (+ (+ (+ (+ (+ (- (+ (* At0 grad_2_beta0) (* At1 grad_2_beta1)) (* At2 DENDRO_9)) (* At4 grad_0_beta1)) (* At5 grad_0_beta2)) (* DENDRO_721 (- (- (- (+ (+ (* DENDRO_305 (- (- (- (- (- (+ (- (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (- (- (+ (- (- (- (- (+ (- (- (+ (- (+ (* (- DENDRO_117) (+ (- DENDRO_487 DENDRO_488) DENDRO_568)) (* DENDRO_117 (+ (- (* (- DENDRO_143) DENDRO_498) (* DENDRO_55 DENDRO_768)) DENDRO_774))) (* DENDRO_117 (+ (+ (* DENDRO_286 DENDRO_766) DENDRO_769) DENDRO_770))) (* DENDRO_117 (+ (- (* DENDRO_337 DENDRO_747) DENDRO_769) DENDRO_775))) (* DENDRO_154 (- (- (* DENDRO_121 DENDRO_139) DENDRO_771) DENDRO_772))) (* DENDRO_154 (- (- (* DENDRO_121 DENDRO_157) (* DENDRO_143 DENDRO_161)) (* DENDRO_60 DENDRO_768)))) (* DENDRO_154 (+ (+ (* DENDRO_58 DENDRO_766) DENDRO_771) DENDRO_772))) (* DENDRO_160 (+ DENDRO_136 DENDRO_749))) (* DENDRO_160 (+ DENDRO_744 DENDRO_773))) (* DENDRO_160 (+ (* DENDRO_157 DENDRO_356) DENDRO_745))) (* DENDRO_160 (+ (+ DENDRO_136 (* DENDRO_138 DENDRO_512)) DENDRO_748))) (* DENDRO_165 (+ (* DENDRO_157 grad_0_gt5) DENDRO_274))) (* DENDRO_261 (- (* DENDRO_121 DENDRO_766) (* 0.5 DENDRO_765)))) (* DENDRO_261 (+ (- (* (- DENDRO_135) DENDRO_143) (* DENDRO_58 DENDRO_768)) DENDRO_767))) (* DENDRO_266 (+ DENDRO_751 DENDRO_764))) (* DENDRO_267 (+ (* DENDRO_134 DENDRO_180) (* 0.25 DENDRO_753)))) (* DENDRO_271 (+ (* 0.25 DENDRO_166) (* 1.0 DENDRO_167)))) (* DENDRO_271 (+ (+ (* DENDRO_157 DENDRO_58) (* DENDRO_157 DENDRO_59)) DENDRO_163))) DENDRO_530) DENDRO_532) DENDRO_534) DENDRO_536) DENDRO_538) DENDRO_539) DENDRO_541) DENDRO_542) DENDRO_543) DENDRO_544) DENDRO_545) DENDRO_546) DENDRO_547) (* DENDRO_548 DENDRO_757)) DENDRO_582) (* DENDRO_752 (+ DENDRO_739 DENDRO_776))) (* DENDRO_754 grad_0_gt2)) (* DENDRO_755 grad_1_gt2)) (* DENDRO_756 grad_2_gt2)) (* DENDRO_99 (+ (+ (+ (* DENDRO_105 DENDRO_525) (* DENDRO_130 DENDRO_528)) (* DENDRO_168 DENDRO_523)) DENDRO_520)))) (* DENDRO_548 DENDRO_719)) (* DENDRO_562 DENDRO_734)) (* DENDRO_732 (+ (- (+ DENDRO_555 DENDRO_556) DENDRO_557) DENDRO_558))) (* DENDRO_733 (+ (- (+ DENDRO_550 DENDRO_551) DENDRO_552) DENDRO_553))) (* 12 grad2_0_2_alpha)))) (* DENDRO_758 grad_0_beta0)) (* DENDRO_758 grad_2_beta2)) (* alpha (+ (+ (+ (* (- At2) K) (* DENDRO_33 DENDRO_760)) (* DENDRO_43 DENDRO_762)) (* DENDRO_48 DENDRO_763)))) (* beta0 grad_0_At2)) (* beta1 grad_1_At2)) (* beta2 grad_2_At2)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L922 (bssn_arithmetic)
+(FPCore (At3 DENDRO_10 DENDRO_11 DENDRO_7 DENDRO_17 grad_1_beta0 DENDRO_721 DENDRO_305 DENDRO_117 DENDRO_412 DENDRO_414 DENDRO_419 DENDRO_782 DENDRO_415 DENDRO_747 DENDRO_417 DENDRO_134 DENDRO_435 DENDRO_149 DENDRO_434 DENDRO_154 DENDRO_409 DENDRO_410 DENDRO_144 DENDRO_736 DENDRO_406 DENDRO_783 DENDRO_56 DENDRO_785 DENDRO_784 DENDRO_160 DENDRO_422 DENDRO_742 DENDRO_424 DENDRO_741 DENDRO_426 DENDRO_786 DENDRO_234 DENDRO_425 grad_2_gt3 DENDRO_431 grad_0_gt3 DENDRO_428 DENDRO_261 DENDRO_182 DENDRO_353 DENDRO_266 DENDRO_740 grad_1_gt3 DENDRO_364 DENDRO_418 DENDRO_429 DENDRO_430 DENDRO_394 DENDRO_757 DENDRO_433 DENDRO_440 DENDRO_754 DENDRO_755 DENDRO_756 DENDRO_99 DENDRO_192 DENDRO_95 DENDRO_211 DENDRO_96 DENDRO_229 DENDRO_98 DENDRO_396 DENDRO_64 DENDRO_390 DENDRO_391 DENDRO_392 DENDRO_395 DENDRO_720 gt3 DENDRO_77 DENDRO_731 DENDRO_780 DENDRO_781 DENDRO_86 DENDRO_87 DENDRO_88 grad2_1_1_alpha DENDRO_777 grad_1_beta2 alpha K DENDRO_33 DENDRO_728 DENDRO_725 DENDRO_778 DENDRO_730 DENDRO_779 beta0 grad_0_At3 beta1 grad_1_At3 beta2 grad_2_At3) :name "At_rhs11" (+ (+ (+ (- (+ (+ (+ (- (+ (* (- At3) DENDRO_10) (* At3 DENDRO_11)) (* At3 DENDRO_7)) (* DENDRO_17 grad_1_beta0)) (* DENDRO_721 (- (+ (+ (+ (- (* DENDRO_305 (- (- (- (- (+ (+ (- (+ (+ (+ (+ (- (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (- (+ (* (- DENDRO_117) (- DENDRO_412 (* 1.0 DENDRO_414))) (* DENDRO_117 (- DENDRO_419 (* 1.0 DENDRO_782)))) (* DENDRO_117 (+ (* DENDRO_415 DENDRO_747) DENDRO_417))) (* DENDRO_134 DENDRO_435)) (* DENDRO_149 DENDRO_434)) (* DENDRO_154 (+ (- DENDRO_409) DENDRO_410))) (* DENDRO_154 (+ (* DENDRO_144 DENDRO_736) (* DENDRO_149 DENDRO_406)))) (* DENDRO_154 (+ (* DENDRO_406 DENDRO_747) DENDRO_783))) (* DENDRO_154 (+ (* DENDRO_56 DENDRO_785) DENDRO_784))) (* DENDRO_160 (+ DENDRO_422 DENDRO_742))) (* DENDRO_160 (+ DENDRO_424 DENDRO_741))) (* DENDRO_160 (- DENDRO_426 (* 1.0 DENDRO_786)))) (* DENDRO_234 (- DENDRO_425 DENDRO_786))) (* DENDRO_234 (+ (* (- DENDRO_134) grad_2_gt3) DENDRO_431))) (* DENDRO_234 (+ (* (- DENDRO_149) grad_0_gt3) DENDRO_428))) (* (* DENDRO_261 DENDRO_747) (+ DENDRO_182 DENDRO_353))) (* (* (* 6.0 DENDRO_266) DENDRO_740) grad_1_gt3)) (* DENDRO_364 (- DENDRO_418 DENDRO_782))) (* DENDRO_364 (- DENDRO_429 (* DENDRO_736 grad_0_gt3)))) (* DENDRO_364 (- DENDRO_430 (* DENDRO_747 grad_2_gt3)))) (* DENDRO_394 DENDRO_757)) (* DENDRO_433 DENDRO_736)) DENDRO_440) (* DENDRO_754 grad_0_gt3)) (* DENDRO_755 grad_1_gt3)) (* DENDRO_756 grad_2_gt3)) (* DENDRO_99 (+ (+ (+ (* DENDRO_192 DENDRO_95) (* DENDRO_211 DENDRO_96)) (* DENDRO_229 DENDRO_98)) DENDRO_396)))) (* DENDRO_64 (+ (+ (- DENDRO_390 DENDRO_391) DENDRO_392) DENDRO_395))) (* DENDRO_720 gt3)) (* DENDRO_77 (- DENDRO_229 (* DENDRO_731 DENDRO_780)))) (* DENDRO_781 (- DENDRO_192 (* DENDRO_780 (+ (+ (- DENDRO_86) DENDRO_87) DENDRO_88))))) (* 12 grad2_1_1_alpha)))) (* DENDRO_777 grad_1_beta2)) (* alpha (+ (+ (+ (* (- At3) K) (* DENDRO_33 DENDRO_728)) (* DENDRO_725 DENDRO_778)) (* DENDRO_730 DENDRO_779)))) (* beta0 grad_0_At3)) (* beta1 grad_1_At3)) (* beta2 grad_2_At3)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L924 (bssn_arithmetic)
+(FPCore (At1 grad_2_beta0 At2 grad_1_beta0 At3 grad_2_beta1 At4 DENDRO_10 At5 grad_1_beta2 DENDRO_721 DENDRO_305 DENDRO_117 DENDRO_183 DENDRO_740 DENDRO_644 DENDRO_190 DENDRO_766 DENDRO_790 DENDRO_333 DENDRO_747 DENDRO_100 DENDRO_768 DENDRO_498 DENDRO_736 DENDRO_643 DENDRO_512 DENDRO_603 DENDRO_617 DENDRO_153 DENDRO_735 DENDRO_737 DENDRO_776 DENDRO_154 DENDRO_139 DENDRO_775 DENDRO_789 DENDRO_161 DENDRO_56 DENDRO_774 DENDRO_406 DENDRO_770 DENDRO_160 DENDRO_138 DENDRO_380 DENDRO_791 DENDRO_356 DENDRO_646 DENDRO_143 DENDRO_284 DENDRO_647 DENDRO_764 DENDRO_280 DENDRO_611 DENDRO_784 DENDRO_472 DENDRO_613 DENDRO_261 DENDRO_788 DENDRO_135 DENDRO_337 DENDRO_267 DENDRO_639 DENDRO_191 DENDRO_419 DENDRO_589 DENDRO_640 DENDRO_271 DENDRO_118 DENDRO_134 DENDRO_746 DENDRO_151 DENDRO_743 DENDRO_773 DENDRO_364 DENDRO_439 grad_1_gt5 DENDRO_627 DENDRO_757 DENDRO_628 DENDRO_652 DENDRO_754 grad_0_gt4 DENDRO_755 grad_1_gt4 DENDRO_756 grad_2_gt4 DENDRO_99 DENDRO_173 DENDRO_523 DENDRO_202 DENDRO_525 DENDRO_220 DENDRO_528 DENDRO_622 DENDRO_32 DENDRO_733 DENDRO_637 DENDRO_719 DENDRO_631 DENDRO_734 DENDRO_732 DENDRO_632 DENDRO_633 DENDRO_634 DENDRO_635 grad2_1_2_alpha DENDRO_787 grad_1_beta1 grad_2_beta2 alpha K DENDRO_33 DENDRO_762 DENDRO_760 DENDRO_778 DENDRO_763 DENDRO_779 beta0 grad_0_At4 beta1 grad_1_At4 beta2 grad_2_At4) :name "At_rhs12" (+ (+ (+ (- (+ (+ (+ (+ (- (+ (+ (* At1 grad_2_beta0) (* At2 grad_1_beta0)) (* At3 grad_2_beta1)) (* At4 DENDRO_10)) (* At5 grad_1_beta2)) (* DENDRO_721 (- (- (+ (+ (- (* DENDRO_305 (- (- (- (- (+ (+ (- (+ (+ (+ (- (- (- (- (- (+ (+ (+ (+ (+ (+ (+ (- (- (+ (+ (- (+ (+ (* DENDRO_117 (+ (* DENDRO_183 DENDRO_740) DENDRO_644)) (* DENDRO_117 (+ (* (- DENDRO_190) DENDRO_766) DENDRO_790))) (* DENDRO_117 (+ (* DENDRO_333 DENDRO_747) DENDRO_790))) (* DENDRO_117 (+ (+ (* DENDRO_100 DENDRO_768) (* DENDRO_498 DENDRO_736)) DENDRO_643))) (* DENDRO_117 (- (+ (* (- DENDRO_512) DENDRO_736) DENDRO_603) (* DENDRO_617 DENDRO_736)))) (* DENDRO_153 (+ (+ DENDRO_735 DENDRO_737) DENDRO_776))) (* DENDRO_154 (- (+ (* DENDRO_139 DENDRO_183) DENDRO_775) DENDRO_789))) (* DENDRO_154 (+ (- (* (- DENDRO_161) DENDRO_736) (* DENDRO_56 DENDRO_768)) DENDRO_774))) (* DENDRO_154 (+ (+ (* DENDRO_406 DENDRO_766) DENDRO_770) DENDRO_789))) (* DENDRO_160 (+ (* (- DENDRO_138) DENDRO_380) DENDRO_791))) (* DENDRO_160 (+ (* (- DENDRO_356) DENDRO_740) DENDRO_646))) (* DENDRO_160 (+ (* (- DENDRO_617) DENDRO_747) DENDRO_791))) (* DENDRO_160 (- (+ (* (- DENDRO_143) DENDRO_284) DENDRO_647) (* 0.25 DENDRO_764)))) (* DENDRO_160 (- (+ (* (- DENDRO_280) DENDRO_736) DENDRO_611) DENDRO_784))) (* DENDRO_160 (+ (+ (* (- DENDRO_406) DENDRO_740) DENDRO_472) DENDRO_613))) (* DENDRO_261 (- (* DENDRO_183 DENDRO_766) (* 0.5 DENDRO_788)))) (* DENDRO_261 (- (+ (* (- DENDRO_135) DENDRO_736) (* DENDRO_337 DENDRO_736)) (* DENDRO_406 DENDRO_768)))) (* DENDRO_267 (+ (* (- DENDRO_380) DENDRO_747) DENDRO_639))) (* DENDRO_267 (+ (- (* (- DENDRO_190) DENDRO_740) (* DENDRO_191 DENDRO_740)) DENDRO_419))) (* DENDRO_267 (+ (+ (* (- DENDRO_284) DENDRO_736) DENDRO_589) DENDRO_640))) (* DENDRO_271 (+ (* DENDRO_118 DENDRO_134) DENDRO_746))) (* DENDRO_271 (+ (+ DENDRO_151 DENDRO_743) DENDRO_773))) (* DENDRO_364 (- DENDRO_439 (* DENDRO_740 grad_1_gt5)))) (* DENDRO_627 DENDRO_757)) DENDRO_628) DENDRO_652) (* DENDRO_754 grad_0_gt4)) (* DENDRO_755 grad_1_gt4)) (* DENDRO_756 grad_2_gt4)) (* DENDRO_99 (+ (+ (+ (* DENDRO_173 DENDRO_523) (* DENDRO_202 DENDRO_525)) (* DENDRO_220 DENDRO_528)) DENDRO_622)))) (* (* DENDRO_32 DENDRO_733) (+ (- DENDRO_637) DENDRO_736))) (* DENDRO_627 DENDRO_719)) (* DENDRO_631 DENDRO_734)) (* DENDRO_732 (+ (+ (+ (- DENDRO_632) DENDRO_633) DENDRO_634) DENDRO_635))) (* 12 grad2_1_2_alpha)))) (* DENDRO_787 grad_1_beta1)) (* DENDRO_787 grad_2_beta2)) (* alpha (+ (+ (+ (* (- At4) K) (* DENDRO_33 DENDRO_762)) (* DENDRO_760 DENDRO_778)) (* DENDRO_763 DENDRO_779)))) (* beta0 grad_0_At4)) (* beta1 grad_1_At4)) (* beta2 grad_2_At4)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L926 (bssn_arithmetic)
+(FPCore (At5 DENDRO_10 DENDRO_14 DENDRO_9 DENDRO_18 grad_2_beta0 DENDRO_721 DENDRO_305 DENDRO_117 DENDRO_343 DENDRO_345 DENDRO_788 DENDRO_792 DENDRO_138 DENDRO_372 grad_0_gt5 DENDRO_143 DENDRO_370 DENDRO_154 DENDRO_334 DENDRO_336 DENDRO_765 DENDRO_793 DENDRO_339 DENDRO_768 DENDRO_767 DENDRO_160 DENDRO_118 DENDRO_747 DENDRO_769 DENDRO_180 DENDRO_789 DENDRO_356 DENDRO_150 DENDRO_736 DENDRO_59 DENDRO_785 DENDRO_738 DENDRO_165 grad_2_gt0 DENDRO_260 DENDRO_766 grad_2_gt5 DENDRO_261 DENDRO_120 DENDRO_322 DENDRO_273 grad_1_gt5 DENDRO_317 DENDRO_757 DENDRO_364 DENDRO_137 DENDRO_369 DENDRO_387 DENDRO_754 DENDRO_755 DENDRO_756 DENDRO_99 DENDRO_185 DENDRO_95 DENDRO_206 DENDRO_96 DENDRO_226 DENDRO_98 DENDRO_320 DENDRO_307 DENDRO_65 DENDRO_720 gt5 DENDRO_76 DENDRO_313 DENDRO_314 DENDRO_315 DENDRO_318 DENDRO_781 DENDRO_310 grad2_2_2_alpha DENDRO_777 grad_2_beta1 alpha DENDRO_42 DENDRO_763 K DENDRO_48 DENDRO_762 DENDRO_760 DENDRO_779 beta0 grad_0_At5 beta1 grad_1_At5 beta2 grad_2_At5) :name "At_rhs22" (+ (+ (+ (- (+ (+ (+ (- (+ (* (- At5) DENDRO_10) (* At5 DENDRO_14)) (* At5 DENDRO_9)) (* DENDRO_18 grad_2_beta0)) (* DENDRO_721 (- (- (- (+ (+ (* DENDRO_305 (- (- (- (- (+ (+ (- (- (- (+ (- (+ (+ (+ (- (- (- (- (- (+ (+ (+ (+ (- (* (- DENDRO_117) (- DENDRO_343 (* 1.0 DENDRO_345))) (* DENDRO_117 (+ (* 0.25 DENDRO_788) (* 1.0 DENDRO_792)))) (* (* DENDRO_138 DENDRO_372) grad_0_gt5)) (* DENDRO_143 DENDRO_370)) (* DENDRO_154 (- DENDRO_334 (* 1.0 DENDRO_336)))) (* DENDRO_154 (+ (* 0.25 DENDRO_765) (* 1.0 DENDRO_793)))) (* DENDRO_154 (+ (* (- DENDRO_339) DENDRO_768) DENDRO_767))) (* DENDRO_160 (+ (* DENDRO_118 DENDRO_747) DENDRO_769))) (* DENDRO_160 (+ (* DENDRO_138 DENDRO_180) DENDRO_789))) (* DENDRO_160 (+ (* DENDRO_143 DENDRO_356) (* DENDRO_150 DENDRO_736)))) (* DENDRO_160 (+ (* DENDRO_59 DENDRO_785) (* 0.25 DENDRO_738)))) (* DENDRO_165 (+ DENDRO_765 DENDRO_793))) (* DENDRO_165 (+ (* DENDRO_143 grad_0_gt5) (* DENDRO_768 grad_2_gt0)))) (* (* (* 6.0 DENDRO_260) DENDRO_766) grad_2_gt5)) (* (* DENDRO_261 DENDRO_768) (+ DENDRO_120 DENDRO_322))) (* (* DENDRO_273 DENDRO_747) grad_1_gt5)) (* DENDRO_317 DENDRO_757)) (* DENDRO_364 (+ DENDRO_788 DENDRO_792))) (* DENDRO_364 (+ (* DENDRO_137 DENDRO_768) (* DENDRO_736 grad_0_gt5)))) (* DENDRO_369 DENDRO_736)) DENDRO_387) (* DENDRO_754 grad_0_gt5)) (* DENDRO_755 grad_1_gt5)) (* DENDRO_756 grad_2_gt5)) (* DENDRO_99 (+ (+ (+ (* DENDRO_185 DENDRO_95) (* DENDRO_206 DENDRO_96)) (* DENDRO_226 DENDRO_98)) DENDRO_320)))) (* DENDRO_307 DENDRO_65)) (* DENDRO_720 gt5)) (* DENDRO_76 (+ (+ (- DENDRO_313 DENDRO_314) DENDRO_315) DENDRO_318))) (* DENDRO_781 (+ (- DENDRO_310) DENDRO_768))) (* 12 grad2_2_2_alpha)))) (* DENDRO_777 grad_2_beta1)) (* alpha (+ (+ (- (* (* At5 DENDRO_42) DENDRO_763) (* At5 K)) (* DENDRO_48 DENDRO_762)) (* DENDRO_760 DENDRO_779)))) (* beta0 grad_0_At5)) (* beta1 grad_1_At5)) (* beta2 grad_2_At5)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L928 (bssn_arithmetic)
+(FPCore (DENDRO_288 chi DENDRO_798 DENDRO_443 DENDRO_53 DENDRO_802 DENDRO_801 DENDRO_444 DENDRO_800 grad2_0_0_alpha grad_0_alpha DENDRO_32 DENDRO_441 DENDRO_442 DENDRO_52 DENDRO_794 DENDRO_85 DENDRO_84 DENDRO_83 DENDRO_290 DENDRO_796 DENDRO_398 DENDRO_780 DENDRO_401 DENDRO_799 grad2_1_1_alpha grad_1_alpha DENDRO_399 DENDRO_400 DENDRO_391 DENDRO_393 DENDRO_394 DENDRO_292 DENDRO_326 DENDRO_795 DENDRO_328 DENDRO_797 grad2_2_2_alpha grad_2_alpha DENDRO_330 DENDRO_331 DENDRO_332 DENDRO_316 DENDRO_317 DENDRO_805 DENDRO_623 DENDRO_636 DENDRO_803 DENDRO_624 DENDRO_627 grad_2_chi DENDRO_630 DENDRO_804 DENDRO_625 DENDRO_626 grad_1_chi DENDRO_632 grad2_1_2_alpha DENDRO_807 DENDRO_524 DENDRO_561 DENDRO_526 DENDRO_527 DENDRO_548 grad_0_chi DENDRO_557 DENDRO_806 DENDRO_521 DENDRO_522 DENDRO_552 grad2_0_2_alpha DENDRO_808 DENDRO_686 DENDRO_712 DENDRO_685 DENDRO_701 DENDRO_711 DENDRO_683 DENDRO_684 DENDRO_703 grad2_0_1_alpha DENDRO_841 At0 DENDRO_812 DENDRO_813 At1 DENDRO_820 DENDRO_830 At2 DENDRO_819 At3 DENDRO_816 At4 DENDRO_840 At5 DENDRO_818 K beta0 grad_0_K beta1 grad_1_K beta2 grad_2_K) :name "K_rhs" (+ (+ (+ (+ (+ (- (+ (- (- (* (* (- DENDRO_288) chi) (+ (- (+ (* DENDRO_798 (+ DENDRO_443 (* DENDRO_53 DENDRO_802))) (* DENDRO_801 (+ DENDRO_444 (* DENDRO_53 DENDRO_800)))) grad2_0_0_alpha) (* grad_0_alpha (+ (- (+ (* DENDRO_32 DENDRO_441) (* DENDRO_32 DENDRO_442)) (* DENDRO_52 (+ (* (* (- 0.5) DENDRO_794) DENDRO_85) DENDRO_84))) DENDRO_83)))) (* (* DENDRO_290 chi) (+ (- (+ (* DENDRO_796 (+ DENDRO_398 (* DENDRO_780 DENDRO_794))) (* DENDRO_801 (+ DENDRO_401 (* DENDRO_780 DENDRO_799)))) grad2_1_1_alpha) (* grad_1_alpha (- (+ (+ (* DENDRO_32 DENDRO_399) (* DENDRO_32 DENDRO_400)) DENDRO_391) (* DENDRO_52 (- DENDRO_393 (* DENDRO_394 DENDRO_802)))))))) (* (* DENDRO_292 chi) (+ (- (+ (* DENDRO_796 (+ DENDRO_326 (* DENDRO_794 DENDRO_795))) (* DENDRO_798 (+ DENDRO_328 (* DENDRO_795 DENDRO_797)))) grad2_2_2_alpha) (* grad_2_alpha (- (+ (+ (* DENDRO_32 DENDRO_330) (* DENDRO_32 DENDRO_331)) (* DENDRO_32 DENDRO_332)) (* DENDRO_52 (- DENDRO_316 (* DENDRO_317 DENDRO_800)))))))) (* (* DENDRO_805 chi) (- (+ (+ (* (* 0.5 DENDRO_796) (+ DENDRO_623 (* DENDRO_636 DENDRO_794))) (* DENDRO_803 (+ (- (* DENDRO_32 DENDRO_624) (* DENDRO_52 (+ (* (- DENDRO_627) DENDRO_797) grad_2_chi))) DENDRO_630))) (* DENDRO_804 (+ (- (+ (* DENDRO_32 DENDRO_625) (* DENDRO_32 DENDRO_626)) (* DENDRO_52 (+ (* (- DENDRO_627) DENDRO_799) grad_1_chi))) DENDRO_632))) grad2_1_2_alpha))) (* (* DENDRO_807 chi) (- (+ (+ (* (* 0.5 DENDRO_798) (+ DENDRO_524 (* DENDRO_561 DENDRO_797))) (* DENDRO_804 (+ (- (+ (* DENDRO_32 DENDRO_526) (* DENDRO_32 DENDRO_527)) (* DENDRO_52 (+ (* (- DENDRO_548) DENDRO_799) grad_0_chi))) DENDRO_557))) (* DENDRO_806 (+ (- (+ (* DENDRO_32 DENDRO_521) (* DENDRO_32 DENDRO_522)) (* DENDRO_52 (+ (* (- DENDRO_548) DENDRO_794) grad_2_chi))) DENDRO_552))) grad2_0_2_alpha))) (* (* DENDRO_808 chi) (- (+ (+ (* (* 0.5 DENDRO_801) (+ DENDRO_686 (* DENDRO_712 DENDRO_799))) (* DENDRO_803 (+ (- (* DENDRO_32 DENDRO_685) (* DENDRO_52 (+ (* (- DENDRO_701) DENDRO_797) grad_0_chi))) DENDRO_711))) (* DENDRO_806 (+ (- (+ (* DENDRO_32 DENDRO_683) (* DENDRO_32 DENDRO_684)) (* DENDRO_52 (+ (* (- DENDRO_701) DENDRO_794) grad_1_chi))) DENDRO_703))) grad2_0_1_alpha))) (* DENDRO_841 (+ (+ (+ (+ (+ (+ (* (* At0 DENDRO_812) DENDRO_813) (* (* At1 DENDRO_820) DENDRO_830)) (* (* At2 DENDRO_819) DENDRO_820)) (* (* At3 DENDRO_813) DENDRO_816)) (* (* At4 DENDRO_820) DENDRO_840)) (* (* At5 DENDRO_813) DENDRO_818)) (pow K 2)))) (* beta0 grad_0_K)) (* beta1 grad_1_K)) (* beta2 grad_2_K)))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L930 (bssn_arithmetic)
+(FPCore (DENDRO_871) :name "Gt_rhs0" DENDRO_871)
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L932 (bssn_arithmetic)
+(FPCore (DENDRO_112 DENDRO_866 DENDRO_872 DENDRO_195 grad_0_beta1 DENDRO_202 DENDRO_873 DENDRO_214 DENDRO_859 grad_1_beta1 DENDRO_232 grad_2_beta1 DENDRO_740 DENDRO_863 DENDRO_843 DENDRO_845 DENDRO_850 DENDRO_876 DENDRO_877 DENDRO_849 DENDRO_874 DENDRO_852 DENDRO_875 DENDRO_884) :name "Gt_rhs1" (+ (- (- (+ (+ (+ (- (+ (+ (- (- (+ (* (* (- DENDRO_112) DENDRO_866) DENDRO_872) (* DENDRO_195 grad_0_beta1)) (* (* DENDRO_202 DENDRO_866) DENDRO_873)) (* DENDRO_214 DENDRO_859)) (* DENDRO_214 grad_1_beta1)) (* DENDRO_232 grad_2_beta1)) (* DENDRO_740 DENDRO_863)) (* DENDRO_843 DENDRO_872)) (* DENDRO_845 DENDRO_873)) (* DENDRO_850 (- DENDRO_876 DENDRO_877))) (* DENDRO_850 (+ (* (- DENDRO_849) DENDRO_872) DENDRO_874))) (* DENDRO_850 (+ (* (- DENDRO_852) DENDRO_873) DENDRO_875))) DENDRO_884))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L934 (bssn_arithmetic)
+(FPCore (DENDRO_886) :name "Gt_rhs2" DENDRO_886)
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L936 (bssn_arithmetic)
+(FPCore (B0 eta DENDRO_870 lambda_3 DENDRO_871 lambda_2 beta0 grad_0_B0 beta1 grad_1_B0 beta2 grad_2_B0) :name "B_rhs0" (+ (+ (- (* (- B0) eta) (* DENDRO_870 lambda_3)) DENDRO_871) (* lambda_2 (+ (+ (* beta0 grad_0_B0) (* beta1 grad_1_B0)) (* beta2 grad_2_B0)))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L938 (bssn_arithmetic)
+(FPCore (B1 eta DENDRO_112 DENDRO_867 DENDRO_202 DENDRO_868 DENDRO_211 DENDRO_863 DENDRO_357 grad_0_beta1 DENDRO_359 DENDRO_859 grad_1_beta1 DENDRO_361 grad_2_beta1 DENDRO_830 DENDRO_843 DENDRO_840 DENDRO_845 DENDRO_850 DENDRO_876 DENDRO_877 DENDRO_849 DENDRO_874 DENDRO_852 DENDRO_875 DENDRO_883 lambda_3 DENDRO_884 lambda_2 beta0 grad_0_B1 beta1 grad_1_B1 beta2 grad_2_B1) :name "B_rhs1" (+ (+ (- (- (- (- (- (- (- (- (+ (- (+ (+ (+ (* (- B1) eta) (* DENDRO_112 DENDRO_867)) (* DENDRO_202 DENDRO_868)) (* DENDRO_211 DENDRO_863)) (* DENDRO_357 grad_0_beta1)) (* DENDRO_359 DENDRO_859)) (* DENDRO_359 grad_1_beta1)) (* DENDRO_361 grad_2_beta1)) (* DENDRO_830 DENDRO_843)) (* DENDRO_840 DENDRO_845)) (* DENDRO_850 (+ (- DENDRO_876) DENDRO_877))) (* DENDRO_850 (+ (* DENDRO_830 DENDRO_849) DENDRO_874))) (* DENDRO_850 (+ (* DENDRO_840 DENDRO_852) DENDRO_875))) (* DENDRO_883 lambda_3)) DENDRO_884) (* lambda_2 (+ (+ (* beta0 grad_0_B1) (* beta1 grad_1_B1)) (* beta2 grad_2_B1)))))
+
+; From CodeGen/bssneqs_sympy_cse_wo_derivs.cpp#L940 (bssn_arithmetic)
+(FPCore (B2 eta DENDRO_885 lambda_3 DENDRO_886 lambda_2 beta0 grad_0_B2 beta1 grad_1_B2 beta2 grad_2_B2) :name "B_rhs2" (+ (+ (- (* (- B2) eta) (* DENDRO_885 lambda_3)) DENDRO_886) (* lambda_2 (+ (+ (* beta0 grad_0_B2) (* beta1 grad_1_B2)) (* beta2 grad_2_B2)))))

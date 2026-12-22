@@ -1,0 +1,2 @@
+; From src/fpcore/lexer.py (embedded)
+(FPCore (x) :pre (<= 1/100 x 1/2) (/ (- (exp x) 1) x))

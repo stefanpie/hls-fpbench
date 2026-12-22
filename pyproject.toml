@@ -1,0 +1,7 @@
+[project]
+name = "hls-fpbench"
+version = "0.1.0"
+description = "Standalone FPCore benchmarks and the HLS C++ kernels translated from them"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []

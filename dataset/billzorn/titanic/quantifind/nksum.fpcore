@@ -1,0 +1,12 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore nksum ((A n))
+ :name "Neumaier's improved Kahan Summation algorithm"
+ :precision binary64
+  (for* ([i n])
+    ([elt 0 (ref A i)]
+     [t 0 (+ accum elt)]
+     [c 0 (if (>= (fabs accum) (fabs elt))
+              (+ c (+ (- accum t) elt))
+              (+ c (+ (- elt t) accum)))]
+     [accum 0 t])
+    (+ accum c)))

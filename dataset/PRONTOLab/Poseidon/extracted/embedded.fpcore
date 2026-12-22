@@ -1,0 +1,129 @@
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) a)
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (+ (+ a a) (+ a a)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let* ((t_0 (+ a a))) (+ t_0 t_0)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a x) (+ (- (+ a x) a)
+                               (- (+ a x) a)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a x) (let* ((t_0 (- (+ a x) a))) (+ t_0 t_0)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let ((j0 (+ a a))) j0))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let* ((j0 (+ a a))) j0))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let ((j0 (+ a a))) (+ (+ a a) j0)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let ((i0 (- a a))) (- (+ (+ a a) (+ a a)) i0)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let* ((i0 (- a a)) (t_0 (+ a a))) (- (+ t_0 t_0) i0)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let ((x (- a a))) (let ((x (+ a a))) x)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let* ((x (- a a)) (x (+ a a))) x))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let ((x (+ a 1)) (y (- a 1))) (+ (* a x) y)))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (while (< i 100) ((i (+ a a) (+ i 1))) (* i (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let* ((t_0 (+ a a))) (while (< i 100) ((i t_0 (+ i 1))) (* i t_0))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (while* (< i 100) ((i (+ a a) (+ i 1))) (* i (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let* ((t_0 (+ a a))) (while* (< i 100) ((i t_0 (+ i 1))) (* i t_0))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (for ((i n)) ((m (+ a a) (+ m i))) (* m (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (let* ((t_0 (+ a a))) (for ((i n)) ((m t_0 (+ m i))) (* m t_0))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (for* ((i n)) ((m (+ a a) (+ m i))) (* m (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (let* ((t_0 (+ a a))) (for* ((i n)) ((m t_0 (+ m i))) (* m t_0))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (tensor ((i n)) (* (+ n a) (+ n a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (tensor ((i n)) (let* ((t_0 (+ n a))) (* t_0 t_0))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (tensor* ((i 3)) ((m (+ a a) (+ m i))) (* m (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (let* ((t_0 (+ a a))) (tensor* ((i 3)) ((m t_0 (+ m i))) (* m t_0))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (* (+ a a) (let ((a (* a 2))) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (* (+ a a) (let* ((a (* a 2))) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (* (+ a a) (while (< a 100) ((a 0 (+ a a))) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (* (+ a a) (while* (< i a) ((a 0 (+ a a))) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (* (+ a a) (for ([i n]) ((a i (+ a a))) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (* (+ a a) (for* ([i n]) ((a i (+ a a))) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (* (+ a a) (tensor ([a n]) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a n) (* (+ a a) (tensor* ([i n]) ((a i (+ a a))) (+ a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (+ (* a a) (! :precision binary32 (* a a))))
+
+; From FPBench/src/common-subexpr-elim.rkt (embedded)
+(FPCore (a) (+ (* a a) (! :round nearestEven (* a a))))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (x) (if (< x 0) (+ x 1) (- x 1)))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (x) (let ([x 1] [y x]) (+ x y)))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (x) (let* ([x 1] [y x]) (+ x y)))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (x) (while (< x 4) ([x 0.0 (+ x 1.0)]) x))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (x) (while* (< x 4) ([x 0.0 (+ x 1.0)]) x))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (x) (+ (foo x) 1))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (x) (- (sqrt (+ x 1)) (sqrt x)))
+
+; From FPBench/src/imperative.rkt (embedded)
+(FPCore (a b) (+ (* a b) (- a b)))

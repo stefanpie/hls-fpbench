@@ -1,0 +1,148 @@
+; From titanfp/arithmetic/fpvm.py (embedded)
+(FPCore
+ (x)
+ :name
+ "NMSE problem 3.3.1"
+ :cite
+ (hamming-1987 herbie-2015)
+ :fpbench-domain
+ textbook
+ :pre
+ (!= x 0)
+ (- (/ 1 (+ x 1)) (! :precision binary32 (/ 1 x))))
+
+; From titanfp/arithmetic/optimistic.py (embedded)
+(FPCore (a b) (- (+ a b) a))
+
+; From titanfp/arithmetic/optimistic.py (embedded)
+(FPCore (a b c)
+ :name "NMSE p42, positive"
+ :cite (hamming-1987 herbie-2015)
+ :fpbench-domain textbook
+ :pre (and (>= (* b b) (* 4 (* a c))) (!= a 0))
+ (/ (+ (- b) (sqrt (- (* b b) (* 4 (* a c))))) (* 2 a)))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x) x)
+
+; From titanfp/bench.py (embedded)
+(FPCore (x y) (+ x y))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x y) (- x y))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x y) (* x y))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x y) (/ x y))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x) (sqrt x))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x)
+ :name "NMSE example 3.1"
+ :cite (hamming-1987 herbie-2015)
+ :fpbench-domain textbook
+ :pre (>= x 0)
+ (- (sqrt (+ x 1)) (sqrt x)))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x)
+ :name "NMSE example 3.6"
+ :cite (hamming-1987 herbie-2015)
+ :fpbench-domain textbook
+ :pre (>= x 0)
+ (- (/ 1 (sqrt x)) (/ 1 (sqrt (+ x 1)))))
+
+; From titanfp/bench.py (embedded)
+(FPCore
+ (x)
+ :name "NMSE problem 3.3.1"
+ :cite (hamming-1987 herbie-2015)
+ :fpbench-domain textbook
+ :pre (!= x 0)
+ (- (/ 1 (+ x 1)) (/ 1 x)))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x)
+ :name "NMSE problem 3.3.3"
+ :cite (hamming-1987 herbie-2015)
+ :fpbench-domain textbook
+ :pre (!= x 0 1 -1)
+ (+ (- (/ 1 (+ x 1)) (/ 2 x)) (/ 1 (- x 1))))
+
+; From titanfp/bench.py (embedded)
+(FPCore (a b c)
+ :herbie-status success
+ :herbie-time 118637.2451171875
+ :herbie-bits-used 3392
+ :herbie-error-input ((256 28.609971950677362) (8000 33.90307227594979))
+ :herbie-error-output ((256 5.078369297841056) (8000 6.594164753178634))
+ :name "NMSE p42, positive"
+ :pre (and (>= (* b b) (* 4 (* a c))) (!= a 0))
+ (if (<= b -3.2964251401560902e+93)
+     (- (/ b a))
+     (if (<= b -9.121837495335558e-234)
+         (/ 1 (/ (* a 2) (- (sqrt (- (* b b) (* c (* a 4)))) b)))
+         (if (<= b 4.358108025323294e+96)
+             (/ 1 (* (+ (sqrt (- (* b b) (* c (* a 4)))) b) (/ 2 (/ (- 4) (/ 1 c)))))
+             (/ (- c) b)))))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x)
+ :herbie-status success
+ :herbie-time 24932.283935546875
+ :herbie-bits-used 1344
+ :herbie-error-input ((256 30.095582124185807) (8000 29.789458520339096))
+ :herbie-error-output ((256 0.18978500976844204) (8000 0.16283740625180287))
+ :name "NMSE example 3.1"
+ :pre (>= x 0)
+ (/ 1 (+ (sqrt (+ x 1)) (sqrt x))))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x)
+ :herbie-status success
+ :herbie-time 26448.68994140625
+ :herbie-bits-used 1088
+ :herbie-error-input ((256 17.200122070308325) (8000 19.44276561824272))
+ :herbie-error-output ((256 0.38451646722105215) (8000 0.43027832341504624))
+ :name "NMSE example 3.6"
+ :pre (>= x 0)
+ (* (/ (sqrt (/ 1 (+ (sqrt (+ x 1)) (sqrt x)))) (sqrt x)) (/ (sqrt (/ 1 (+ (sqrt (+ x 1)) (sqrt x)))) (sqrt (+ x 1)))))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x)
+ :herbie-status success
+ :herbie-time 19409.0048828125
+ :herbie-bits-used 832
+ :herbie-error-input ((256 12.87691845436457) (8000 14.037291740926072))
+ :herbie-error-output ((256 0.078125) (8000 0.0705))
+ :name "NMSE problem 3.3.1"
+ :pre (!= x 0)
+ (/ (/ (- 1) (+ x 1)) x))
+
+; From titanfp/bench.py (embedded)
+(FPCore (x)
+ :herbie-status success
+ :herbie-time 110668.86499023438
+ :herbie-bits-used 1088
+ :herbie-error-input ((256 9.663075481047713) (8000 9.645467709556803))
+ :herbie-error-output ((256 0.06640625) (8000 0.07328308281331129))
+ :name "NMSE problem 3.3.3"
+ :pre (!= x 0 1 -1)
+ (/ (/ 2 (* (+ x 1) x)) (- x 1)))
+
+; From titanfp/demo.py (embedded)
+(FPCore (x) (sin (pow 2 x)))
+
+; From titanfp/quantifind/benchmarks.py (embedded)
+(FPCore chua-g (v)
+ (if (< v -1) (+ (* -0.1 v) 3.9)
+     (if (< v 1) (* -4.0 v)
+         (- (* -0.1 v) 3.9))))
+
+; From titanfp/techcon_examples.py (embedded)
+(FPCore (a b c)
+ (/ 1 (* (+ (sqrt (- (* b b) (* c (* a 4)))) b) (/ -1 (* 2 c)))))

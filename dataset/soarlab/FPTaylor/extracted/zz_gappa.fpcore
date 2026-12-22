@@ -1,0 +1,182 @@
+; From benchmarks/macro/Gappa/carbonGas-hints.g (zz_gappa)
+(FPCore (MN MT MV Ma Mb Mp) :name "res" :precision binary64 (let* ((Mk 1.3806503e-23) (k (! :precision binary64 Mk)) (T (! :precision binary64 MT)) (a (! :precision binary64 Ma)) (b (! :precision binary64 Mb)) (N (! :precision binary64 MN)) (p (! :precision binary64 Mp)) (V (! :precision binary64 MV)) (res (- (* (+ p (* (* a (/ N V)) (/ N V))) (- V (* N b))) (* (* k N) T)))) res))
+
+; From benchmarks/macro/Gappa/carbonGas-hints.g (zz_gappa)
+(FPCore (MN MT MV Ma Mb Mp) :name "Mres" :precision binary64 (let* ((Mk 1.3806503e-23) (Mres (- (* (+ Mp (* (* Ma (/ MN MV)) (/ MN MV))) (- MV (* MN Mb))) (* (* Mk MN) MT)))) Mres))
+
+; From benchmarks/macro/Gappa/doppler1-hints.g (zz_gappa)
+(FPCore (MT Mu Mv) :name "r" :precision binary64 (let* ((Mc1 331.4) (Mc2 0.6) (c1 (! :precision binary64 Mc1)) (c2 (! :precision binary64 Mc2)) (u (! :precision binary64 Mu)) (v (! :precision binary64 Mv)) (T (! :precision binary64 MT)) (t1 (+ c1 (* c2 T))) (r (/ (* (- t1) v) (* (+ t1 u) (+ t1 u))))) r))
+
+; From benchmarks/macro/Gappa/doppler1-hints.g (zz_gappa)
+(FPCore (MT Mu Mv) :name "Mr" :precision binary64 (let* ((Mc1 331.4) (Mc2 0.6) (Mt1 (+ Mc1 (* Mc2 MT))) (Mr (/ (* (- Mt1) Mv) (* (+ Mt1 Mu) (+ Mt1 Mu))))) Mr))
+
+; From benchmarks/macro/Gappa/func.g (zz_gappa)
+(FPCore (Mx) :name "sine" :precision binary64 (let* ((x (! :precision binary64 Mx)) (sine (- (+ (- x (/ (* (* x x) x) 6.0)) (/ (* (* (* (* x x) x) x) x) 120.0)) (/ (* (* (* (* (* (* x x) x) x) x) x) x) 5040.0)))) sine))
+
+; From benchmarks/macro/Gappa/func.g (zz_gappa)
+(FPCore (My) :name "sqroot" :precision binary64 (let* ((y (! :precision binary64 My)) (sqroot (- (+ (- (+ 1.0 (* 0.5 y)) (* (* (! :precision binary64 0.125) y) y)) (* (* (* (! :precision binary64 0.0625) y) y) y)) (* (* (* (* (! :precision binary64 0.0390625) y) y) y) y)))) sqroot))
+
+; From benchmarks/macro/Gappa/func.g (zz_gappa)
+(FPCore (Mz) :name "sineOrder3" :precision binary64 (let* ((z (! :precision binary64 Mz)) (sineOrder3 (- (* (! :precision binary64 0.954929658551372) z) (* (! :precision binary64 0.12900613773279798) (* (* z z) z))))) sineOrder3))
+
+; From benchmarks/macro/Gappa/func.g (zz_gappa)
+(FPCore (Mx) :name "Msine" :precision binary64 (let* ((Msine (- (+ (- Mx (/ (* (* Mx Mx) Mx) 6.0)) (/ (* (* (* (* Mx Mx) Mx) Mx) Mx) 120.0)) (/ (* (* (* (* (* (* Mx Mx) Mx) Mx) Mx) Mx) Mx) 5040.0)))) Msine))
+
+; From benchmarks/macro/Gappa/func.g (zz_gappa)
+(FPCore (My) :name "Msqroot" :precision binary64 (let* ((Msqroot (- (+ (- (+ 1.0 (* 0.5 My)) (* (* 0.125 My) My)) (* (* (* 0.0625 My) My) My)) (* (* (* (* 0.0390625 My) My) My) My)))) Msqroot))
+
+; From benchmarks/macro/Gappa/func.g (zz_gappa)
+(FPCore (Mz) :name "MsineOrder3" :precision binary64 (let* ((MsineOrder3 (- (* 0.954929658551372 Mz) (* 0.12900613773279798 (* (* Mz Mz) Mz))))) MsineOrder3))
+
+; From benchmarks/macro/Gappa/jet-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2) :name "r" :precision binary64 (let* ((x1 (! :precision binary64 Mx1)) (x2 (! :precision binary64 Mx2)) (t (- (+ (* (* 3 x1) x1) (* 2 x2)) x1)) (r (+ x1 (+ (+ (+ (+ (* (+ (* (* (* 2 x1) (/ t (+ (* x1 x1) 1))) (- (/ t (+ (* x1 x1) 1)) 3)) (* (* x1 x1) (- (* 4 (/ t (+ (* x1 x1) 1))) 6))) (+ (* x1 x1) 1)) (* (* (* 3 x1) x1) (/ t (+ (* x1 x1) 1)))) (* (* x1 x1) x1)) x1) (* 3 (/ (- (+ (* (* 3 x1) x1) (* 2 x2)) x1) (+ (* x1 x1) 1))))))) r))
+
+; From benchmarks/macro/Gappa/jet-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2) :name "Mr" :precision binary64 (let* ((Mt (- (+ (* (* 3 Mx1) Mx1) (* 2 Mx2)) Mx1)) (Mr (+ Mx1 (+ (+ (+ (+ (* (+ (* (* (* 2 Mx1) (/ Mt (+ (* Mx1 Mx1) 1))) (- (/ Mt (+ (* Mx1 Mx1) 1)) 3)) (* (* Mx1 Mx1) (- (* 4 (/ Mt (+ (* Mx1 Mx1) 1))) 6))) (+ (* Mx1 Mx1) 1)) (* (* (* 3 Mx1) Mx1) (/ Mt (+ (* Mx1 Mx1) 1)))) (* (* Mx1 Mx1) Mx1)) Mx1) (* 3 (/ (- (+ (* (* 3 Mx1) Mx1) (* 2 Mx2)) Mx1) (+ (* Mx1 Mx1) 1))))))) Mr))
+
+; From benchmarks/macro/Gappa/predatorPrey-hints.g (zz_gappa)
+(FPCore (MK Mr Mx) :name "res" :precision binary64 (let* ((r (! :precision binary64 Mr)) (K (! :precision binary64 MK)) (x (! :precision binary64 Mx)) (res (/ (* (* r x) x) (+ 1 (* (/ x K) (/ x K)))))) res))
+
+; From benchmarks/macro/Gappa/predatorPrey-hints.g (zz_gappa)
+(FPCore (MK Mr Mx) :name "Mres" :precision binary64 (let* ((Mres (/ (* (* Mr Mx) Mx) (+ 1 (* (/ Mx MK) (/ Mx MK)))))) Mres))
+
+; From benchmarks/macro/Gappa/rigidBody-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3) :name "r1" :precision binary64 (let* ((x1 (! :precision binary64 Mx1)) (x2 (! :precision binary64 Mx2)) (x3 (! :precision binary64 Mx3)) (r1 (- (- (- (* (- x1) x2) (* (* 2 x2) x3)) x1) x3))) r1))
+
+; From benchmarks/macro/Gappa/rigidBody-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3) :name "r2" :precision binary64 (let* ((x1 (! :precision binary64 Mx1)) (x2 (! :precision binary64 Mx2)) (x3 (! :precision binary64 Mx3)) (r2 (- (+ (- (+ (* (* (* 2 x1) x2) x3) (* (* 3 x3) x3)) (* (* (* x2 x1) x2) x3)) (* (* 3 x3) x3)) x2))) r2))
+
+; From benchmarks/macro/Gappa/rigidBody-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3) :name "Mr1" :precision binary64 (let* ((Mr1 (- (- (- (* (- Mx1) Mx2) (* (* 2 Mx2) Mx3)) Mx1) Mx3))) Mr1))
+
+; From benchmarks/macro/Gappa/rigidBody-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3) :name "Mr2" :precision binary64 (let* ((Mr2 (- (+ (- (+ (* (* (* 2 Mx1) Mx2) Mx3) (* (* 3 Mx3) Mx3)) (* (* (* Mx2 Mx1) Mx2) Mx3)) (* (* 3 Mx3) Mx3)) Mx2))) Mr2))
+
+; From benchmarks/macro/Gappa/turbine-hints.g (zz_gappa)
+(FPCore (Mr Mv Mw) :name "r1" :precision binary64 (let* ((v (! :precision binary64 Mv)) (w (! :precision binary64 Mw)) (r (! :precision binary64 Mr)) (r1 (- (- (+ 3 (/ 2 (* r r))) (/ (* (* 0.125 (- 3 (* 2 v))) (* (* (* w w) r) r)) (- 1 v))) 4.5))) r1))
+
+; From benchmarks/macro/Gappa/turbine-hints.g (zz_gappa)
+(FPCore (Mr Mv Mw) :name "Mr1" :precision binary64 (let* ((Mr1 (- (- (+ 3 (/ 2 (* Mr Mr))) (/ (* (* 0.125 (- 3 (* 2 Mv))) (* (* (* Mw Mw) Mr) Mr)) (- 1 Mv))) 4.5))) Mr1))
+
+; From benchmarks/macro/Gappa/turbine.g (zz_gappa)
+(FPCore (Mr Mv Mw) :name "r2" :precision binary64 (let* ((v (! :precision binary64 Mv)) (w (! :precision binary64 Mw)) (r (! :precision binary64 Mr)) (r2 (- (- (* 6 v) (/ (* (* 0.5 v) (* (* (* w w) r) r)) (- 1 v))) 2.5))) r2))
+
+; From benchmarks/macro/Gappa/turbine.g (zz_gappa)
+(FPCore (Mr Mv Mw) :name "r3" :precision binary64 (let* ((v (! :precision binary64 Mv)) (w (! :precision binary64 Mw)) (r (! :precision binary64 Mr)) (r3 (- (- (- 3 (/ 2 (* r r))) (/ (* (* 0.125 (+ 1 (* 2 v))) (* (* (* w w) r) r)) (- 1 v))) 0.5))) r3))
+
+; From benchmarks/macro/Gappa/turbine.g (zz_gappa)
+(FPCore (Mr Mv Mw) :name "Mr2" :precision binary64 (let* ((Mr2 (- (- (* 6 Mv) (/ (* (* 0.5 Mv) (* (* (* Mw Mw) Mr) Mr)) (- 1 Mv))) 2.5))) Mr2))
+
+; From benchmarks/macro/Gappa/turbine.g (zz_gappa)
+(FPCore (Mr Mv Mw) :name "Mr3" :precision binary64 (let* ((Mr3 (- (- (- 3 (/ 2 (* Mr Mr))) (/ (* (* 0.125 (+ 1 (* 2 Mv))) (* (* (* Mw Mw) Mr) Mr)) (- 1 Mv))) 0.5))) Mr3))
+
+; From benchmarks/macro/Gappa/verhulst-hints.g (zz_gappa)
+(FPCore (MK Mr Mx) :name "res" :precision binary64 (let* ((r (! :precision binary64 Mr)) (K (! :precision binary64 MK)) (x (! :precision binary64 Mx)) (res (/ (* r x) (+ 1 (/ x K))))) res))
+
+; From benchmarks/macro/Gappa/verhulst-hints.g (zz_gappa)
+(FPCore (MK Mr Mx) :name "Mres" :precision binary64 (let* ((Mres (/ (* Mr Mx) (+ 1 (/ Mx MK))))) Mres))
+
+; From benchmarks/micro/gappa_nonlin1.g (zz_gappa)
+(FPCore (t_) :name "r" :precision binary64 (let* ((t (! :precision binary64 t_)) (r (/ t (+ t 1)))) r))
+
+; From benchmarks/micro/gappa_nonlin1.g (zz_gappa)
+(FPCore (t_) :name "Mr" :precision binary64 (let* ((t (! :precision binary64 t_)) (Mr (/ t (+ t 1)))) Mr))
+
+; From benchmarks/micro/gappa_nonlin2.g (zz_gappa)
+(FPCore (x_ y_) :name "r" :precision binary64 (let* ((x (! :precision binary64 x_)) (y (! :precision binary64 y_)) (t (* x y)) (r (/ (- t 1) (- (* t t) 1)))) r))
+
+; From benchmarks/micro/gappa_nonlin2.g (zz_gappa)
+(FPCore (x_ y_) :name "Mr" :precision binary64 (let* ((x (! :precision binary64 x_)) (y (! :precision binary64 y_)) (Mt (* x y)) (Mr (/ (- Mt 1) (- (* Mt Mt) 1)))) Mr))
+
+; From benchmarks/micro/gappa_sum3.g (zz_gappa)
+(FPCore (x0_ x1_ x2_) :name "sum" :precision binary64 (let* ((x0 (! :precision binary64 x0_)) (x1 (! :precision binary64 x1_)) (x2 (! :precision binary64 x2_)) (p0 (- (+ x0 x1) x2)) (p1 (- (+ x1 x2) x0)) (p2 (- (+ x2 x0) x1)) (sum (+ (+ p0 p1) p2))) sum))
+
+; From benchmarks/micro/gappa_sum3.g (zz_gappa)
+(FPCore (x0_ x1_ x2_) :name "Msum" :precision binary64 (let* ((x0 (! :precision binary64 x0_)) (x1 (! :precision binary64 x1_)) (x2 (! :precision binary64 x2_)) (Mp0 (- (+ x0 x1) x2)) (Mp1 (- (+ x1 x2) x0)) (Mp2 (- (+ x2 x0) x1)) (Msum (+ (+ Mp0 Mp1) Mp2))) Msum))
+
+; From benchmarks/micro2/Gappa/f1.g (zz_gappa)
+(FPCore (Mx) :name "r" :precision binary64 (let* ((x (! :precision binary64 Mx)) (r (/ x (+ x 1)))) r))
+
+; From benchmarks/micro2/Gappa/f1.g (zz_gappa)
+(FPCore (Mx) :name "Mr" :precision binary64 (let* ((Mr (/ Mx (+ Mx 1)))) Mr))
+
+; From benchmarks/micro2/Gappa/f1_mixed.g (zz_gappa)
+(FPCore (Mx) :name "r" :precision binary64 (let* ((x2 (! :precision binary64 Mx)) (x (! :precision binary32 Mx)) (t (! :precision binary32 (+ x 1))) (r (/ x2 t))) r))
+
+; From benchmarks/micro2/Gappa/sqrt.g (zz_gappa)
+(FPCore (x_) :name "sqrt_sub" :precision binary32 (let* ((x (! :precision binary32 x_)) (sqrt_sub (- (sqrt (+ x 1)) (sqrt x)))) sqrt_sub))
+
+; From benchmarks/micro2/Gappa/sqrt.g (zz_gappa)
+(FPCore (x_) :name "M_sqrt_sub" :precision binary32 (let* ((x (! :precision binary32 x_)) (M_sqrt_sub (- (sqrt (+ x 1)) (sqrt x)))) M_sqrt_sub))
+
+; From benchmarks/micro2/Gappa/sqrt.g (zz_gappa)
+(FPCore (x_) :name "sqrt_add" :precision binary32 (let* ((x (! :precision binary32 x_)) (sqrt_add (/ 1 (+ (sqrt (+ x 1)) (sqrt x))))) sqrt_add))
+
+; From benchmarks/micro2/Gappa/sqrt.g (zz_gappa)
+(FPCore (x_) :name "M_sqrt_add" :precision binary32 (let* ((x (! :precision binary32 x_)) (M_sqrt_add (/ 1 (+ (sqrt (+ x 1)) (sqrt x))))) M_sqrt_add))
+
+; From benchmarks/micro2/Gappa/sqrt_add.g (zz_gappa)
+(FPCore (Mx) :name "sqrt_add" :precision binary64 (let* ((x (! :precision binary64 Mx)) (sqrt_add (/ 1 (+ (sqrt (+ x 1)) (sqrt x))))) sqrt_add))
+
+; From benchmarks/micro2/Gappa/sqrt_add.g (zz_gappa)
+(FPCore (Mx) :name "M_sqrt_add" :precision binary64 (let* ((M_sqrt_add (/ 1 (+ (sqrt (+ Mx 1)) (sqrt Mx))))) M_sqrt_add))
+
+; From benchmarks/micro2/Gappa/sqrt_sub.g (zz_gappa)
+(FPCore (Mx) :name "sqrt_sub" :precision binary64 (let* ((x (! :precision binary64 Mx)) (sqrt_sub (- (sqrt (+ x 1)) (sqrt x)))) sqrt_sub))
+
+; From benchmarks/micro2/Gappa/sqrt_sub.g (zz_gappa)
+(FPCore (Mx) :name "M_sqrt_sub" :precision binary64 (let* ((M_sqrt_sub (- (sqrt (+ Mx 1)) (sqrt Mx)))) M_sqrt_sub))
+
+; From benchmarks/toplas/Gappa/himmilbeau-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2) :name "r" :precision binary64 (let* ((x1 (! :precision binary64 Mx1)) (x2 (! :precision binary64 Mx2)) (r (+ (* (- (+ (* x1 x1) x2) 11) (- (+ (* x1 x1) x2) 11)) (* (- (+ x1 (* x2 x2)) 7) (- (+ x1 (* x2 x2)) 7))))) r))
+
+; From benchmarks/toplas/Gappa/himmilbeau-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2) :name "Mr" :precision binary64 (let* ((Mr (+ (* (- (+ (* Mx1 Mx1) Mx2) 11) (- (+ (* Mx1 Mx1) Mx2) 11)) (* (- (+ Mx1 (* Mx2 Mx2)) 7) (- (+ Mx1 (* Mx2 Mx2)) 7))))) Mr))
+
+; From benchmarks/toplas/Gappa/kepler0-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3 Mx4 Mx5 Mx6) :name "r1" :precision binary64 (let* ((x1 (! :precision binary64 Mx1)) (x2 (! :precision binary64 Mx2)) (x3 (! :precision binary64 Mx3)) (x4 (! :precision binary64 Mx4)) (x5 (! :precision binary64 Mx5)) (x6 (! :precision binary64 Mx6)) (r1 (+ (- (- (+ (* x2 x5) (* x3 x6)) (* x2 x3)) (* x5 x6)) (* x1 (+ (+ (- (+ (+ (- x1) x2) x3) x4) x5) x6))))) r1))
+
+; From benchmarks/toplas/Gappa/kepler0-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3 Mx4 Mx5 Mx6) :name "Mr1" :precision binary64 (let* ((Mr1 (+ (- (- (+ (* Mx2 Mx5) (* Mx3 Mx6)) (* Mx2 Mx3)) (* Mx5 Mx6)) (* Mx1 (+ (+ (- (+ (+ (- Mx1) Mx2) Mx3) Mx4) Mx5) Mx6))))) Mr1))
+
+; From benchmarks/toplas/Gappa/kepler1-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3 Mx4) :name "r1" :precision binary64 (let* ((x1 (! :precision binary64 Mx1)) (x2 (! :precision binary64 Mx2)) (x3 (! :precision binary64 Mx3)) (x4 (! :precision binary64 Mx4)) (r1 (- (- (- (- (+ (+ (* (* x1 x4) (- (+ (+ (- x1) x2) x3) x4)) (* x2 (+ (+ (- x1 x2) x3) x4))) (* x3 (+ (- (+ x1 x2) x3) x4))) (* (* x2 x3) x4)) (* x1 x3)) (* x1 x2)) x4))) r1))
+
+; From benchmarks/toplas/Gappa/kepler1-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3 Mx4) :name "Mr1" :precision binary64 (let* ((Mr1 (- (- (- (- (+ (+ (* (* Mx1 Mx4) (- (+ (+ (- Mx1) Mx2) Mx3) Mx4)) (* Mx2 (+ (+ (- Mx1 Mx2) Mx3) Mx4))) (* Mx3 (+ (- (+ Mx1 Mx2) Mx3) Mx4))) (* (* Mx2 Mx3) Mx4)) (* Mx1 Mx3)) (* Mx1 Mx2)) Mx4))) Mr1))
+
+; From benchmarks/toplas/Gappa/kepler2-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3 Mx4 Mx5 Mx6) :name "r1" :precision binary64 (let* ((x1 (! :precision binary64 Mx1)) (x2 (! :precision binary64 Mx2)) (x3 (! :precision binary64 Mx3)) (x4 (! :precision binary64 Mx4)) (x5 (! :precision binary64 Mx5)) (x6 (! :precision binary64 Mx6)) (r1 (- (- (- (- (+ (+ (* (* x1 x4) (+ (+ (- (+ (+ (- x1) x2) x3) x4) x5) x6)) (* (* x2 x5) (+ (- (+ (+ (- x1 x2) x3) x4) x5) x6))) (* (* x3 x6) (- (+ (+ (- (+ x1 x2) x3) x4) x5) x6))) (* (* x2 x3) x4)) (* (* x1 x3) x5)) (* (* x1 x2) x6)) (* (* x4 x5) x6)))) r1))
+
+; From benchmarks/toplas/Gappa/kepler2-hints.g (zz_gappa)
+(FPCore (Mx1 Mx2 Mx3 Mx4 Mx5 Mx6) :name "Mr1" :precision binary64 (let* ((Mr1 (- (- (- (- (+ (+ (* (* Mx1 Mx4) (+ (+ (- (+ (+ (- Mx1) Mx2) Mx3) Mx4) Mx5) Mx6)) (* (* Mx2 Mx5) (+ (- (+ (+ (- Mx1 Mx2) Mx3) Mx4) Mx5) Mx6))) (* (* Mx3 Mx6) (- (+ (+ (- (+ Mx1 Mx2) Mx3) Mx4) Mx5) Mx6))) (* (* Mx2 Mx3) Mx4)) (* (* Mx1 Mx3) Mx5)) (* (* Mx1 Mx2) Mx6)) (* (* Mx4 Mx5) Mx6)))) Mr1))
+
+; From benchmarks/toplas/Gappa/t_div_t1-hints.g (zz_gappa)
+(FPCore (Mt) :name "r" :precision binary64 (let* ((t (! :precision binary64 Mt)) (r (/ t (+ t 1)))) r))
+
+; From benchmarks/toplas/Gappa/t_div_t1-hints.g (zz_gappa)
+(FPCore (Mt) :name "Mr" :precision binary64 (let* ((Mr (/ Mt (+ Mt 1)))) Mr))
+
+; From experiments/herbie/Gappa/add1.g (zz_gappa)
+(FPCore (Mx) :name "r" :precision binary32 (let* ((x (! :precision binary32 Mx)) (r (+ x 1.125))) r))
+
+; From experiments/herbie/Gappa/add1.g (zz_gappa)
+(FPCore (Mx) :name "Mr" :precision binary32 (let* ((x (! :precision binary32 Mx)) (Mr (+ x 1.125))) Mr))
+
+; From experiments/micro/k_log1pf.g (zz_gappa)
+(FPCore (f_) :name "k_log1pf" :precision binary32 (let* ((f (! :precision binary32 f_)) (Lg1 0.6666666269302368) (Lg2 0.40000972151756287) (Lg3 0.2849878668785095) (Lg4 0.24279078841209412) (s (/ f (+ 2.0 f))) (z (* s s)) (w (* z z)) (t1 (* w (+ Lg2 (* w Lg4)))) (t2 (* z (+ Lg1 (* w Lg3)))) (R (+ t2 t1)) (hfsq (* (* 0.5 f) f)) (k_log1pf (* s (+ hfsq R)))) k_log1pf))
+
+; From experiments/micro/k_log1pf.g (zz_gappa)
+(FPCore (f_) :name "Mk_log1pf" :precision binary32 (let* ((f (! :precision binary32 f_)) (Lg1 0.6666666269302368) (Lg2 0.40000972151756287) (Lg3 0.2849878668785095) (Lg4 0.24279078841209412) (Ms (/ f (+ 2.0 f))) (Mz (* Ms Ms)) (Mw (* Mz Mz)) (Mt1 (* Mw (+ Lg2 (* Mw Lg4)))) (Mt2 (* Mz (+ Lg1 (* Mw Lg3)))) (MR (+ Mt2 Mt1)) (Mhfsq (* (* 0.5 f) f)) (Mk_log1pf (* Ms (+ Mhfsq MR)))) Mk_log1pf))
+
+; From experiments/micro/k_sin1.g (zz_gappa)
+(FPCore (x_) :name "k_sin1" :precision binary64 (let* ((x (! :precision binary64 x_)) (S1 (! :precision binary64 (- 1.66666666666666324348e-01))) (S2 (! :precision binary64 8.33333333332248946124e-03)) (S3 (! :precision binary64 (- 1.98412698298579493134e-04))) (S4 (! :precision binary64 2.75573137070700676789e-06)) (S5 (! :precision binary64 (- 2.50507602534068634195e-08))) (S6 (! :precision binary64 1.58969099521155010221e-10)) (z (* x x)) (w (* z z)) (r (+ (+ S2 (* z (+ S3 (* z S4)))) (* (* z w) (+ S5 (* z S6))))) (v (* z x)) (k_sin1 (+ x (* v (+ S1 (* z r)))))) k_sin1))
+
+; From experiments/micro/k_sin1.g (zz_gappa)
+(FPCore (x_) :name "Mk_sin1" :precision binary64 (let* ((x (! :precision binary64 x_)) (S1 (! :precision binary64 (- 1.66666666666666324348e-01))) (S2 (! :precision binary64 8.33333333332248946124e-03)) (S3 (! :precision binary64 (- 1.98412698298579493134e-04))) (S4 (! :precision binary64 2.75573137070700676789e-06)) (S5 (! :precision binary64 (- 2.50507602534068634195e-08))) (S6 (! :precision binary64 1.58969099521155010221e-10)) (Mz (* x x)) (Mw (* Mz Mz)) (Mr (+ (+ S2 (* Mz (+ S3 (* Mz S4)))) (* (* Mz Mw) (+ S5 (* Mz S6))))) (Mv (* Mz x)) (Mk_sin1 (+ x (* Mv (+ S1 (* Mz Mr)))))) Mk_sin1))
+
+; From experiments/micro/linear.g (zz_gappa)
+(FPCore (x0_ x1_ x2_ x3_ x4_) :name "y0" :precision binary64 (let* ((x0 (! :precision binary64 x0_)) (x1 (! :precision binary64 x1_)) (x2 (! :precision binary64 x2_)) (x3 (! :precision binary64 x3_)) (x4 (! :precision binary64 x4_)) (c0 (! :precision binary64 (- 0.793176))) (c1 (! :precision binary64 0.154365)) (c2 (! :precision binary64 (- 0.377883))) (c3 (! :precision binary64 (- 0.360608))) (c4 (! :precision binary64 (- 0.142123))) (y0 (+ (+ (+ (+ (* c0 x0) (* c1 x1)) (* c2 x2)) (* c3 x3)) (* c4 x4)))) y0))
+
+; From experiments/micro/linear.g (zz_gappa)
+(FPCore (x0_ x1_ x2_ x3_ x4_) :name "My0" :precision binary64 (let* ((x0 (! :precision binary64 x0_)) (x1 (! :precision binary64 x1_)) (x2 (! :precision binary64 x2_)) (x3 (! :precision binary64 x3_)) (x4 (! :precision binary64 x4_)) (My0 (+ (+ (+ (+ (* (- 0.793176) x0) (* 0.154365 x1)) (* (- 0.377883) x2)) (* (- 0.360608) x3)) (* (- 0.142123) x4)))) My0))

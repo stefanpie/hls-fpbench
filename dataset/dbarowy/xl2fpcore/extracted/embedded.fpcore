@@ -1,0 +1,11 @@
+; From xl2fpcoretest/Tests.fs (embedded)
+(FPCore (a1 a2 a3) (/ (+ (+ a1 a2) a3)3))
+
+; From xl2fpcoretest/Tests.fs (embedded)
+(FPCore (a1 a2 a3) (fmin (fmin a1 a2) a3))
+
+; From xl2fpcoretest/Tests.fs (embedded)
+(FPCore (a1 a2 a3) (fmax (fmax a1 a2) a3))
+
+; From xl2fpcoretest/Tests.fs (embedded)
+(FPCore (a1 a2 a3) (+ (+ a1 a2) a3))

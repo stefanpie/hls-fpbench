@@ -1,0 +1,77 @@
+; From bak.ipynb (embedded)
+(FPCore (x p q) (+ 1 (* 2 (/ p (- q p)))))
+
+; From examples/amd_fast_asin.mlm.py (embedded)
+(FPCore (x) (asin x))
+
+; From examples/amd_ref_asin.mlm.py (embedded)
+(FPCore (x p q) (+ x (/ p q)))
+
+; From examples/approx_works.ipynb (embedded)
+(FPCore (x) (/ 1 (cos x)))
+
+; From examples/approx_works.ipynb (embedded)
+(FPCore (s) (- (- (log (+ 1 s)) (log (- 1 s))) (* 2 s)))
+
+; From examples/approx_works.ipynb (embedded)
+(FPCore (x p q) (* x (+ p q)))
+
+; From examples/sollya_approximation_methods.ipynb (embedded)
+(FPCore (x) (sin x))
+
+; From examples/sun_log.mlm.py (embedded)
+(FPCore (x) (log x))
+
+; From examples/sun_log.mlm.py (embedded)
+(FPCore (x) (- x 1))
+
+; From examples/sun_log.mlm.py (embedded)
+(FPCore (f) (log (+ f 1)))
+
+; From examples/sun_log.mlm.py (embedded)
+(FPCore (f) (- (log (+ f 1)) f))
+
+; From examples/sun_log.mlm.py (embedded)
+(FPCore (f) (/ f (+ 2 f)))
+
+; From examples/sun_log.mlm.py (embedded)
+(FPCore (s) (- (log (+ 1 s)) (log (- 1 s))))
+
+; From examples/vdt_cos.mlm.py (embedded)
+(FPCore (x) (cos x))
+
+; From examples/vdt_cos.mlm.py (embedded)
+(FPCore (x) (- (+ (cos x) (/ (* x x) 2)) 1))
+
+; From examples/vdt_exp.mlm.py (embedded)
+(FPCore (x) (exp x))
+
+; From mlms/amd_ref_asin.py (embedded)
+(FPCore (x p q) (+ x (* x (/ p q))))
+
+; From mlms/vdt_cos.py (embedded)
+(FPCore (y k) y)
+
+; From mlms/vdt_exp.py (embedded)
+(FPCore (y k) (* k (pow 2 k)))
+
+; From src/fpcore/lexer.py (embedded)
+(FPCore (x) :pre (<= 1/100 x 1/2) (/ (- (exp x) 1) x))
+
+; From src/lambdas/add.py (embedded)
+(FPCore (a b) (+ a b))
+
+; From src/lambdas/div.py (embedded)
+(FPCore (a b) (/ a b))
+
+; From src/lambdas/fixed_polynomial.py (embedded)
+(FPCore (x p q) p)
+
+; From src/lambdas/mul.py (embedded)
+(FPCore (a b) (* a b))
+
+; From src/lambdas/multiplicative.py (embedded)
+(FPCore (y k) (+ (+ y (* k lo)) (* k hi)))
+
+; From src/lambdas/sub.py (embedded)
+(FPCore (a b) (- a b))

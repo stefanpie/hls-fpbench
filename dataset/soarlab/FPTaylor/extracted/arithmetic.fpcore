@@ -1,0 +1,854 @@
+; From benchmarks/macro/FPTaylor/carbonGas.txt (arithmetic)
+(FPCore (T a b N p V) :name "carbon_gas" (let* ((k 1.3806503e-23) (res (! :precision binary64 (- (* (+ p (* (* a (/ N V)) (/ N V))) (- V (* N b))) (* (* k N) T))))) res))
+
+; From benchmarks/macro/FPTaylor/carbonGas_test.txt (arithmetic)
+(FPCore (V) :name "carbon_gas" (let* ((k 1.3806503e-23) (T 300) (a 0.401) (b 42.7e-6) (N 1000) (p 3.5e7) (res (! :precision binary64 (- (* (+ p (* (* a (/ N V)) (/ N V))) (- V (* N b))) (* (* k N) T))))) res))
+
+; From benchmarks/macro/FPTaylor/doppler1.txt (arithmetic)
+(FPCore (u v T) :name "doppler1" (let* ((t1 (! :precision binary64 (+ 331.4 (* 0.6 T)))) (r (! :precision binary64 (/ (* (- t1) v) (* (+ t1 u) (+ t1 u)))))) r))
+
+; From benchmarks/macro/FPTaylor/doppler2.txt (arithmetic)
+(FPCore (u v T) :name "doppler2" (let* ((t1 (! :precision binary64 (+ 331.4 (* 0.6 T)))) (r (! :precision binary64 (/ (* (- t1) v) (* (+ t1 u) (+ t1 u)))))) r))
+
+; From benchmarks/macro/FPTaylor/doppler3.txt (arithmetic)
+(FPCore (u v T) :name "doppler3" (let* ((t1 (! :precision binary64 (+ 331.4 (* 0.6 T)))) (r (! :precision binary64 (/ (* (- t1) v) (* (+ t1 u) (+ t1 u)))))) r))
+
+; From benchmarks/macro/FPTaylor/func.txt (arithmetic)
+(FPCore (x) :name "sine" (! :precision binary64 (- (+ (- x (/ (* (* x x) x) 6.0)) (/ (* (* (* (* x x) x) x) x) 120.0)) (/ (* (* (* (* (* (* x x) x) x) x) x) x) 5040.0))))
+
+; From benchmarks/macro/FPTaylor/func.txt (arithmetic)
+(FPCore (y) :name "sqroot" (! :precision binary64 (- (+ (- (+ 1.0 (* 0.5 y)) (* (* 0.125 y) y)) (* (* (* 0.0625 y) y) y)) (* (* (* (* 0.0390625 y) y) y) y))))
+
+; From benchmarks/macro/FPTaylor/func.txt (arithmetic)
+(FPCore (z) :name "sineOrder3" (! :precision binary64 (- (* 0.954929658551372 z) (* 0.12900613773279798 (* (* z z) z)))))
+
+; From benchmarks/macro/FPTaylor/jet.txt (arithmetic)
+(FPCore (x1 x2) :name "jet" (let* ((t (! :precision binary64 (- (+ (* (* 3 x1) x1) (* 2 x2)) x1))) (r (! :precision binary64 (+ x1 (+ (+ (+ (+ (* (+ (* (* (* 2 x1) (/ t (+ (* x1 x1) 1))) (- (/ t (+ (* x1 x1) 1)) 3)) (* (* x1 x1) (- (* 4 (/ t (+ (* x1 x1) 1))) 6))) (+ (* x1 x1) 1)) (* (* (* 3 x1) x1) (/ t (+ (* x1 x1) 1)))) (* (* x1 x1) x1)) x1) (* 3 (/ (- (+ (* (* 3 x1) x1) (* 2 x2)) x1) (+ (* x1 x1) 1)))))))) r))
+
+; From benchmarks/macro/FPTaylor/jet_fp.txt (arithmetic)
+(FPCore (x1 x2) :name "jet_fp" (let* ((t (! :precision binary64 (- (+ (* (* 3 x1) x1) (* 2 x2)) x1))) (r (! :precision binary64 (+ x1 (+ (+ (+ (+ (* (+ (* (* (* 2 x1) (/ t (+ (* x1 x1) 1))) (- (/ t (+ (* x1 x1) 1)) 3)) (* (* x1 x1) (- (* 4 (/ t (+ (* x1 x1) 1))) 6))) (+ (* x1 x1) 1)) (* (* (* 3 x1) x1) (/ t (+ (* x1 x1) 1)))) (* (* x1 x1) x1)) x1) (* 3 (/ (- (+ (* (* 3 x1) x1) (* 2 x2)) x1) (+ (* x1 x1) 1)))))))) r))
+
+; From benchmarks/macro/FPTaylor/predatorPrey.txt (arithmetic)
+(FPCore (x) :name "predatorPrey" (let* ((r 4.0) (K 1.11) (res (! :precision binary64 (/ (* (* r x) x) (+ 1 (* (/ x K) (/ x K))))))) res))
+
+; From benchmarks/macro/FPTaylor/rigidBody.txt (arithmetic)
+(FPCore (x1 x2 x3) :name "rigidBody1" (let* ((r1 (! :precision binary64 (- (- (- (* (- x1) x2) (* (* 2 x2) x3)) x1) x3)))) r1))
+
+; From benchmarks/macro/FPTaylor/rigidBody.txt (arithmetic)
+(FPCore (x1 x2 x3) :name "rigidBody2" (let* ((r2 (! :precision binary64 (- (+ (- (+ (* (* (* 2 x1) x2) x3) (* (* 3 x3) x3)) (* (* (* x2 x1) x2) x3)) (* (* 3 x3) x3)) x2)))) r2))
+
+; From benchmarks/macro/FPTaylor/turbine.txt (arithmetic)
+(FPCore (v w r) :name "turbine1" (let* ((r1 (! :precision binary64 (- (- (+ 3 (/ 2 (* r r))) (/ (* (* 0.125 (- 3 (* 2 v))) (* (* (* w w) r) r)) (- 1 v))) 4.5)))) r1))
+
+; From benchmarks/macro/FPTaylor/turbine.txt (arithmetic)
+(FPCore (v w r) :name "turbine2" (let* ((r2 (! :precision binary64 (- (- (* 6 v) (/ (* (* 0.5 v) (* (* (* w w) r) r)) (- 1 v))) 2.5)))) r2))
+
+; From benchmarks/macro/FPTaylor/turbine.txt (arithmetic)
+(FPCore (v w r) :name "turbine3" (let* ((r3 (! :precision binary64 (- (- (- 3 (/ 2 (* r r))) (/ (* (* 0.125 (+ 1 (* 2 v))) (* (* (* w w) r) r)) (- 1 v))) 0.5)))) r3))
+
+; From benchmarks/macro/FPTaylor/verhulst.txt (arithmetic)
+(FPCore (x) :name "verhulst" (let* ((r 4.0) (K 1.11) (res (! :precision binary64 (/ (* r x) (+ 1 (/ x K)))))) res))
+
+; From benchmarks/macro/trans/greatCircleAzimuth.txt (arithmetic)
+(FPCore (lat1 lat2 lon1 lon2) :name "azimuth" (let* ((dLon (! :precision binary64 (- lon2 lon1))) (f_lat1 (! :precision binary64 lat1)) (f_lat2 (! :precision binary64 lat2)) (s_lat1 (! :precision binary64 (sin f_lat1))) (c_lat1 (! :precision binary64 (cos f_lat1))) (s_lat2 (! :precision binary64 (sin f_lat2))) (c_lat2 (! :precision binary64 (cos f_lat2))) (s_dLon (! :precision binary64 (sin dLon))) (c_dLon (! :precision binary64 (cos dLon))) (y (! :precision binary64 (* c_lat2 s_dLon))) (x (! :precision binary64 (- (* c_lat1 s_lat2) (* (* s_lat1 c_lat2) c_dLon)))) (d (! :precision binary64 (/ y x)))) (! :precision binary64 (atan d))))
+
+; From benchmarks/macro/trans/logexp.txt (arithmetic)
+(FPCore (x) :name "logexp" (let* ((f (! :precision binary64 x)) (e (! :precision binary64 (exp f))) (t (! :precision binary64 (+ 1 e))) (r (! :precision binary64 (log t)))) r))
+
+; From benchmarks/macro/trans/point_on_sphere.txt (arithmetic)
+(FPCore (r x lat lon) :name "sphere" (let* ((f_lat (! :precision binary64 lat)) (f_lon (! :precision binary64 lon)) (sinLat (! :precision binary64 (sin f_lat))) (cosLon (! :precision binary64 (cos f_lon)))) (! :precision binary64 (+ x (* (* r sinLat) cosLon)))))
+
+; From benchmarks/macro2/delta.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6) :name "delta" (let* ((r (! :precision binary64 (+ (+ (+ (+ (+ (+ (* (* x1 x4) (+ (+ (- (+ (+ (- x1) x2) x3) x4) x5) x6)) (* (* x2 x5) (+ (- (+ (+ (- x1 x2) x3) x4) x5) x6))) (* (* x3 x6) (- (+ (+ (- (+ x1 x2) x3) x4) x5) x6))) (* (* (- x2) x3) x4)) (* (* (- x1) x3) x5)) (* (* (- x1) x2) x6)) (* (* (- x4) x5) x6))))) r))
+
+; From benchmarks/macro2/delta4.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6) :name "delta4" (let* ((r (! :precision binary64 (+ (- (+ (+ (- (* (- x2) x3) (* x1 x4)) (* x2 x5)) (* x3 x6)) (* x5 x6)) (* x1 (+ (+ (- (+ (+ (- x1) x2) x3) x4) x5) x6)))))) r))
+
+; From benchmarks/micro/micro.txt (arithmetic)
+(FPCore (x0 x1 x2) :name "sum" (let* ((p0 (! :precision binary64 (- (+ x0 x1) x2))) (p1 (! :precision binary64 (- (+ x1 x2) x0))) (p2 (! :precision binary64 (- (+ x2 x0) x1)))) (! :precision binary64 (+ (+ p0 p1) p2))))
+
+; From benchmarks/micro/micro.txt (arithmetic)
+(FPCore (z) :name "nonlin1" (! :precision binary64 (/ z (+ z 1))))
+
+; From benchmarks/micro/micro.txt (arithmetic)
+(FPCore (x y) :name "nonlin2" (let* ((t (! :precision binary64 (* x y)))) (! :precision binary64 (/ (- t 1) (- (* t t) 1)))))
+
+; From benchmarks/micro2/add1.txt (arithmetic)
+(FPCore (x) :name "add1" (let* ((r (! :precision binary64 (+ x 1)))) r))
+
+; From benchmarks/micro2/example.txt (arithmetic)
+(FPCore (x y) :name "example" (let* ((r (! :precision binary32 (/ x (+ x y))))) r))
+
+; From benchmarks/micro2/exp1x.txt (arithmetic)
+(FPCore (x) :name "exp1x" (let* ((f (! :precision binary64 x)) (e (! :precision binary64 (exp f))) (r (! :precision binary64 (/ (- e 1) f)))) r))
+
+; From benchmarks/micro2/exp1x_log.txt (arithmetic)
+(FPCore (x) :name "exp1x_log" (let* ((f (! :precision binary64 x)) (e (! :precision binary64 (exp f))) (l (! :precision binary64 (log e))) (r (! :precision binary64 (/ (- e 1) l)))) r))
+
+; From benchmarks/micro2/f1.txt (arithmetic)
+(FPCore (x) :name "f1" (let* ((r (! :precision binary64 (/ x (+ x 1))))) r))
+
+; From benchmarks/micro2/f1_mixed.txt (arithmetic)
+(FPCore (x) :name "f1_mixed" (let* ((t (! :precision binary32 (+ x 1))) (r (! :precision binary64 (/ x t)))) r))
+
+; From benchmarks/micro2/log_test.txt (arithmetic)
+(FPCore (x) :name "log_test" (let* ((r (! :precision binary64 (log x)))) r))
+
+; From benchmarks/micro2/log_test_32.txt (arithmetic)
+(FPCore (x) :name "log_test_32" (let* ((r (! :precision binary32 (log x)))) r))
+
+; From benchmarks/micro2/sqrt_add.txt (arithmetic)
+(FPCore (x) :name "sqrt_add" (let* ((r1 (! :precision binary64 (sqrt (+ x 1)))) (r2 (! :precision binary64 (sqrt x))) (r (! :precision binary64 (/ 1 (+ r1 r2))))) r))
+
+; From benchmarks/micro2/sqrt_sub.txt (arithmetic)
+(FPCore (x) :name "sqrt_sub" (let* ((r1 (! :precision binary64 (sqrt (+ x 1)))) (r2 (! :precision binary64 (sqrt x))) (r (! :precision binary64 (- r1 r2)))) r))
+
+; From benchmarks/micro2/victor.txt (arithmetic)
+(FPCore (x1 x2) :name "floudas" (let* ((r (! :precision binary64 (+ x1 x2)))) r))
+
+; From benchmarks/proofs/exp1x.txt (arithmetic)
+(FPCore (x) :name "exp1x" (let* ((f (! :precision binary32 x)) (e (! :precision binary32 (exp f))) (r (! :precision binary32 (/ (- e 1) f)))) r))
+
+; From benchmarks/proofs/hypot32.txt (arithmetic)
+(FPCore (x1 x2) :name "hypot32" (let* ((r (! :precision binary32 (sqrt (+ (* x1 x1) (* x2 x2)))))) r))
+
+; From benchmarks/proofs/logexp.txt (arithmetic)
+(FPCore (x) :name "logexp" (let* ((f x) (e (! :precision binary64 (exp f))) (t (! :precision binary64 (+ 1 e))) (r (! :precision binary64 (log t)))) r))
+
+; From benchmarks/proofs/p1.txt (arithmetic)
+(FPCore (x) :name "r1" (- (! :precision binary32 x) (! :precision binary32 x)))
+
+; From benchmarks/proofs/p1.txt (arithmetic)
+(FPCore (x) :name "r2" (! :precision binary32 (+ x x)))
+
+; From benchmarks/proofs/p1.txt (arithmetic)
+(FPCore (x) :name "r3" (* x x))
+
+; From benchmarks/proofs/p1.txt (arithmetic)
+(FPCore (x y) :name "r4" (! :precision binary32 (* y x)))
+
+; From benchmarks/proofs/p2.txt (arithmetic)
+(FPCore (x) :name "i1" (/ x x))
+
+; From benchmarks/proofs/p2.txt (arithmetic)
+(FPCore (x) :name "i2" (! :precision binary32 (/ 1 x)))
+
+; From benchmarks/proofs/p2.txt (arithmetic)
+(FPCore (x) :name "i3" (sqrt (! :precision binary32 x)))
+
+; From benchmarks/proofs/p2.txt (arithmetic)
+(FPCore (x y) :name "i4" (! :precision binary32 (sqrt (+ x (* y y)))))
+
+; From benchmarks/proofs/p2.txt (arithmetic)
+(FPCore (y) :name "i5" (sin (! :precision binary32 y)))
+
+; From benchmarks/proofs/p2.txt (arithmetic)
+(FPCore (x y) :name "i6" (let* ((t (! :precision binary32 (* x y)))) (! :precision binary32 (sin t))))
+
+; From benchmarks/proofs/p3.txt (arithmetic)
+(FPCore (x) :name "t2" (! :precision binary32 x))
+
+; From benchmarks/proofs/p3.txt (arithmetic)
+(FPCore (y) :name "t3" (! :precision binary32 y))
+
+; From benchmarks/proofs/sum3.txt (arithmetic)
+(FPCore (x0 x1 x2) :name "sum3" (let* ((sum (! :precision binary32 (+ (+ x0 x1) x2)))) sum))
+
+; From benchmarks/real2float/carbonGas.txt (arithmetic)
+(FPCore (v) :name "carbonGas" (let* ((p 3.5e7) (a 0.401) (b 42.7e-6) (t 300) (n 1000)) (! :precision binary64 (- (* (+ p (* a (* (/ n v) (/ n v)))) (- v (* n b))) (* (* 1.3806503e-23 n) t)))))
+
+; From benchmarks/real2float/doppler1.txt (arithmetic)
+(FPCore (u v T) :name "doppler1" (let* ((t1 (! :precision binary64 (+ 331.4 (* 0.6 T))))) (! :precision binary64 (/ (* (- t1) v) (* (+ t1 u) (+ t1 u))))))
+
+; From benchmarks/real2float/doppler2.txt (arithmetic)
+(FPCore (u v T) :name "doppler2" (let* ((t1 (! :precision binary64 (+ 331.4 (* 0.6 T))))) (! :precision binary64 (/ (* (- t1) v) (* (+ t1 u) (+ t1 u))))))
+
+; From benchmarks/real2float/doppler3.txt (arithmetic)
+(FPCore (u v T) :name "doppler3" (let* ((t1 (! :precision binary64 (+ 331.4 (* 0.6 T))))) (! :precision binary64 (/ (* (- t1) v) (* (+ t1 u) (+ t1 u))))))
+
+; From benchmarks/real2float/floudas1.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6) :name "floudas1" (! :precision binary64 (- (- (- (- (- (* (- 25) (* (- x1 2) (- x1 2))) (* (- x2 2) (- x2 2))) (* (- x3 1) (- x3 1))) (* (- x4 4) (- x4 4))) (* (- x5 1) (- x5 1))) (* (- x6 4) (- x6 4)))))
+
+; From benchmarks/real2float/floudas2.txt (arithmetic)
+(FPCore (x1 x2) :name "floudas2" (! :precision binary64 (- (- x1) x2)))
+
+; From benchmarks/real2float/floudas3.txt (arithmetic)
+(FPCore (x1 x2) :name "floudas3" (! :precision binary64 (+ (- (* (- 12) x1) (* 7 x2)) (* x2 x2))))
+
+; From benchmarks/real2float/hartman3.txt (arithmetic)
+(FPCore (x1 x2 x3) :name "hartman3" (let* ((e1 (! :precision binary64 (+ (+ (* 3.0 (* (- x1 0.3689) (- x1 0.3689))) (* 10.0 (* (- x2 0.117) (- x2 0.117)))) (* 30.0 (* (- x3 0.2673) (- x3 0.2673)))))) (e2 (! :precision binary64 (+ (+ (* 0.1 (* (- x1 0.4699) (- x1 0.4699))) (* 10.0 (* (- x2 0.4387) (- x2 0.4387)))) (* 35.0 (* (- x3 0.747) (- x3 0.747)))))) (e3 (! :precision binary64 (+ (+ (* 3.0 (* (- x1 0.1091) (- x1 0.1091))) (* 10.0 (* (- x2 0.8732) (- x2 0.8732)))) (* 30.0 (* (- x3 0.5547) (- x3 0.5547)))))) (e4 (! :precision binary64 (+ (+ (* 0.1 (* (- x1 0.03815) (- x1 0.03815))) (* 10.0 (* (- x2 0.5743) (- x2 0.5743)))) (* 35.0 (* (- x3 0.8828) (- x3 0.8828)))))) (exp1 (! :precision binary64 (exp (- e1)))) (exp2 (! :precision binary64 (exp (- e2)))) (exp3 (! :precision binary64 (exp (- e3)))) (exp4 (! :precision binary64 (exp (- e4))))) (! :precision binary64 (- (+ (+ (+ (* 1.0 exp1) (* 1.2 exp2)) (* 3.0 exp3)) (* 3.2 exp4))))))
+
+; From benchmarks/real2float/hartman6.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6) :name "hartman6" (let* ((e1 (! :precision binary64 (+ (+ (+ (+ (+ (* 10.0 (* (- x1 0.1312) (- x1 0.1312))) (* 3.0 (* (- x2 0.1696) (- x2 0.1696)))) (* 17.0 (* (- x3 0.5569) (- x3 0.5569)))) (* 3.5 (* (- x4 0.0124) (- x4 0.0124)))) (* 1.7 (* (- x5 0.8283) (- x5 0.8283)))) (* 8.0 (* (- x6 0.5886) (- x6 0.5886)))))) (e2 (! :precision binary64 (+ (+ (+ (+ (+ (* 0.05 (* (- x1 0.2329) (- x1 0.2329))) (* 10.0 (* (- x2 0.4135) (- x2 0.4135)))) (* 17.0 (* (- x3 0.8307) (- x3 0.8307)))) (* 0.1 (* (- x4 0.3736) (- x4 0.3736)))) (* 8.0 (* (- x5 0.1004) (- x5 0.1004)))) (* 14.0 (* (- x6 0.9991) (- x6 0.9991)))))) (e3 (! :precision binary64 (+ (+ (+ (+ (+ (* 3.0 (* (- x1 0.2348) (- x1 0.2348))) (* 3.5 (* (- x2 0.1451) (- x2 0.1451)))) (* 1.7 (* (- x3 0.3522) (- x3 0.3522)))) (* 10.0 (* (- x4 0.2883) (- x4 0.2883)))) (* 17.0 (* (- x5 0.3047) (- x5 0.3047)))) (* 8.0 (* (- x6 0.665) (- x6 0.665)))))) (e4 (! :precision binary64 (+ (+ (+ (+ (+ (* 17.0 (* (- x1 0.4047) (- x1 0.4047))) (* 8.0 (* (- x2 0.8828) (- x2 0.8828)))) (* 0.05 (* (- x3 0.8732) (- x3 0.8732)))) (* 10.0 (* (- x4 0.5743) (- x4 0.5743)))) (* 0.1 (* (- x5 0.1091) (- x5 0.1091)))) (* 14.0 (* (- x6 0.0381) (- x6 0.0381)))))) (exp1 (! :precision binary64 (exp (- e1)))) (exp2 (! :precision binary64 (exp (- e2)))) (exp3 (! :precision binary64 (exp (- e3)))) (exp4 (! :precision binary64 (exp (- e4))))) (! :precision binary64 (- (+ (+ (+ (* 1.0 exp1) (* 1.2 exp2)) (* 3.0 exp3)) (* 3.2 exp4))))))
+
+; From benchmarks/real2float/kepler0.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6) :name "kepler0" (! :precision binary64 (+ (- (- (+ (* x2 x5) (* x3 x6)) (* x2 x3)) (* x5 x6)) (* x1 (+ (+ (- (+ (+ (- x1) x2) x3) x4) x5) x6)))))
+
+; From benchmarks/real2float/kepler1.txt (arithmetic)
+(FPCore (x1 x2 x3 x4) :name "kepler1" (! :precision binary64 (- (- (- (- (+ (+ (* (* x1 x4) (- (+ (+ (- x1) x2) x3) x4)) (* x2 (+ (+ (- x1 x2) x3) x4))) (* x3 (+ (- (+ x1 x2) x3) x4))) (* (* x2 x3) x4)) (* x1 x3)) (* x1 x2)) x4)))
+
+; From benchmarks/real2float/kepler2.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6) :name "kepler2" (! :precision binary64 (- (- (- (- (+ (+ (* (* x1 x4) (+ (+ (- (+ (+ (- x1) x2) x3) x4) x5) x6)) (* (* x2 x5) (+ (- (+ (+ (- x1 x2) x3) x4) x5) x6))) (* (* x3 x6) (- (+ (+ (- (+ x1 x2) x3) x4) x5) x6))) (* (* x2 x3) x4)) (* (* x1 x3) x5)) (* (* x1 x2) x6)) (* (* x4 x5) x6))))
+
+; From benchmarks/real2float/predPrey.txt (arithmetic)
+(FPCore (x) :name "predPrey" (let* ((K 1.11)) (! :precision binary64 (/ (* (* 4 x) x) (+ 1 (* (/ x K) (/ x K)))))))
+
+; From benchmarks/real2float/rigidbody1.txt (arithmetic)
+(FPCore (x1 x2 x3) :name "rigid1" (! :precision binary64 (- (- (- (* (- x1) x2) (* (* 2 x2) x3)) x1) x3)))
+
+; From benchmarks/real2float/rigidbody2.txt (arithmetic)
+(FPCore (x1 x2 x3) :name "rigid2" (! :precision binary64 (- (+ (- (+ (* (* (* 2 x1) x2) x3) (* (* 3 x3) x3)) (* (* (* x2 x1) x2) x3)) (* (* 3 x3) x3)) x2)))
+
+; From benchmarks/real2float/sineOrder3.txt (arithmetic)
+(FPCore (z) :name "sineOrder3" (let* ((c1 0.954929658551372) (c2 0.12900613773279798)) (! :precision binary64 (- (* c1 z) (* c2 (* (* z z) z))))))
+
+; From benchmarks/real2float/sineTaylor.txt (arithmetic)
+(FPCore (x) :name "sineTaylor" (! :precision binary64 (- (+ (- x (/ (* (* x x) x) 6.0)) (/ (* (* (* (* x x) x) x) x) 120.0)) (/ (* (* (* (* (* (* x x) x) x) x) x) x) 5040.0))))
+
+; From benchmarks/real2float/sphere.txt (arithmetic)
+(FPCore (x r lat lon) :name "sphere" (let* ((f_lat (! :precision binary64 lat)) (f_lon (! :precision binary64 lon)) (sinLat (! :precision binary64 (sin f_lat))) (cosLon (! :precision binary64 (cos f_lon)))) (! :precision binary64 (+ x (* (* r sinLat) cosLon)))))
+
+; From benchmarks/real2float/verhulst.txt (arithmetic)
+(FPCore (x) :name "verhulst" (! :precision binary64 (/ (* 4 x) (+ 1 (/ x 1.11)))))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_10.txt (arithmetic)
+(FPCore (x) :name "cheb10" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1))) (T4 (! :precision binary64 (- (* (* 2 x) T3) T2))) (T5 (! :precision binary64 (- (* (* 2 x) T4) T3))) (T6 (! :precision binary64 (- (* (* 2 x) T5) T4))) (T7 (! :precision binary64 (- (* (* 2 x) T6) T5))) (T8 (! :precision binary64 (- (* (* 2 x) T7) T6))) (T9 (! :precision binary64 (- (* (* 2 x) T8) T7))) (T10 (! :precision binary64 (- (* (* 2 x) T9) T8)))) T10))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_2.txt (arithmetic)
+(FPCore (x) :name "cheb2" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0)))) T2))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_3.txt (arithmetic)
+(FPCore (x) :name "cheb3" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1)))) T3))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_4.txt (arithmetic)
+(FPCore (x) :name "cheb4" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1))) (T4 (! :precision binary64 (- (* (* 2 x) T3) T2)))) T4))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_5.txt (arithmetic)
+(FPCore (x) :name "cheb5" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1))) (T4 (! :precision binary64 (- (* (* 2 x) T3) T2))) (T5 (! :precision binary64 (- (* (* 2 x) T4) T3)))) T5))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_6.txt (arithmetic)
+(FPCore (x) :name "cheb6" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1))) (T4 (! :precision binary64 (- (* (* 2 x) T3) T2))) (T5 (! :precision binary64 (- (* (* 2 x) T4) T3))) (T6 (! :precision binary64 (- (* (* 2 x) T5) T4)))) T6))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_7.txt (arithmetic)
+(FPCore (x) :name "cheb7" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1))) (T4 (! :precision binary64 (- (* (* 2 x) T3) T2))) (T5 (! :precision binary64 (- (* (* 2 x) T4) T3))) (T6 (! :precision binary64 (- (* (* 2 x) T5) T4))) (T7 (! :precision binary64 (- (* (* 2 x) T6) T5)))) T7))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_8.txt (arithmetic)
+(FPCore (x) :name "cheb8" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1))) (T4 (! :precision binary64 (- (* (* 2 x) T3) T2))) (T5 (! :precision binary64 (- (* (* 2 x) T4) T3))) (T6 (! :precision binary64 (- (* (* 2 x) T5) T4))) (T7 (! :precision binary64 (- (* (* 2 x) T6) T5))) (T8 (! :precision binary64 (- (* (* 2 x) T7) T6)))) T8))
+
+; From benchmarks/toplas/FPTaylor/extra/cheb_9.txt (arithmetic)
+(FPCore (x) :name "cheb9" (let* ((T0 (! :precision binary64 1)) (T1 (! :precision binary64 x)) (T2 (! :precision binary64 (- (* (* 2 x) T1) T0))) (T3 (! :precision binary64 (- (* (* 2 x) T2) T1))) (T4 (! :precision binary64 (- (* (* 2 x) T3) T2))) (T5 (! :precision binary64 (- (* (* 2 x) T4) T3))) (T6 (! :precision binary64 (- (* (* 2 x) T5) T4))) (T7 (! :precision binary64 (- (* (* 2 x) T6) T5))) (T8 (! :precision binary64 (- (* (* 2 x) T7) T6))) (T9 (! :precision binary64 (- (* (* 2 x) T8) T7)))) T9))
+
+; From benchmarks/toplas/FPTaylor/extra/legendre_10.txt (arithmetic)
+(FPCore (x) :name "legendre10" (let* ((P0 (! :precision binary64 1)) (P1 (! :precision binary64 x)) (P2 (! :precision binary64 (/ (- (* (* 3 x) P1) P0) 2))) (P3 (! :precision binary64 (/ (- (* (* 5 x) P2) (* 2 P1)) 3))) (P4 (! :precision binary64 (/ (- (* (* 7 x) P3) (* 3 P2)) 4))) (P5 (! :precision binary64 (/ (- (* (* 9 x) P4) (* 4 P3)) 5))) (P6 (! :precision binary64 (/ (- (* (* 11 x) P5) (* 5 P4)) 6))) (P7 (! :precision binary64 (/ (- (* (* 13 x) P6) (* 6 P5)) 7))) (P8 (! :precision binary64 (/ (- (* (* 15 x) P7) (* 7 P6)) 8))) (P9 (! :precision binary64 (/ (- (* (* 17 x) P8) (* 8 P7)) 9))) (P10 (! :precision binary64 (/ (- (* (* 19 x) P9) (* 9 P8)) 10)))) P10))
+
+; From benchmarks/toplas/FPTaylor/extra/legendre_5.txt (arithmetic)
+(FPCore (x) :name "legendre5" (let* ((P0 (! :precision binary64 1)) (P1 (! :precision binary64 x)) (P2 (! :precision binary64 (/ (- (* (* 3 x) P1) P0) 2))) (P3 (! :precision binary64 (/ (- (* (* 5 x) P2) (* 2 P1)) 3))) (P4 (! :precision binary64 (/ (- (* (* 7 x) P3) (* 3 P2)) 4))) (P5 (! :precision binary64 (/ (- (* (* 9 x) P4) (* 4 P3)) 5)))) P5))
+
+; From benchmarks/toplas/FPTaylor/extra/legendre_6.txt (arithmetic)
+(FPCore (x) :name "legendre6" (let* ((P0 (! :precision binary64 1)) (P1 (! :precision binary64 x)) (P2 (! :precision binary64 (/ (- (* (* 3 x) P1) P0) 2))) (P3 (! :precision binary64 (/ (- (* (* 5 x) P2) (* 2 P1)) 3))) (P4 (! :precision binary64 (/ (- (* (* 7 x) P3) (* 3 P2)) 4))) (P5 (! :precision binary64 (/ (- (* (* 9 x) P4) (* 4 P3)) 5))) (P6 (! :precision binary64 (/ (- (* (* 11 x) P5) (* 5 P4)) 6)))) P6))
+
+; From benchmarks/toplas/FPTaylor/extra/legendre_7.txt (arithmetic)
+(FPCore (x) :name "legendre7" (let* ((P0 (! :precision binary64 1)) (P1 (! :precision binary64 x)) (P2 (! :precision binary64 (/ (- (* (* 3 x) P1) P0) 2))) (P3 (! :precision binary64 (/ (- (* (* 5 x) P2) (* 2 P1)) 3))) (P4 (! :precision binary64 (/ (- (* (* 7 x) P3) (* 3 P2)) 4))) (P5 (! :precision binary64 (/ (- (* (* 9 x) P4) (* 4 P3)) 5))) (P6 (! :precision binary64 (/ (- (* (* 11 x) P5) (* 5 P4)) 6))) (P7 (! :precision binary64 (/ (- (* (* 13 x) P6) (* 6 P5)) 7)))) P7))
+
+; From benchmarks/toplas/FPTaylor/extra/legendre_8.txt (arithmetic)
+(FPCore (x) :name "legendre8" (let* ((P0 (! :precision binary64 1)) (P1 (! :precision binary64 x)) (P2 (! :precision binary64 (/ (- (* (* 3 x) P1) P0) 2))) (P3 (! :precision binary64 (/ (- (* (* 5 x) P2) (* 2 P1)) 3))) (P4 (! :precision binary64 (/ (- (* (* 7 x) P3) (* 3 P2)) 4))) (P5 (! :precision binary64 (/ (- (* (* 9 x) P4) (* 4 P3)) 5))) (P6 (! :precision binary64 (/ (- (* (* 11 x) P5) (* 5 P4)) 6))) (P7 (! :precision binary64 (/ (- (* (* 13 x) P6) (* 6 P5)) 7))) (P8 (! :precision binary64 (/ (- (* (* 15 x) P7) (* 7 P6)) 8)))) P8))
+
+; From benchmarks/toplas/FPTaylor/extra/legendre_9.txt (arithmetic)
+(FPCore (x) :name "legendre9" (let* ((P0 (! :precision binary64 1)) (P1 (! :precision binary64 x)) (P2 (! :precision binary64 (/ (- (* (* 3 x) P1) P0) 2))) (P3 (! :precision binary64 (/ (- (* (* 5 x) P2) (* 2 P1)) 3))) (P4 (! :precision binary64 (/ (- (* (* 7 x) P3) (* 3 P2)) 4))) (P5 (! :precision binary64 (/ (- (* (* 9 x) P4) (* 4 P3)) 5))) (P6 (! :precision binary64 (/ (- (* (* 11 x) P5) (* 5 P4)) 6))) (P7 (! :precision binary64 (/ (- (* (* 13 x) P6) (* 6 P5)) 7))) (P8 (! :precision binary64 (/ (- (* (* 15 x) P7) (* 7 P6)) 8))) (P9 (! :precision binary64 (/ (- (* (* 17 x) P8) (* 8 P7)) 9)))) P9))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_10.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6 x7 x8 x9 x10) :name "trid10" (! :precision binary64 (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1))) (* x4 x3)) (* (- x4 1) (- x4 1))) (* x5 x4)) (* (- x5 1) (- x5 1))) (* x6 x5)) (* (- x6 1) (- x6 1))) (* x7 x6)) (* (- x7 1) (- x7 1))) (* x8 x7)) (* (- x8 1) (- x8 1))) (* x9 x8)) (* (- x9 1) (- x9 1))) (* x10 x9)) (* (- x10 1) (- x10 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_2.txt (arithmetic)
+(FPCore (x1 x2) :name "trid2" (! :precision binary64 (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_3.txt (arithmetic)
+(FPCore (x1 x2 x3) :name "trid3" (! :precision binary64 (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_4.txt (arithmetic)
+(FPCore (x1 x2 x3 x4) :name "trid4" (! :precision binary64 (- (+ (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1))) (* x4 x3)) (* (- x4 1) (- x4 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_5.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5) :name "trid5" (! :precision binary64 (- (+ (- (+ (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1))) (* x4 x3)) (* (- x4 1) (- x4 1))) (* x5 x4)) (* (- x5 1) (- x5 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_6.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6) :name "trid6" (! :precision binary64 (- (+ (- (+ (- (+ (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1))) (* x4 x3)) (* (- x4 1) (- x4 1))) (* x5 x4)) (* (- x5 1) (- x5 1))) (* x6 x5)) (* (- x6 1) (- x6 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_7.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6 x7) :name "trid7" (! :precision binary64 (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1))) (* x4 x3)) (* (- x4 1) (- x4 1))) (* x5 x4)) (* (- x5 1) (- x5 1))) (* x6 x5)) (* (- x6 1) (- x6 1))) (* x7 x6)) (* (- x7 1) (- x7 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_8.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6 x7 x8) :name "trid8" (! :precision binary64 (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1))) (* x4 x3)) (* (- x4 1) (- x4 1))) (* x5 x4)) (* (- x5 1) (- x5 1))) (* x6 x5)) (* (- x6 1) (- x6 1))) (* x7 x6)) (* (- x7 1) (- x7 1))) (* x8 x7)) (* (- x8 1) (- x8 1)))))
+
+; From benchmarks/toplas/FPTaylor/extra/trid_9.txt (arithmetic)
+(FPCore (x1 x2 x3 x4 x5 x6 x7 x8 x9) :name "trid9" (! :precision binary64 (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (- (+ (* (- x1 1) (- x1 1)) (* x2 x1)) (* (- x2 1) (- x2 1))) (* x3 x2)) (* (- x3 1) (- x3 1))) (* x4 x3)) (* (- x4 1) (- x4 1))) (* x5 x4)) (* (- x5 1) (- x5 1))) (* x6 x5)) (* (- x6 1) (- x6 1))) (* x7 x6)) (* (- x7 1) (- x7 1))) (* x8 x7)) (* (- x8 1) (- x8 1))) (* x9 x8)) (* (- x9 1) (- x9 1)))))
+
+; From benchmarks/toplas/FPTaylor/himmilbeau.txt (arithmetic)
+(FPCore (x1 x2) :name "himmilbeau" (! :precision binary64 (+ (* (- (+ (* x1 x1) x2) 11) (- (+ (* x1 x1) x2) 11)) (* (- (+ x1 (* x2 x2)) 7) (- (+ x1 (* x2 x2)) 7)))))
+
+; From benchmarks/toplas/FPTaylor/t_div_t1.txt (arithmetic)
+(FPCore (t) :name "t_div_t1" (! :precision binary64 (/ t (+ t 1))))
+
+; From experiments/abs_min_max/abs.txt (arithmetic)
+(FPCore (x) :name "abs_x" (! :precision binary32 (fabs x)))
+
+; From experiments/abs_min_max/abs.txt (arithmetic)
+(FPCore (y) :name "abs_y" (! :precision binary32 (fabs y)))
+
+; From experiments/abs_min_max/abs.txt (arithmetic)
+(FPCore (x y) :name "abs_x_y" (! :precision binary32 (fabs (+ x y))))
+
+; From experiments/conditionals/smart-root1.txt (arithmetic)
+(FPCore (a b c) :name "s" (let* ((discr (! :precision binary64 (- (* b b) (* (* a c) 4.0))))) (! :precision binary64 (sqrt discr))))
+
+; From experiments/conditionals/test.txt (arithmetic)
+(FPCore (x) :name "e1" (let* ((c 0.09651229728906250000)) (! :precision binary64 (* c x))))
+
+; From experiments/conditionals/test2.txt (arithmetic)
+(FPCore (b) :name "else" (! :precision binary64 (/ b 0.5)))
+
+; From experiments/conditionals/test2_else.txt (arithmetic)
+(FPCore (b) :name "res" (! :precision binary64 (/ b 0.5)))
+
+; From experiments/conditionals/test2_then.txt (arithmetic)
+(FPCore (a b) :name "res" (! :precision binary64 (/ b (+ (- b a) 0.5))))
+
+; From experiments/controllers/pid1.txt (arithmetic)
+(FPCore (c m) :name "r" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (eold 0) (i0 0) (e (! :precision binary32 (- c m))) (p (! :precision binary32 (* kp e))) (i (! :precision binary32 (+ i0 (* (* ki dt) e)))) (d (! :precision binary32 (* (* kd invdt) (- e eold))))) (! :precision binary32 (+ (+ p i) d))))
+
+; From experiments/controllers/pid1_iters.txt (arithmetic)
+(FPCore (c m) :name "pid1_iter1" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (eold 0) (i0 0) (e_1 (! :precision binary32 (- c m))) (p_1 (! :precision binary32 (* kp e_1))) (i_1 (! :precision binary32 (+ i0 (* (* ki dt) e_1)))) (d_1 (! :precision binary32 (* (* kd invdt) (- e_1 eold)))) (r_1 (! :precision binary32 (+ (+ p_1 i_1) d_1))) (m_1 (! :precision binary32 (+ m (* 0.01 r_1))))) m_1))
+
+; From experiments/controllers/pid1_iters.txt (arithmetic)
+(FPCore (c m) :name "pid1_iter2" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (eold 0) (i0 0) (e_1 (! :precision binary32 (- c m))) (p_1 (! :precision binary32 (* kp e_1))) (i_1 (! :precision binary32 (+ i0 (* (* ki dt) e_1)))) (d_1 (! :precision binary32 (* (* kd invdt) (- e_1 eold)))) (r_1 (! :precision binary32 (+ (+ p_1 i_1) d_1))) (m_1 (! :precision binary32 (+ m (* 0.01 r_1)))) (e_2 (! :precision binary32 (- c m_1))) (p_2 (! :precision binary32 (* kp e_2))) (i_2 (! :precision binary32 (+ i_1 (* (* ki dt) e_2)))) (d_2 (! :precision binary32 (* (* kd invdt) (- e_2 e_1)))) (r_2 (! :precision binary32 (+ (+ p_2 i_2) d_2))) (m_2 (! :precision binary32 (+ m_1 (* 0.01 r_2))))) m_2))
+
+; From experiments/controllers/pid1_iters.txt (arithmetic)
+(FPCore (c m) :name "pid1_iter3" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (eold 0) (i0 0) (e_1 (! :precision binary32 (- c m))) (p_1 (! :precision binary32 (* kp e_1))) (i_1 (! :precision binary32 (+ i0 (* (* ki dt) e_1)))) (d_1 (! :precision binary32 (* (* kd invdt) (- e_1 eold)))) (r_1 (! :precision binary32 (+ (+ p_1 i_1) d_1))) (m_1 (! :precision binary32 (+ m (* 0.01 r_1)))) (e_2 (! :precision binary32 (- c m_1))) (p_2 (! :precision binary32 (* kp e_2))) (i_2 (! :precision binary32 (+ i_1 (* (* ki dt) e_2)))) (d_2 (! :precision binary32 (* (* kd invdt) (- e_2 e_1)))) (r_2 (! :precision binary32 (+ (+ p_2 i_2) d_2))) (m_2 (! :precision binary32 (+ m_1 (* 0.01 r_2)))) (e_3 (! :precision binary32 (- c m_2))) (p_3 (! :precision binary32 (* kp e_3))) (i_3 (! :precision binary32 (+ i_2 (* (* ki dt) e_3)))) (d_3 (! :precision binary32 (* (* kd invdt) (- e_3 e_2)))) (r_3 (! :precision binary32 (+ (+ p_3 i_3) d_3))) (m_3 (! :precision binary32 (+ m_2 (* 0.01 r_3))))) m_3))
+
+; From experiments/controllers/pid2.txt (arithmetic)
+(FPCore (c m) :name "r" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (i0 0) (eold 0) (c1 (! :precision binary32 (+ kp (* kd invdt)))) (c2 (! :precision binary32 (* ki dt))) (c3 (! :precision binary32 (* kd invdt))) (e (! :precision binary32 (- c m))) (i (! :precision binary32 (+ i0 (* c2 e)))) (R (! :precision binary32 (- (* c1 e) (* c3 eold))))) (! :precision binary32 (+ R i))))
+
+; From experiments/controllers/pid2_iters.txt (arithmetic)
+(FPCore (c m) :name "pid2_iter1" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (i0 0) (eold 0) (c1 (+ kp (* kd invdt))) (c2 (* ki dt)) (c3 (* kd invdt)) (e_1 (! :precision binary32 (- c m))) (i_1 (! :precision binary32 (+ i0 (* c2 e_1)))) (R_1 (! :precision binary32 (- (* c1 e_1) (* c3 eold)))) (r_1 (! :precision binary32 (+ R_1 i_1))) (m_1 (! :precision binary32 (+ m (* 0.01 r_1))))) m_1))
+
+; From experiments/controllers/pid2_iters.txt (arithmetic)
+(FPCore (c m) :name "pid2_iter2" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (i0 0) (eold 0) (c1 (+ kp (* kd invdt))) (c2 (* ki dt)) (c3 (* kd invdt)) (e_1 (! :precision binary32 (- c m))) (i_1 (! :precision binary32 (+ i0 (* c2 e_1)))) (R_1 (! :precision binary32 (- (* c1 e_1) (* c3 eold)))) (r_1 (! :precision binary32 (+ R_1 i_1))) (m_1 (! :precision binary32 (+ m (* 0.01 r_1)))) (e_2 (! :precision binary32 (- c m_1))) (i_2 (! :precision binary32 (+ i_1 (* c2 e_2)))) (R_2 (! :precision binary32 (- (* c1 e_2) (* c3 e_1)))) (r_2 (! :precision binary32 (+ R_2 i_2))) (m_2 (! :precision binary32 (+ m_1 (* 0.01 r_2))))) m_2))
+
+; From experiments/controllers/pid2_iters.txt (arithmetic)
+(FPCore (c m) :name "pid2_iter3" (let* ((kp 9.4514) (ki 0.69006) (kd 2.8454) (invdt 5.0) (dt 0.2) (i0 0) (eold 0) (c1 (+ kp (* kd invdt))) (c2 (* ki dt)) (c3 (* kd invdt)) (e_1 (! :precision binary32 (- c m))) (i_1 (! :precision binary32 (+ i0 (* c2 e_1)))) (R_1 (! :precision binary32 (- (* c1 e_1) (* c3 eold)))) (r_1 (! :precision binary32 (+ R_1 i_1))) (m_1 (! :precision binary32 (+ m (* 0.01 r_1)))) (e_2 (! :precision binary32 (- c m_1))) (i_2 (! :precision binary32 (+ i_1 (* c2 e_2)))) (R_2 (! :precision binary32 (- (* c1 e_2) (* c3 e_1)))) (r_2 (! :precision binary32 (+ R_2 i_2))) (m_2 (! :precision binary32 (+ m_1 (* 0.01 r_2)))) (e_3 (! :precision binary32 (- c m_2))) (i_3 (! :precision binary32 (+ i_2 (* c2 e_3)))) (R_3 (! :precision binary32 (- (* c1 e_3) (* c3 e_2)))) (r_3 (! :precision binary32 (+ R_3 i_3))) (m_3 (! :precision binary32 (+ m_2 (* 0.01 r_3))))) m_3))
+
+; From experiments/herbie/exp1x_log.txt (arithmetic)
+(FPCore (x) :name "exp1x_log" (let* ((f (! :precision binary32 x)) (e (! :precision binary32 (exp f))) (l (! :precision binary32 (log e))) (r (! :precision binary32 (/ (- e 1) l)))) r))
+
+; From experiments/herbie/hypot64.txt (arithmetic)
+(FPCore (x1 x2) :name "hypot64" (let* ((r (! :precision binary64 (sqrt (+ (* x1 x1) (* x2 x2)))))) r))
+
+; From experiments/herbie/jet32.txt (arithmetic)
+(FPCore (x1 x2) :name "jet32" (let* ((t (! :precision binary32 (- (+ (* (* 3 x1) x1) (* 2 x2)) x1))) (r (! :precision binary32 (+ x1 (+ (+ (+ (+ (* (+ (* (* (* 2 x1) (/ t (+ (* x1 x1) 1))) (- (/ t (+ (* x1 x1) 1)) 3)) (* (* x1 x1) (- (* 4 (/ t (+ (* x1 x1) 1))) 6))) (+ (* x1 x1) 1)) (* (* (* 3 x1) x1) (/ t (+ (* x1 x1) 1)))) (* (* x1 x1) x1)) x1) (* 3 (/ (- (+ (* (* 3 x1) x1) (* 2 x2)) x1) (+ (* x1 x1) 1)))))))) r))
+
+; From experiments/herbie/jet64.txt (arithmetic)
+(FPCore (x1 x2) :name "jet64" (let* ((t (! :precision binary64 (- (+ (* (* 3 x1) x1) (* 2 x2)) x1))) (r (! :precision binary64 (+ x1 (+ (+ (+ (+ (* (+ (* (* (* 2 x1) (/ t (+ (* x1 x1) 1))) (- (/ t (+ (* x1 x1) 1)) 3)) (* (* x1 x1) (- (* 4 (/ t (+ (* x1 x1) 1))) 6))) (+ (* x1 x1) 1)) (* (* (* 3 x1) x1) (/ t (+ (* x1 x1) 1)))) (* (* x1 x1) x1)) x1) (* 3 (/ (- (+ (* (* 3 x1) x1) (* 2 x2)) x1) (+ (* x1 x1) 1)))))))) r))
+
+; From experiments/herbie/sine3_32.txt (arithmetic)
+(FPCore (z) :name "sineOrder3" (! :precision binary32 (- (* 0.954929658551372 z) (* 0.12900613773279798 (* (* z z) z)))))
+
+; From experiments/herbie/sqroot32.txt (arithmetic)
+(FPCore (y) :name "sqroot" (! :precision binary32 (- (+ (- (+ 1.0 (* 0.5 y)) (* (* 0.125 y) y)) (* (* (* 0.0625 y) y) y)) (* (* (* (* 0.0390625 y) y) y) y))))
+
+; From experiments/herbie/sqroot_details.txt (arithmetic)
+(FPCore (y) :name "r1" (let* ((t1 (! :precision binary32 (* 0.5 y)))) t1))
+
+; From experiments/herbie/sqrt1.txt (arithmetic)
+(FPCore (x) :name "sqrt1" (let* ((r1 (! :precision binary32 (sqrt (+ x 2))))) r1))
+
+; From experiments/herbie/sqrt_add.txt (arithmetic)
+(FPCore (x) :name "sqrt_add" (let* ((r (! :precision binary32 (/ 1 (+ (sqrt (+ x 1)) (sqrt x)))))) r))
+
+; From experiments/herbie/sqrt_sub.txt (arithmetic)
+(FPCore (x) :name "sqrt_sub" (let* ((r1 (! :precision binary32 (sqrt (+ x 1)))) (r2 (! :precision binary32 (sqrt x))) (r (- r1 r2))) r))
+
+; From experiments/herbie/sqrt_sub11.txt (arithmetic)
+(FPCore (x) :name "sqrt_sub11" (let* ((r1 (! :precision binary32 (sqrt (+ x 1.1)))) (r2 (! :precision binary32 (sqrt x))) (r (! :precision binary32 (- r1 r2)))) r))
+
+; From experiments/herbie/sub_rat.txt (arithmetic)
+(FPCore (x) :name "ex0" (! :precision binary64 (- (/ 1.0 x) (/ 1.0 (+ x 1.0)))))
+
+; From experiments/herbie/sub_rat.txt (arithmetic)
+(FPCore (x) :name "ex1" (! :precision binary64 (/ (- 1.0 0.0) (* x (+ x 1.0)))))
+
+; From experiments/micro/add11.txt (arithmetic)
+(FPCore (x) :name "add11" (let* ((r (! :precision binary32 (+ x 1.1)))) r))
+
+; From experiments/micro/linear.txt (arithmetic)
+(FPCore (x0 x1 x2 x3 x4) :name "y0" (! :precision binary64 (+ (+ (+ (+ (* (- 0.793176) x0) (* 0.154365 x1)) (* (- 0.377883) x2)) (* (- 0.360608) x3)) (* (- 0.142123) x4))))
+
+; From experiments/micro/sub_sub.txt (arithmetic)
+(FPCore (h) :name "sub_sub" (let* ((w (! :precision binary32 (- 1 h))) (r (! :precision binary32 (- (- 1 w) h)))) r))
+
+; From experiments/mini/sub.txt (arithmetic)
+(FPCore (x) :name "sub" (! :precision binary32 (- x (* 1.5 x))))
+
+; From experiments/mini/sub_sub.txt (arithmetic)
+(FPCore (x y) :name "e_add32" (! :precision binary32 (+ x y)))
+
+; From experiments/mini/sub_sub.txt (arithmetic)
+(FPCore (x y) :name "e_add64" (! :precision binary64 (+ x y)))
+
+; From experiments/mini/sub_sub.txt (arithmetic)
+(FPCore (x y) :name "e_sub_add32" (! :precision binary32 (- x (+ x y))))
+
+; From experiments/mini/var.txt (arithmetic)
+(FPCore (x) :name "e1" (! :precision binary32 x))
+
+; From experiments/mini/var.txt (arithmetic)
+(FPCore (x) :name "e2" (! :precision binary64 x))
+
+; From experiments/pown/pow10.txt (arithmetic)
+(FPCore (x) :name "pow10_iter" (! :precision binary32 (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x)))
+
+; From experiments/pown/pow10.txt (arithmetic)
+(FPCore (x) :name "pow10_sqr" (let* ((x2 (! :precision binary32 (* x x))) (x4 (! :precision binary32 (* x2 x2)))) (! :precision binary32 (* (* x4 x) (* x4 x)))))
+
+; From experiments/pown/pow10.txt (arithmetic)
+(FPCore (x) :name "pow10_sqr2" (let* ((x2 (! :precision binary32 (* x x))) (x4 (! :precision binary32 (* x2 x2))) (x8 (! :precision binary32 (* x4 x4)))) (! :precision binary32 (* x8 x2))))
+
+; From experiments/pown/pow4.txt (arithmetic)
+(FPCore (x) :name "pow4_iter" (! :precision binary32 (* (* (* x x) x) x)))
+
+; From experiments/pown/pow4.txt (arithmetic)
+(FPCore (x) :name "pow4_sqr" (let* ((x2 (! :precision binary32 (* x x)))) (! :precision binary32 (* x2 x2))))
+
+; From experiments/pown/pow5.txt (arithmetic)
+(FPCore (x) :name "pow5_iter" (! :precision binary32 (* (* (* (* x x) x) x) x)))
+
+; From experiments/pown/pow5.txt (arithmetic)
+(FPCore (x) :name "pow5_sqr" (let* ((x2 (! :precision binary32 (* x x)))) (! :precision binary32 (* (* x2 x2) x))))
+
+; From experiments/pown/pow6.txt (arithmetic)
+(FPCore (x) :name "pow6_iter" (! :precision binary32 (* (* (* (* (* x x) x) x) x) x)))
+
+; From experiments/pown/pow6.txt (arithmetic)
+(FPCore (x) :name "pow6_sqr" (let* ((x2 (! :precision binary32 (* x x)))) (! :precision binary32 (* (* x2 x) (* x2 x)))))
+
+; From experiments/pown/pow6.txt (arithmetic)
+(FPCore (x) :name "pow6_sqr2" (let* ((x2 (! :precision binary32 (* x x))) (x4 (! :precision binary32 (* x2 x2)))) (! :precision binary32 (* x4 x2))))
+
+; From experiments/pown/pow7.txt (arithmetic)
+(FPCore (x) :name "pow7_iter" (! :precision binary32 (* (* (* (* (* (* x x) x) x) x) x) x)))
+
+; From experiments/pown/pow7.txt (arithmetic)
+(FPCore (x) :name "pow7_sqr" (let* ((x2 (! :precision binary32 (* x x)))) (! :precision binary32 (* (* (* x2 x) (* x2 x)) x))))
+
+; From experiments/pown/pow7.txt (arithmetic)
+(FPCore (x) :name "pow7_sqr2" (let* ((x2 (! :precision binary32 (* x x))) (x4 (! :precision binary32 (* x2 x2)))) (! :precision binary32 (* (* x4 x2) x))))
+
+; From experiments/pown/pow7.txt (arithmetic)
+(FPCore (x) :name "pow7_div" (let* ((x2 (! :precision binary32 (* x x))) (x4 (! :precision binary32 (* x2 x2)))) (! :precision binary32 (/ (* x4 x4) x))))
+
+; From experiments/pown/pow8.txt (arithmetic)
+(FPCore (x) :name "pow8_iter" (! :precision binary32 (* (* (* (* (* (* (* x x) x) x) x) x) x) x)))
+
+; From experiments/pown/pow8.txt (arithmetic)
+(FPCore (x) :name "pow8_sqr" (let* ((x2 (! :precision binary32 (* x x))) (x4 (! :precision binary32 (* x2 x2))) (x8 (! :precision binary32 (* x4 x4)))) (! :precision binary32 x8)))
+
+; From experiments/pown/pow9.txt (arithmetic)
+(FPCore (x) :name "pow9_iter" (! :precision binary32 (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x)))
+
+; From experiments/pown/pow9.txt (arithmetic)
+(FPCore (x) :name "pow9_sqr" (let* ((x2 (! :precision binary32 (* x x))) (x4 (! :precision binary32 (* x2 x2))) (x8 (! :precision binary32 (* x4 x4)))) (! :precision binary32 (* x8 x))))
+
+; From experiments/sine3/sine3_32.txt (arithmetic)
+(FPCore (z) :name "e3" (let* ((r1 (! :precision binary32 (* 0.954929658551372 z))) (r2 (! :precision binary32 (* 0.12900613773279798 (* (* z z) z)))) (r3 (! :precision binary32 (- r1 r2)))) r3))
+
+; From experiments/sv-comp/sine.txt (arithmetic)
+(FPCore (x) :name "sine" (let* ((result (! :precision binary32 (+ (+ (- x (/ (* (* x x) x) 6.0)) (/ (* (* (* (* x x) x) x) x) 120.0)) (/ (* (* (* (* (* (* x x) x) x) x) x) x) 5040.0))))) result))
+
+; From experiments/tests/div_by_zero.txt (arithmetic)
+(FPCore (x y) :name "div_by_zero" (! :precision binary64 (+ (/ 1 (+ (* x x) (* y y))) x)))
+
+; From experiments/tests/ex1.txt (arithmetic)
+(FPCore (x0 x1) :name "res" (let* ((f (! :precision binary64 (- x0 x1))) (g (! :precision binary64 (* x0 x1))) (o (! :precision binary64 (/ f g)))) o))
+
+; From experiments/tests/rel.txt (arithmetic)
+(FPCore (x) :name "e" (! :precision binary64 (+ x 1)))
+
+; From experiments/tests/sine.txt (arithmetic)
+(FPCore (x) :name "sine" (! :precision binary64 (- x (/ (* (* x x) x) 6))))
+
+; From experiments/tests/sqrt_precisa.txt (arithmetic)
+(FPCore (r_Y) :name "sqroot2" (! :precision binary64 (+ 1 (- (* 0.5 r_Y) (+ (* 0.125 (* r_Y r_Y)) (- (* 0.0625 (* r_Y (* r_Y r_Y))) (* 0.0390625 (* r_Y (* r_Y (* r_Y r_Y))))))))))
+
+; From experiments/tests/t_div_t1_32.txt (arithmetic)
+(FPCore (t) :name "e" (! :precision binary32 (/ t (+ t 1))))
+
+; From experiments/trans/rhumbDistance.txt (arithmetic)
+(FPCore (lat1 lat2 lon1 lon2) :name "distanceRadians" (let* ((pi 3.14159265358979323846) (dLat (! :precision binary64 (- lat2 lat1))) (dLon (! :precision binary64 (- lon2 lon1))) (t2 (! :precision binary64 (+ (/ lat2 2.0) (/ pi 4.0)))) (t1 (! :precision binary64 (+ (/ lat1 2.0) (/ pi 4.0)))) (tan2 (! :precision binary64 (tan t2))) (tan1 (! :precision binary64 (tan t1))) (d21 (! :precision binary64 (/ tan2 tan1))) (dPhi (! :precision binary64 (log d21))) (q (! :precision binary64 (/ dLat dPhi)))) (! :precision binary64 (sqrt (+ (* dLat dLat) (* (* q q) (* dLon dLon)))))))
+
+; From experiments/trans/sineOrder3_approx.txt (arithmetic)
+(FPCore (z) :name "approx" (fabs (- (- (* 0.954929658551372 z) (* 0.12900613773279798 (* (* z z) z))) (sin z))))
+
+; From scripts/plot/examples/basic.txt (arithmetic)
+(FPCore (x) :name "prod3" (! :precision binary64 (* 3 x)))
+
+; From scripts/plot/examples/exp1x_32.txt (arithmetic)
+(FPCore (x) :name "exp1x_32" (! :precision binary32 (/ (- (exp x) 1) x)))
+
+; From scripts/plot/examples/horner50.txt (arithmetic)
+(FPCore (x) :name "horner50" (let* ((S_49 (! :precision binary64 (+ (- 2.9317635730081593) (* x (- 7.562341364073307))))) (S_48 (! :precision binary64 (+ 0.6786381338505123 (* x S_49)))) (S_47 (! :precision binary64 (+ (- 3.862367169567193) (* x S_48)))) (S_46 (! :precision binary64 (+ 1.4232977565769573 (* x S_47)))) (S_45 (! :precision binary64 (+ (- 6.642682647964355) (* x S_46)))) (S_44 (! :precision binary64 (+ 2.8349858660714577 (* x S_45)))) (S_43 (! :precision binary64 (+ 3.852132588980705 (* x S_44)))) (S_42 (! :precision binary64 (+ 6.384220290117742 (* x S_43)))) (S_41 (! :precision binary64 (+ (- 1.5494553839182839) (* x S_42)))) (S_40 (! :precision binary64 (+ 4.7382732486172685 (* x S_41)))) (S_39 (! :precision binary64 (+ 8.034225729830887 (* x S_40)))) (S_38 (! :precision binary64 (+ 5.00776604777432 (* x S_39)))) (S_37 (! :precision binary64 (+ (- 0.19131942380092326) (* x S_38)))) (S_36 (! :precision binary64 (+ (- 6.23850970237662) (* x S_37)))) (S_35 (! :precision binary64 (+ 4.097003512869042 (* x S_36)))) (S_34 (! :precision binary64 (+ 5.892175774120966 (* x S_35)))) (S_33 (! :precision binary64 (+ 6.834006441817074 (* x S_34)))) (S_32 (! :precision binary64 (+ 9.402129649950563 (* x S_33)))) (S_31 (! :precision binary64 (+ 3.006138751461698 (* x S_32)))) (S_30 (! :precision binary64 (+ (- 6.122084572662578) (* x S_31)))) (S_29 (! :precision binary64 (+ (- 4.225861961485093) (* x S_30)))) (S_28 (! :precision binary64 (+ 1.5729427701017134 (* x S_29)))) (S_27 (! :precision binary64 (+ (- 3.0139372878405464) (* x S_28)))) (S_26 (! :precision binary64 (+ (- 1.6829290476795293) (* x S_27)))) (S_25 (! :precision binary64 (+ (- 7.3039671152090735) (* x S_26)))) (S_24 (! :precision binary64 (+ (- 7.797892480706519) (* x S_25)))) (S_23 (! :precision binary64 (+ (- 0.646341490644355) (* x S_24)))) (S_22 (! :precision binary64 (+ (- 2.7675487182650134) (* x S_23)))) (S_21 (! :precision binary64 (+ 7.293495195228257 (* x S_22)))) (S_20 (! :precision binary64 (+ (- 6.260886460359267) (* x S_21)))) (S_19 (! :precision binary64 (+ 1.5561234326500895 (* x S_20)))) (S_18 (! :precision binary64 (+ (- 8.971217390001751) (* x S_19)))) (S_17 (! :precision binary64 (+ (- 3.815257747566694) (* x S_18)))) (S_16 (! :precision binary64 (+ (- 5.574773524204946) (* x S_17)))) (S_15 (! :precision binary64 (+ 8.825901076722815 (* x S_16)))) (S_14 (! :precision binary64 (+ 8.673618185281676 (* x S_15)))) (S_13 (! :precision binary64 (+ 3.6465138292787707 (* x S_14)))) (S_12 (! :precision binary64 (+ 7.78239877173932 (* x S_13)))) (S_11 (! :precision binary64 (+ 3.258494700722533 (* x S_12)))) (S_10 (! :precision binary64 (+ (- 0.05523753938020448) (* x S_11)))) (S_9 (! :precision binary64 (+ (- 1.7533715713320888) (* x S_10)))) (S_8 (! :precision binary64 (+ (- 3.1250265542394136) (* x S_9)))) (S_7 (! :precision binary64 (+ (- 7.310302781167706) (* x S_8)))) (S_6 (! :precision binary64 (+ 6.3103051029617845 (* x S_7)))) (S_5 (! :precision binary64 (+ 0.2483594552085382 (* x S_6)))) (S_4 (! :precision binary64 (+ (- 3.2489486051475414) (* x S_5)))) (S_3 (! :precision binary64 (+ 0.1689319669581124 (* x S_4)))) (S_2 (! :precision binary64 (+ 6.851966331769773 (* x S_3)))) (S_1 (! :precision binary64 (+ (- 6.651712771325284) (* x S_2))))) (! :precision binary64 (+ (- 4.42023746986727) (* x S_1)))))
+
+; From scripts/plot/examples/poly50.txt (arithmetic)
+(FPCore (x) :name "poly50" (let* ((S_50 (! :precision binary64 (* (- 7.562341364073307) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_49 (! :precision binary64 (* (- 2.9317635730081593) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_48 (! :precision binary64 (* 0.6786381338505123 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_47 (! :precision binary64 (* (- 3.862367169567193) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_46 (! :precision binary64 (* 1.4232977565769573 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_45 (! :precision binary64 (* (- 6.642682647964355) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_44 (! :precision binary64 (* 2.8349858660714577 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_43 (! :precision binary64 (* 3.852132588980705 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_42 (! :precision binary64 (* 6.384220290117742 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_41 (! :precision binary64 (* (- 1.5494553839182839) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_40 (! :precision binary64 (* 4.7382732486172685 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_39 (! :precision binary64 (* 8.034225729830887 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_38 (! :precision binary64 (* 5.00776604777432 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_37 (! :precision binary64 (* (- 0.19131942380092326) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_36 (! :precision binary64 (* (- 6.23850970237662) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_35 (! :precision binary64 (* 4.097003512869042 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_34 (! :precision binary64 (* 5.892175774120966 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_33 (! :precision binary64 (* 6.834006441817074 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_32 (! :precision binary64 (* 9.402129649950563 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_31 (! :precision binary64 (* 3.006138751461698 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_30 (! :precision binary64 (* (- 6.122084572662578) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_29 (! :precision binary64 (* (- 4.225861961485093) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_28 (! :precision binary64 (* 1.5729427701017134 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_27 (! :precision binary64 (* (- 3.0139372878405464) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_26 (! :precision binary64 (* (- 1.6829290476795293) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_25 (! :precision binary64 (* (- 7.3039671152090735) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_24 (! :precision binary64 (* (- 7.797892480706519) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_23 (! :precision binary64 (* (- 0.646341490644355) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_22 (! :precision binary64 (* (- 2.7675487182650134) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_21 (! :precision binary64 (* 7.293495195228257 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_20 (! :precision binary64 (* (- 6.260886460359267) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_19 (! :precision binary64 (* 1.5561234326500895 (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_18 (! :precision binary64 (* (- 8.971217390001751) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_17 (! :precision binary64 (* (- 3.815257747566694) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_16 (! :precision binary64 (* (- 5.574773524204946) (* (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_15 (! :precision binary64 (* 8.825901076722815 (* (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_14 (! :precision binary64 (* 8.673618185281676 (* (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x) x)))) (S_13 (! :precision binary64 (* 3.6465138292787707 (* (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x) x)))) (S_12 (! :precision binary64 (* 7.78239877173932 (* (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x) x)))) (S_11 (! :precision binary64 (* 3.258494700722533 (* (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x) x)))) (S_10 (! :precision binary64 (* (- 0.05523753938020448) (* (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x) x)))) (S_9 (! :precision binary64 (* (- 1.7533715713320888) (* (* (* (* (* (* (* (* x x) x) x) x) x) x) x) x)))) (S_8 (! :precision binary64 (* (- 3.1250265542394136) (* (* (* (* (* (* (* x x) x) x) x) x) x) x)))) (S_7 (! :precision binary64 (* (- 7.310302781167706) (* (* (* (* (* (* x x) x) x) x) x) x)))) (S_6 (! :precision binary64 (* 6.3103051029617845 (* (* (* (* (* x x) x) x) x) x)))) (S_5 (! :precision binary64 (* 0.2483594552085382 (* (* (* (* x x) x) x) x)))) (S_4 (! :precision binary64 (* (- 3.2489486051475414) (* (* (* x x) x) x)))) (S_3 (! :precision binary64 (* 0.1689319669581124 (* (* x x) x)))) (S_2 (! :precision binary64 (* 6.851966331769773 (* x x)))) (S_1 (! :precision binary64 (* (- 6.651712771325284) x)))) (! :precision binary64 (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (+ (- 4.42023746986727) S_50) S_49) S_48) S_47) S_46) S_45) S_44) S_43) S_42) S_41) S_40) S_39) S_38) S_37) S_36) S_35) S_34) S_33) S_32) S_31) S_30) S_29) S_28) S_27) S_26) S_25) S_24) S_23) S_22) S_21) S_20) S_19) S_18) S_17) S_16) S_15) S_14) S_13) S_12) S_11) S_10) S_9) S_8) S_7) S_6) S_5) S_4) S_3) S_2) S_1))))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "add_small" (! :precision binary64 (+ x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "sub_small" (! :precision binary64 (- x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "mul_small" (! :precision binary64 (* x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "div_small" (! :precision binary64 (/ x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x) :name "sqrt_small" (! :precision binary64 (sqrt x)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (u v) :name "add_large" (! :precision binary64 (+ u v)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (u v) :name "sub_large" (! :precision binary64 (- u v)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (u v) :name "mul_large" (! :precision binary64 (* u v)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (a b) :name "add_r" (! :precision binary64 (+ a b)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (a b) :name "sub_r" (! :precision binary64 (- a b)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (a b) :name "mul_r" (! :precision binary64 (* a b)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (a b) :name "div_r" (! :precision binary64 (/ a b)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "add_small32" (! :precision binary32 (+ x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "sub_small32" (! :precision binary32 (- x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "mul_small32" (! :precision binary32 (* x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x y) :name "div_small32" (! :precision binary32 (/ x y)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (x) :name "sqrt_small32" (! :precision binary32 (sqrt x)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (u v) :name "add_large32" (! :precision binary32 (+ u v)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (u v) :name "sub_large32" (! :precision binary32 (- u v)))
+
+; From tests/basic/ops.txt (arithmetic)
+(FPCore (u v) :name "mul_large32" (! :precision binary32 (* u v)))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (x) :name "add_x_c1" (let* ((c1 0.1)) (! :precision binary64 (+ x c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (y) :name "add_y_c1" (let* ((c1 0.1)) (! :precision binary64 (+ y c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (x) :name "sub_x_c1" (let* ((c1 0.1)) (! :precision binary64 (- x c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (y) :name "sub_y_c1" (let* ((c1 0.1)) (! :precision binary64 (- y c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (x) :name "mul_x_c1" (let* ((c1 0.1)) (! :precision binary64 (* x c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (y) :name "mul_y_c1" (let* ((c1 0.1)) (! :precision binary64 (* y c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (x) :name "mul_c1_x" (let* ((c1 0.1)) (! :precision binary64 (* c1 x))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (y) :name "mul_c1_y" (let* ((c1 0.1)) (! :precision binary64 (* c1 y))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (x) :name "div_x_c1" (let* ((c1 0.1)) (! :precision binary64 (/ x c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (y) :name "div_y_c1" (let* ((c1 0.1)) (! :precision binary64 (/ y c1))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (x) :name "div_c1_x" (let* ((c1 0.1)) (! :precision binary64 (/ c1 x))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (u) :name "add_u_c2" (let* ((c2 10.1)) (! :precision binary64 (+ u c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (v) :name "add_v_c2" (let* ((c2 10.1)) (! :precision binary64 (+ v c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (u) :name "sub_u_c2" (let* ((c2 10.1)) (! :precision binary64 (- u c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (v) :name "sub_v_c2" (let* ((c2 10.1)) (! :precision binary64 (- v c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (u) :name "mul_u_c2" (let* ((c2 10.1)) (! :precision binary64 (* u c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (v) :name "mul_v_c2" (let* ((c2 10.1)) (! :precision binary64 (* v c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (u) :name "mul_c2_u" (let* ((c2 10.1)) (! :precision binary64 (* c2 u))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (v) :name "mul_c2_v" (let* ((c2 10.1)) (! :precision binary64 (* c2 v))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (u) :name "div_u_c2" (let* ((c2 10.1)) (! :precision binary64 (/ u c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (v) :name "div_v_c2" (let* ((c2 10.1)) (! :precision binary64 (/ v c2))))
+
+; From tests/basic/ops_constants.txt (arithmetic)
+(FPCore (u) :name "div_c2_u" (let* ((c2 10.1)) (! :precision binary64 (/ c2 u))))
+
+; From tests/basic/ops_nonsmooth.txt (arithmetic)
+(FPCore (x) :name "abs_x" (! :precision binary64 (fabs x)))
+
+; From tests/basic/ops_nonsmooth.txt (arithmetic)
+(FPCore (z) :name "abs_z" (! :precision binary64 (fabs z)))
+
+; From tests/basic/ops_nonsmooth.txt (arithmetic)
+(FPCore (u) :name "abs_u" (! :precision binary64 (fabs u)))
+
+; From tests/basic/ops_pow.txt (arithmetic)
+(FPCore (x) :name "pow2_x" (! :precision binary64 (pow x 2)))
+
+; From tests/basic/ops_pow.txt (arithmetic)
+(FPCore (y) :name "pow2_y" (! :precision binary64 (pow y 2)))
+
+; From tests/basic/ops_pow.txt (arithmetic)
+(FPCore (z) :name "pow2_z" (! :precision binary64 (pow z 2)))
+
+; From tests/basic/ops_pow.txt (arithmetic)
+(FPCore (x) :name "pow3_x" (! :precision binary64 (pow x 3)))
+
+; From tests/basic/ops_pow.txt (arithmetic)
+(FPCore (y) :name "pow3_y" (! :precision binary64 (pow y 3)))
+
+; From tests/basic/ops_pow.txt (arithmetic)
+(FPCore (z) :name "pow3_z" (! :precision binary64 (pow z 3)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "sin_x" (! :precision binary64 (sin x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "cos_x" (! :precision binary64 (cos x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "tan_x" (! :precision binary64 (tan x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "exp_x" (! :precision binary64 (exp x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "asin_x" (! :precision binary64 (asin x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "acos_x" (! :precision binary64 (acos x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "atan_x" (! :precision binary64 (atan x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "sinh_x" (! :precision binary64 (sinh x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "cosh_x" (! :precision binary64 (cosh x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "tanh_x" (! :precision binary64 (tanh x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "asinh_x" (! :precision binary64 (asinh x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (x) :name "atanh_x" (! :precision binary64 (atanh x)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "sin_y" (! :precision binary64 (sin y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "cos_y" (! :precision binary64 (cos y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "exp_y" (! :precision binary64 (exp y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "atan_y" (! :precision binary64 (atan y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "sinh_y" (! :precision binary64 (sinh y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "cosh_y" (! :precision binary64 (cosh y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "tanh_y" (! :precision binary64 (tanh y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "acosh_y" (! :precision binary64 (acosh y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "asinh_y" (! :precision binary64 (asinh y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "log_y" (! :precision binary64 (log y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "sin_z" (! :precision binary64 (sin z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "cos_z" (! :precision binary64 (cos z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "exp_z" (! :precision binary64 (exp z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "atan_z" (! :precision binary64 (atan z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "sinh_z" (! :precision binary64 (sinh z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "cosh_z" (! :precision binary64 (cosh z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "tanh_z" (! :precision binary64 (tanh z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "asinh_z" (! :precision binary64 (asinh z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (z) :name "log_z" (! :precision binary64 (log z)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "sin_y_scaled" (! :precision binary64 (sin y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "cos_y_scaled" (! :precision binary64 (cos y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "exp_y_scaled" (! :precision binary64 (exp y)))
+
+; From tests/basic/ops_trans.txt (arithmetic)
+(FPCore (y) :name "log_y_scaled" (! :precision binary64 (log y)))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "c1_xy_64" (let* ((c1 0.1)) (! :precision binary64 (* c1 (+ x y)))))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "c1_xy_32" (let* ((c1 0.1)) (! :precision binary32 (* c1 (+ x y)))))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "c1_xy_64_nornd" (let* ((c1 0.1)) (! :precision binary64 (* c1 (+ x y)))))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "c1_xy_64_32" (let* ((c1 0.1) (xy32 (! :precision binary32 (+ x y)))) (! :precision binary64 (* c1 xy32))))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "c1_xy_32_64" (let* ((c1 0.1) (xy64 (! :precision binary64 (+ x y)))) (! :precision binary32 (* c1 xy64))))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "c1_32_xy_64" (let* ((c1 0.1)) (! :precision binary64 (* (! :precision binary32 c1) (+ x y)))))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "xy_rnd32_rnd32" (+ (! :precision binary32 x) (! :precision binary32 y)))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "xy_rnd32" (let* ((xy32 (! :precision binary32 (+ x y)))) (! :precision binary32 xy32)))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "xy_64_32" (let* ((xy32 (! :precision binary32 (+ x y)))) (! :precision binary64 xy32)))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y) :name "xy_32_64" (let* ((xy64 (! :precision binary64 (+ x y)))) (! :precision binary32 xy64)))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y z) :name "xyz64" (! :precision binary64 (+ (+ z x) y)))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y z) :name "xyz32" (! :precision binary32 (+ (+ z x) y)))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y z) :name "xyz32_64_1" (! :precision binary32 (! :precision binary64 (+ (+ z x) y))))
+
+; From tests/basic/rounding2.txt (arithmetic)
+(FPCore (x y z) :name "xyz32_64" (! :precision binary32 (! :precision binary64 (+ (! :precision binary64 (+ z (! :precision binary64 x))) (! :precision binary64 y)))))
+
+; From tests/basic/uncertainty.txt (arithmetic)
+(FPCore (x y) :name "add" (! :precision binary32 (+ x y)))
+
+; From tests/basic/uncertainty.txt (arithmetic)
+(FPCore (x y) :name "sub" (! :precision binary32 (- x y)))
+
+; From tests/basic/uncertainty.txt (arithmetic)
+(FPCore (x y) :name "mul" (! :precision binary32 (* x y)))
+
+; From tests/basic/uncertainty.txt (arithmetic)
+(FPCore (x y) :name "div" (! :precision binary32 (/ x (+ y 5.1))))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (x) :name "x32" (! :precision binary32 x))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (x) :name "x64" (! :precision binary64 x))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (y) :name "y32" (! :precision binary32 y))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (y) :name "y64" (! :precision binary64 y))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (z) :name "z32" (! :precision binary32 z))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (z) :name "z64" (! :precision binary64 z))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (u) :name "u32" (! :precision binary32 u))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (u) :name "u64" (! :precision binary64 u))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (a) :name "a32" (! :precision binary32 a))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (a) :name "a64" (! :precision binary64 a))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (b) :name "b32" (! :precision binary32 b))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (b) :name "b64" (! :precision binary64 b))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (c) :name "c32" (! :precision binary32 c))
+
+; From tests/basic/variables.txt (arithmetic)
+(FPCore (c) :name "c64" (! :precision binary64 c))

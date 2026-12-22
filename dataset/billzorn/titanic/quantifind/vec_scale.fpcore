@@ -1,0 +1,4 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore vec-scale ((A n) x)
+ (tensor ([i n])
+  (* (ref A i) x)))

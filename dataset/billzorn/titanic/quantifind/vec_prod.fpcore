@@ -1,0 +1,5 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore vec-prod ((A n) (B m))
+ :pre (== n m)
+  (tensor ([i n])
+    (! :precision binary64 (* (ref A i) (ref B i)))))

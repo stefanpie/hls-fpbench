@@ -1,0 +1,8 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore dotprod ((A n) (B m))
+ :pre (== n m)
+ :precision binary64
+  (for ([i n])
+    ([accum 0 (! :precision binary64 (+ accum
+                (! :precision binary64 (* (ref A i) (ref B i)))))])
+    (cast accum)))

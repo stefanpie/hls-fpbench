@@ -1,0 +1,29 @@
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore addpairs ((A n))
+ :pre (> n 1)
+  (tensor ([i (# (/ (+ n 1) 2))])
+    (let* ([k1 (# (* i 2))]
+           [k2 (# (+ k1 1))])
+      (if (< k2 n)
+          (! :precision binary64 (+ (ref A k1) (ref A k2)))
+          (ref A k1)))
+  ))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore binsum ((A n))
+  (while (> (size B 0) 1)
+    ([B A (addpairs B)])
+    (if (== (size B 0) 0) 0 (ref B 0))))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore vec-prod ((A n) (B m))
+ :pre (== n m)
+  (tensor ([i n])
+    (! :precision binary64 (* (ref A i) (ref B i)))))
+
+; From titanfp/quantifind/benchmarks.py (template)
+(FPCore dotprod ((A n) (B m))
+ :pre (== n m)
+  (let ([result (binsum (vec-prod A B))])
+    (! :precision binary64 (cast result))))
+

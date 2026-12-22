@@ -1,0 +1,31 @@
+axis,value,c_type,kind,enabled
+format,source,as annotated in the FPCore,source,1
+format,fp64,double,float,1
+format,fp32,float,float,1
+format,fp16,half,float,1
+format,bf16,"ap_float<16,8>",float,1
+format,e4m3,packed_fp8<4>,float,1
+format,e5m2,packed_fp8<5>,float,1
+format,fp16_acc32,half accumulating float,mixed,1
+format,bf16_acc32,"ap_float<16,8> accumulating float",mixed,1
+format,fp32_acc64,float accumulating double,mixed,1
+format,fx16i4,"ap_fixed<16,4>",fixed,1
+format,fx16i8,"ap_fixed<16,8>",fixed,1
+format,fx32i8,"ap_fixed<32,8>",fixed,1
+format,fx32i16,"ap_fixed<32,16>",fixed,1
+format,i8,ap_int<8>,integer,1
+format,i16,ap_int<16>,integer,1
+format,i32,ap_int<32>,integer,1
+format,i64,ap_int<64>,integer,1
+format,i128,ap_int<128>,integer,1
+format,index8,double,index,1
+format,index16,double,index,1
+format,index32,double,index,1
+format,index64,double,index,1
+format,index128,double,index,1
+size,4,,array length,1
+size,8,,array length,1
+size,16,,array length,1
+size,32,,array length,1
+size,64,,array length,1
+filter,arithmetic,,require at least one arithmetic operation,1
